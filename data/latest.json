@@ -5122,6 +5122,27 @@
           "rm": "Please fastrack to send one chair for sample piece approval"
         },
         "vendorDisplayName": "Mandap"
+      },
+      {
+        "op": "062603",
+        "prod": "Mirielle",
+        "var": "Rusts",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_101703_521136_Screenshot_2026-11-20_101653.png",
+        "cat": "Beds",
+        "mat": "Structure: Oak Veneer (Natural)\nFrame: White Oak (Natural)\nStorage: 16mm Plywood (Oak Laminate)",
+        "sz": "Outer: W75\" x D51\" x H66.5\"\nUpper Mattress: W72\" x D38\" x H8\"\nLower Mattress: W72\" x D48\" x H8\"\nSeat Height: 19\"",
+        "fld": "https://drive.google.com/drive/folders/1Y3htEnhlQvXLadt-UYYX_XFCKmlDA4iS",
+        "des": "Tanmay Shah",
+        "dl": "28-Nov-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Kids Room Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Mandap"
       }
     ],
     "jain_marble": [
@@ -5587,6 +5608,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-11-29T08:22:51.499Z"
+    "timestamp": "2026-11-29T08:38:03.935Z"
   }
 }
