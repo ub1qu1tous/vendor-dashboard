@@ -509,6 +509,27 @@
       },
       {
         "op": "072612",
+        "prod": "Ubuntu",
+        "var": "Erken",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260422_172400_282532_pasted_image_1776858838604.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 18mm MDF (Black Matt Duco)",
+        "sz": "Outer: W21\" x D21\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/1deD9XnJD5WbFcjC79c51DENWQpUD50Pq",
+        "des": "Akarsha Jha",
+        "dl": "09-May-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
         "prod": "Woolon",
         "var": "Usera",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260415_191029_673046_jpeg-optimizer_sofa_exemplary_background_v3.jpeg",
@@ -1056,6 +1077,27 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
+        "op": "062603",
+        "prod": "Milano",
+        "var": "Klingon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
+        "cat": "Dining Chairs",
+        "mat": "Frame: Indian Teak (Suncity)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 18.5\"",
+        "fld": "https://drive.google.com/drive/u/1/folders/1oZKdOks7q8ija_J7QuND-Dyl1rPYlgDS",
+        "des": "Saniya Deshpande",
+        "dl": "22-Mar-2023",
+        "q": 6,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room Dining Chairs",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
         "op": "062608",
         "prod": "Lakeston",
         "var": "Avore",
@@ -1162,6 +1204,48 @@
       },
       {
         "op": "072612",
+        "prod": "Desert",
+        "var": "Resol",
+        "url": "https://i.ibb.co/B3yPzHm/Screenshot-2024-11-14-182535.png",
+        "cat": "Media Consoles",
+        "mat": "Top: Marble TBC (Mirror Buffing)\nCarcass: Teak Veneer (Natural)\nInternal Carcass: 16mm Plywood (SCS 9672)",
+        "sz": "Outer: W108\" x D24\" x H14\"",
+        "fld": "https://drive.google.com/drive/folders/1r-___d7sSVzu4RZLx6eD6nD-qqhm4dcf",
+        "des": "Hetvi Shah",
+        "dl": "30-Mar-2025",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Lounge Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Unit aapke vaha ready hai, upr banswada lgake Vadodar bhejiyega"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "072612",
+        "prod": "Matias",
+        "var": "Wren",
+        "url": "https://i.ibb.co/bNZ0Zrj/0002.jpg",
+        "cat": "Console Tables",
+        "mat": "Top: Marble TBC (Mirror Buffing)\nSupport: 15mm MDF (Finish TBC)\nLegs: White Ash (Finish TBC)",
+        "sz": "Outer: W48\" x D18\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1dvEtp-7IouN6SCssYPorvWvyzI8YDmAy",
+        "des": "Parth Gada",
+        "dl": "19-May-2022",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Console Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "072612",
         "prod": "Perla",
         "var": "Opal",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261010_175146_259673_Screenshot_2026-10-10_175043.png",
@@ -1195,6 +1279,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Lounge Corner Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "072612",
+        "prod": "Shinjen",
+        "var": "Cyril",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
+        "cat": "Accent Tables",
+        "mat": "Structure: Sheesham (Harvest)",
+        "sz": "Outer: W24\" x D24\" x H24\"",
+        "fld": "https://drive.google.com/drive/folders/1fvH9daaR3c9ynK2Sif8rbfb0p0JMrGMi",
+        "des": "Tanmay Shah",
+        "dl": "07-Oct-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Table",
         "v": {
           "c": "",
           "a": "",
@@ -1919,6 +2024,27 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
+        "op": "072612",
+        "prod": "Levi",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_173359_270934_pasted_image_1786968237606.png",
+        "cat": "Sofas",
+        "mat": "Frame: Sheesham (Harvest)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W102\" x D32.5\" x H37.5\"",
+        "fld": "https://drive.google.com/drive/folders/1NkEAoCprVuvuZGcQRu7ob6NBBcaIhykn",
+        "des": "Tanmay Shah",
+        "dl": "14-Oct-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Sofa",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
         "op": "092519",
         "prod": "Hylos",
         "var": "Pique",
@@ -2501,6 +2627,27 @@
         "q": 1,
         "pm": "Parth Gada",
         "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "072612",
+        "prod": "Levi",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_173359_270934_pasted_image_1786968237606.png",
+        "cat": "Sofas",
+        "mat": "Frame: Sheesham (Harvest)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W102\" x D32.5\" x H37.5\"",
+        "fld": "https://drive.google.com/drive/folders/1NkEAoCprVuvuZGcQRu7ob6NBBcaIhykn",
+        "des": "Tanmay Shah",
+        "dl": "14-Oct-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Sofa",
         "v": {
           "c": "",
           "a": "",
@@ -5101,6 +5248,29 @@
         "vendorDisplayName": "Kamlesh Jangid"
       }
     ],
+    "the_lighting_studio": [
+      {
+        "op": "032602",
+        "prod": "Vasilis",
+        "var": "Kos",
+        "url": "https://rtolighting.com/cdn/shop/files/RTO_090525_TULIP_CHANDELIER_48_IN_BRICK_SUEDE_209_FINAL_Credit_Jason_Varney_640x_crop_center.jpg?v=1759261139",
+        "cat": "Lamps",
+        "mat": ":  ()",
+        "sz": "Outer: W66\" x D32\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1CejAx_wYj1_tSePidzE0GUlwTqzysx9k",
+        "des": "na",
+        "dl": "27-Nov-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "The Lighting Studio"
+      }
+    ],
     "mandap": [
       {
         "op": "052603",
@@ -5384,6 +5554,27 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
+        "op": "072612",
+        "prod": "Levi",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_173359_270934_pasted_image_1786968237606.png",
+        "cat": "Sofas",
+        "mat": "Frame: Sheesham (Harvest)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W102\" x D32.5\" x H37.5\"",
+        "fld": "https://drive.google.com/drive/folders/1NkEAoCprVuvuZGcQRu7ob6NBBcaIhykn",
+        "des": "Tanmay Shah",
+        "dl": "14-Oct-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Sofa",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
         "op": "112619",
         "prod": "Sumruss",
         "var": "Groot",
@@ -5608,6 +5799,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-11-29T08:38:03.935Z"
+    "timestamp": "2026-11-29T08:52:30.456Z"
   }
 }
