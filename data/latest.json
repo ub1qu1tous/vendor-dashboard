@@ -3459,6 +3459,27 @@
       },
       {
         "op": "072612",
+        "prod": "Hestia",
+        "var": "Tafone",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261010_155710_792140_Screenshot_2026-10-10_155632.png",
+        "cat": "Media Consoles",
+        "mat": "Carcass: Oak Veneer (Natural)\nLegs: Mild Steel (HOF Grey M2140-HB)\nInternal Carcass: 16mm Plywood (Deluxe-101 Irish Cream)",
+        "sz": "Outer: W59\" x D13.8\" x H17.7\"",
+        "fld": "https://drive.google.com/drive/folders/1aV4C9HdZXMLjVWccpmCtTWdDNiJjBxMq",
+        "des": "Blocher Partners India",
+        "dl": "28-Jul-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Kids Bedroom Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072612",
         "prod": "Jiamaya",
         "var": "Puma",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260824_160503_721126_pasted_image_1787567702365.png",
@@ -3474,7 +3495,7 @@
         "v": {
           "c": "30-Nov-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "PU work"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -3860,6 +3881,27 @@
       },
       {
         "op": "072612",
+        "prod": "Hestia",
+        "var": "Tafone",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261010_155710_792140_Screenshot_2026-10-10_155632.png",
+        "cat": "Media Consoles",
+        "mat": "Carcass: Oak Veneer (Natural)\nLegs: Mild Steel (HOF Grey M2140-HB)\nInternal Carcass: 16mm Plywood (Deluxe-101 Irish Cream)",
+        "sz": "Outer: W59\" x D13.8\" x H17.7\"",
+        "fld": "https://drive.google.com/drive/folders/1aV4C9HdZXMLjVWccpmCtTWdDNiJjBxMq",
+        "des": "Blocher Partners India",
+        "dl": "28-Jul-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Kids Bedroom Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072612",
         "prod": "Nigma",
         "var": "Marc",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260416_193555_605938_jpeg-optimizer_terracotta_lounge_rule_a_plain_background.jpeg",
@@ -3917,7 +3959,7 @@
         "v": {
           "c": "25-Nov-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "need to make 8 legs ms"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -5684,27 +5726,6 @@
           "rm": "ready made 100mm antique grey leg"
         },
         "vendorDisplayName": "FS Sofa Legs"
-      },
-      {
-        "op": "112609",
-        "prod": "Rowena",
-        "var": "Avore",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261111_114028_704062_pasted_image_1794377427619.png",
-        "cat": "Study Tables",
-        "mat": "Top: HDHMR (Finish TBC)\nLegs: Mango (Finish TBC)\nCap: Mild Steel (Brass Transparent Coat)\nDrawer Box: HDHMR (Finish TBC)\nDrawer Fascia: White Ash (White Wash)\nKnobs: Mild Steel (Brass Transparent Coat)",
-        "sz": "Outer: W48\" x D16\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1QdHKMU81FaQNkMD5o6RG0Zi03kwwq7cD",
-        "des": "",
-        "dl": "14-Nov-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "PU Colour Code from Client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "ready made caps 4 pcs  82mm length "
-        },
-        "vendorDisplayName": "FS Sofa Legs"
       }
     ],
     "darshan_hardware": [
@@ -5799,6 +5820,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-11-30T05:07:23.138Z"
+    "timestamp": "2026-11-30T05:23:27.345Z"
   }
 }
