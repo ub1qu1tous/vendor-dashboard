@@ -3817,6 +3817,27 @@
         "vendorDisplayName": "Arbuda Metal"
       },
       {
+        "op": "022622",
+        "prod": "Vitro",
+        "var": "Swoon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260810_133253_396574_pasted_image_1786348971811.png",
+        "cat": "Ottomans",
+        "mat": "Seat: Ply & Foam Upholstery (Fabric TBC)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W19\" x D19\" x H17\"",
+        "fld": "https://drive.google.com/drive/folders/1yL6c5pDZzcs_FAC3047OKrtfUwCYRiis",
+        "des": "Shrutika Joshi",
+        "dl": "15-Sept-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "F.F. Guest Bedroom",
+        "v": {
+          "c": "15-Oct-2026",
+          "a": "",
+          "rm": "metal frame chpla work"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
         "op": "062509",
         "prod": "Friston",
         "var": "Jet",
@@ -3876,6 +3897,27 @@
           "c": "12-Oct-2026",
           "a": "",
           "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "062603",
+        "prod": "Milano",
+        "var": "Klingon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
+        "cat": "Dining Chairs",
+        "mat": "Frame: Indian Teak (Suncity)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 18.5\"",
+        "fld": "https://drive.google.com/drive/u/1/folders/1oZKdOks7q8ija_J7QuND-Dyl1rPYlgDS",
+        "des": "Saniya Deshpande",
+        "dl": "22-Mar-2023",
+        "q": 6,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room Dining Chairs",
+        "v": {
+          "c": "05-Dec-2026",
+          "a": "",
+          "rm": "ss 12mm dia pipe 420mm length both side tapping 6mm , Qty= 6, 20 mm dia  washer ss with 7mm hole qty= 20  "
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -5035,27 +5077,6 @@
       },
       {
         "op": "022622",
-        "prod": "Milano",
-        "var": "Woodstock",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260708_184928_440994_pasted_image_1783516766522.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Recycled Teak (Suncity)\nAccessories: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 17.5\"",
-        "fld": "https://drive.google.com/drive/folders/1sMOUzoanTh1njxzKNmoGyhxZYCdqhhH3",
-        "des": "Parthsarthi Suthar",
-        "dl": "08-Jul-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Pooja Area",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "gold pvd"
-        },
-        "vendorDisplayName": "Surat PVD"
-      },
-      {
-        "op": "022622",
         "prod": "Richy",
         "var": "Venus",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260826_140549_541663_Screenshot_2026-08-26_140522.png",
@@ -5946,6 +5967,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-11-30T06:07:26.841Z"
+    "timestamp": "2026-11-30T06:22:29.692Z"
   }
 }
