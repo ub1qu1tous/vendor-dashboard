@@ -3964,6 +3964,27 @@
         "vendorDisplayName": "Arbuda Metal"
       },
       {
+        "op": "072611",
+        "prod": "Tollefson",
+        "var": "Voorp",
+        "url": "https://i.ibb.co/93y8shHg/Whats-App-Image-2026-11-25-at-6-08-07-PM.jpg",
+        "cat": "Wardrobes",
+        "mat": "Carcass: 18 mm Plywood\nInternal Carcass: 18 mm plywood  [Laminate ORZ 139]\nDrawer Fascia : 18 mm HDHMR [PU RAL 1013]\nShutter: 18 mm HDHMR [PU RAL 1013, RAL 6021]",
+        "sz": "Outer: W113\" x D24\" x H87\"",
+        "fld": "https://drive.google.com/drive/folders/1MEy9p8UJLboVLNVz89KTr0d9C477Rm3H",
+        "des": "Shrutika Joshi",
+        "dl": "06-Oct-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Daughter Bedroom Wardrobe",
+        "v": {
+          "c": "10-Dec-2026",
+          "a": "",
+          "rm": "metal shelves with 38mm dia round pipe, all tray rotate along the pipe , pipe need to fix with carcass"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
         "op": "072612",
         "prod": "Hestia",
         "var": "Tafone",
@@ -5967,6 +5988,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-11-30T06:22:29.692Z"
+    "timestamp": "2026-11-30T06:37:23.002Z"
   }
 }
