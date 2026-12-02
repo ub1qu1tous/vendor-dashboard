@@ -1224,6 +1224,48 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
+        "op": "072605",
+        "prod": "Yamada",
+        "var": "Avelli",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261130_125810_358728_0003.jpg",
+        "cat": "Coffee Tables",
+        "mat": "Top: White Oak (Suncity)\nBase: White Oak (Suncity)",
+        "sz": "Outer: W42\" x D42\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1Pnf2gCogN07jFc8cvRzIOD895L2FmJBB",
+        "des": "Dilip Jangir",
+        "dl": "30-Nov-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "White oak suncity finish, print on top"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "072605",
+        "prod": "Yamada",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261130_125825_299673_0001.jpg",
+        "cat": "Accent Tables",
+        "mat": "Top: White Oak (Suncity)\nBase: White Oak (Suncity)",
+        "sz": "Outer: W21\" x D21\" x H24\"",
+        "fld": "https://drive.google.com/drive/folders/1kPdqbbPqD370uUMKn343f-n6CzuhW9Wo",
+        "des": "Dilip Jangir",
+        "dl": "30-Nov-2026",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "White oak suncity finish, print on top"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
         "op": "072612",
         "prod": "Desert",
         "var": "Resol",
@@ -6051,6 +6093,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-02T12:07:23.710Z"
+    "timestamp": "2026-12-02T12:22:26.876Z"
   }
 }
