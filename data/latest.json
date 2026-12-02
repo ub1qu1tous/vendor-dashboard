@@ -2869,6 +2869,27 @@
       },
       {
         "op": "062509",
+        "prod": "Howard",
+        "var": "Yurick",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20250829_111907_652499_pasted_image_1756446550965.png",
+        "cat": "Media Consoles",
+        "mat": "Carcass: Black Veneer (Black Matt)\nInternal Carcass: 16mm Plywood (SCS RZ 5129 RS)\nShutter: Oak Veneer (White Wash)\nShelf: 12mm Plywood (SCS RZ 5129 RS)\nLegs: Black Veneer (Black Matt)\nMounting: HDHMR (ICA VMA3020 + SFCA)",
+        "sz": "Outer: W54\" x D16\" x H20\"",
+        "fld": "https://drive.google.com/drive/folders/1Tki2M-SguRkZKoiq152Eel8nvC1QI302",
+        "des": "Tanmay Shah",
+        "dl": "14-Mar-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom (FF) Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "3 Shutters, White Wash Polish"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": "062509",
         "prod": "Sovella",
         "var": "Swoon",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260226_121830_395353_pasted_image_1772088536322.png",
@@ -5967,6 +5988,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-02T08:07:34.414Z"
+    "timestamp": "2026-12-02T08:22:32.820Z"
   }
 }
