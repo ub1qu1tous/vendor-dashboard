@@ -800,6 +800,27 @@
           "rm": "Add Marble top Black Marquina from Warehouse"
         },
         "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "122602",
+        "prod": "Avocado",
+        "var": "Ardor",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260421_150426_769387_jpeg-optimizer_product_a_black_top_pedestal_table_rule_a_plain_background.jpeg",
+        "cat": "Accent Tables",
+        "mat": "Top: White Ash (Grey Distressed)\nMounting: Stainless Steel 304 Matt (Antique Brass)\nBase: Rajasthan Black (Mirror Buffing)",
+        "sz": "Outer: W11.5\" x D11.5\" x H23.5\"",
+        "fld": "https://drive.google.com/drive/folders/13UnNst31XpsjCb_R4rfHU0Sigi8-Vvut",
+        "des": "Lavanya Nagpal",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Milankumar Mahida",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Send  Godoen From Office (Aashutosh)\nDo apply polish on polish (Milan)"
+        },
+        "vendorDisplayName": "AWS"
       }
     ],
     "krishna_furnitech": [
@@ -2293,6 +2314,48 @@
           "c": "",
           "a": "",
           "rm": "Structure seat height: 6.5\"\nMake based on farma\nOther images are there to make structure"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "122602",
+        "prod": "Karina",
+        "var": "Justo",
+        "url": "",
+        "cat": "Accent Chairs",
+        "mat": "Frame: Sheesham (Peca)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W17.5\" x D23\" x H33\"\nSeat Height: 20\"",
+        "fld": "",
+        "des": "Parthsarthi Suthar",
+        "dl": "01-Jan-2010",
+        "q": 2,
+        "pm": "Milankumar Mahida",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Fabric Change"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "122602",
+        "prod": "Karina",
+        "var": "Kylar",
+        "url": "",
+        "cat": "Accent Chairs",
+        "mat": "Frame: Sheesham (Peca)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W17.5\" x D23\" x H33\"\nSeat Height: 20\"",
+        "fld": "",
+        "des": "Parthsarthi Suthar",
+        "dl": "01-Jan-2010",
+        "q": 2,
+        "pm": "Milankumar Mahida",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Make seat & back copy from Existing"
         },
         "vendorDisplayName": "Aidan Dudy"
       }
@@ -5988,6 +6051,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-02T09:22:31.746Z"
+    "timestamp": "2026-12-02T09:37:29.862Z"
   }
 }
