@@ -3417,27 +3417,6 @@
       },
       {
         "op": "062509",
-        "prod": "Orovia",
-        "var": "Noel",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260210_180833_872345_Screenshot_2026-02-10_180745.png",
-        "cat": "Nightstands",
-        "mat": "Top: HDHMR (White PU)\nMounting: Mild Steel (White Powder Coat)\nCarcass: HDHMR (White PU)\nInternal Carcass: HDHMR (Finish TBC)\nSupport: Mild Steel (White Powder Coat)\nBase: Black Panda Marble (Finish TBC)",
-        "sz": "Outer: W16\" x D16\" x H24\"",
-        "fld": "https://drive.google.com/drive/folders/1sqNL_09NNGR8huhN-7Vv773QAwi7Tytw",
-        "des": "Tanmay Shah",
-        "dl": "01-Mar-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Parent's Bedroom Nightstand",
-        "v": {
-          "c": "19-Oct-2026",
-          "a": "",
-          "rm": "Top and carcass white pu"
-        },
-        "vendorDisplayName": "Vipra"
-      },
-      {
-        "op": "062509",
         "prod": "Sovella",
         "var": "Swoon",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260226_121830_395353_pasted_image_1772088536322.png",
@@ -5988,6 +5967,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-03T08:52:27.561Z"
+    "timestamp": "2026-12-03T09:07:32.199Z"
   }
 }
