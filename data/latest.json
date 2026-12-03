@@ -2994,27 +2994,6 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
       {
-        "op": "062509",
-        "prod": "Sovella",
-        "var": "Swoon",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260226_121830_395353_pasted_image_1772088536322.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: Sheesham (Black Matt)\nDrawer Fascia: Sheesham (Black Matt)\nDrawer Box: Laminate (SCS RZ 5129 RS)\nMounting: Black Panda Marble (Finish TBC)",
-        "sz": "Outer: W15.5\" x D12\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1TlsLm5v_JXRHzO9wICwYPtosYtFi8-it",
-        "des": "Tanmay Shah",
-        "dl": "15-Mar-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Son Bedroom Nightstand",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
         "op": "072605",
         "prod": "Colbert",
         "var": "Geoff",
@@ -3454,6 +3433,27 @@
           "c": "19-Oct-2026",
           "a": "",
           "rm": "Top and carcass white pu"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "062509",
+        "prod": "Sovella",
+        "var": "Swoon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260226_121830_395353_pasted_image_1772088536322.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: Sheesham (Black Matt)\nDrawer Fascia: Sheesham (Black Matt)\nDrawer Box: Laminate (SCS RZ 5129 RS)\nMounting: Black Panda Marble (Finish TBC)",
+        "sz": "Outer: W15.5\" x D12\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1TlsLm5v_JXRHzO9wICwYPtosYtFi8-it",
+        "des": "Tanmay Shah",
+        "dl": "15-Mar-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Son Bedroom Nightstand",
+        "v": {
+          "c": "14-Oct-2026",
+          "a": "",
+          "rm": "drawer making"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -4570,7 +4570,7 @@
         "pm": "Maulik Parmar",
         "cr": "Son Bedroom Nightstand",
         "v": {
-          "c": "",
+          "c": "14-Oct-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -5988,6 +5988,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-03T07:09:23.998Z"
+    "timestamp": "2026-12-03T07:22:30.772Z"
   }
 }
