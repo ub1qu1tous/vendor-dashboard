@@ -2122,7 +2122,7 @@
         "pm": "Maulik Parmar",
         "cr": "Living Room Sofa",
         "v": {
-          "c": "",
+          "c": "15-Dec-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -5757,9 +5757,9 @@
         "pm": "Maulik Parmar",
         "cr": "Living Room Sofa",
         "v": {
-          "c": "",
+          "c": "15-Dec-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "2 pc"
         },
         "vendorDisplayName": "Vittal Wood-tech"
       },
@@ -5967,6 +5967,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-03T12:07:36.106Z"
+    "timestamp": "2026-12-03T12:24:14.415Z"
   }
 }
