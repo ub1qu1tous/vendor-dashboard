@@ -299,6 +299,27 @@
       },
       {
         "op": "072612",
+        "prod": "Armin",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162737_907372_Screenshot_2026-08-24_162654.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: White Oak (Harvest)\nBase: Sheesham (Black Matt)",
+        "sz": "Outer: W48\" x D48\" x H17\"",
+        "fld": "https://drive.google.com/drive/folders/1fMynkI-j6YmWkFnp1__xfw_pqVJFQrdD",
+        "des": "Tanmay Shah",
+        "dl": "09-Oct-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Coffee Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
         "prod": "Ayana",
         "var": "Faani",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260216_202051_691171_ayana_faani_nightstand_2048.png",
@@ -2129,6 +2150,27 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
+        "op": "072612",
+        "prod": "Quentin",
+        "var": "Natsu",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164833_368619_Screenshot_2026-08-24_164815.png",
+        "cat": "Beds",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nBack Panel: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Mild Steel (Blackodise)\nMounting: Leatherette (Choice of Fabric)",
+        "sz": "Outer: W120\" x D1.5\" x H54\"\nPlatform: W\" x D\" x H\"\nMattress: W\" x D\" x H8\"",
+        "fld": "https://drive.google.com/drive/folders/1-D-KfbNCNLSe3ZXhS-aa8fo16GmS3LI_",
+        "des": "Rohan Parmar",
+        "dl": "04-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Guest Bedroom King Bed",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
         "op": "092519",
         "prod": "Hylos",
         "var": "Pique",
@@ -3922,6 +3964,27 @@
         "vendorDisplayName": "Arbuda Metal"
       },
       {
+        "op": "072612",
+        "prod": "Quentin",
+        "var": "Natsu",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164833_368619_Screenshot_2026-08-24_164815.png",
+        "cat": "Beds",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nBack Panel: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Mild Steel (Blackodise)\nMounting: Leatherette (Choice of Fabric)",
+        "sz": "Outer: W120\" x D1.5\" x H54\"\nPlatform: W\" x D\" x H\"\nMattress: W\" x D\" x H8\"",
+        "fld": "https://drive.google.com/drive/folders/1-D-KfbNCNLSe3ZXhS-aa8fo16GmS3LI_",
+        "des": "Rohan Parmar",
+        "dl": "04-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Guest Bedroom King Bed",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
         "op": "102607",
         "prod": "Perla",
         "var": "Kos",
@@ -4149,6 +4212,27 @@
         "cr": "",
         "v": {
           "c": "20-Nov-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Royal Powder Coat"
+      },
+      {
+        "op": "072612",
+        "prod": "Quentin",
+        "var": "Natsu",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164833_368619_Screenshot_2026-08-24_164815.png",
+        "cat": "Beds",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nBack Panel: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Mild Steel (Blackodise)\nMounting: Leatherette (Choice of Fabric)",
+        "sz": "Outer: W120\" x D1.5\" x H54\"\nPlatform: W\" x D\" x H\"\nMattress: W\" x D\" x H8\"",
+        "fld": "https://drive.google.com/drive/folders/1-D-KfbNCNLSe3ZXhS-aa8fo16GmS3LI_",
+        "des": "Rohan Parmar",
+        "dl": "04-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Guest Bedroom King Bed",
+        "v": {
+          "c": "",
           "a": "",
           "rm": "no special instructions"
         },
@@ -5862,6 +5946,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-04T08:37:39.427Z"
+    "timestamp": "2026-12-04T08:52:23.892Z"
   }
 }
