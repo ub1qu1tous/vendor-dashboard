@@ -214,6 +214,27 @@
         "vendorDisplayName": "AWS"
       },
       {
+        "op": "062603",
+        "prod": "Aynar",
+        "var": "Lux",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_181124_319889_Screenshot_2026-11-19_180920.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 16mm Plywood (21066 BR Black VNR Laminate)\nBase: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W18\" x D15\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/193D9yAzmeDFXZIt03rtF16JvH8LWCmkf",
+        "des": "Ravi Malladi",
+        "dl": "20-Feb-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Guest's Room Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "From Stock"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
         "op": "072409",
         "prod": "Carnival",
         "var": "Turkey",
@@ -2087,6 +2108,48 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
+        "op": "062603",
+        "prod": "Decker",
+        "var": "Yumyum",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183105_736165_Screenshot_2026-11-19_183018.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nBase: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/12HHgXHbD4G91N_qxqc6dwwCkWeArwP9I",
+        "des": "Maulik Parmar",
+        "dl": "04-Dec-2022",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room Dining Tables",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
+        "prod": "Dorjee",
+        "var": "Ewan",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W40\" x D38\" x H28\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1rkvGxO5JyZ4gHm0BdofnnTDTIiWx29GF",
+        "des": "Readymade",
+        "dl": "",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Chairs",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
         "op": "062612",
         "prod": "Highrose",
         "var": "Rusts",
@@ -2669,6 +2732,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
+        "prod": "Dorjee",
+        "var": "Ewan",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W40\" x D38\" x H28\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1rkvGxO5JyZ4gHm0BdofnnTDTIiWx29GF",
+        "des": "Readymade",
+        "dl": "",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -3813,6 +3897,27 @@
           "c": "12-Oct-2026",
           "a": "",
           "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "062603",
+        "prod": "Decker",
+        "var": "Yumyum",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183105_736165_Screenshot_2026-11-19_183018.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nBase: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/12HHgXHbD4G91N_qxqc6dwwCkWeArwP9I",
+        "des": "Maulik Parmar",
+        "dl": "04-Dec-2022",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room Dining Tables",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "2 frame need to make new"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -5548,6 +5653,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "SRK Readymade Legs"
+      },
+      {
+        "op": "062603",
+        "prod": "Dorjee",
+        "var": "Ewan",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W40\" x D38\" x H28\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1rkvGxO5JyZ4gHm0BdofnnTDTIiWx29GF",
+        "des": "Readymade",
+        "dl": "",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Chairs",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "SRK Readymade Legs"
       }
     ],
     "vishwakarma_glass": [
@@ -5946,6 +6072,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-04T09:07:26.078Z"
+    "timestamp": "2026-12-04T09:22:23.461Z"
   }
 }
