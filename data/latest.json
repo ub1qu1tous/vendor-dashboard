@@ -3120,48 +3120,6 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
       {
-        "op": "082617",
-        "prod": "Vilem",
-        "var": "Delta",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261015_174148_083770_pasted_image_1792066307553.png",
-        "cat": "Pedestals",
-        "mat": "Structure: Indian Teak (Suncity)",
-        "sz": "Outer: W10\" x D10\" x H26.5\"",
-        "fld": "https://drive.google.com/drive/folders/15MVBgL3kyeVi-3IsLWztbcynSDRp9kSe",
-        "des": "Dilip Jangir",
-        "dl": "03-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Nov-2026",
-          "a": "",
-          "rm": "suncity polish"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
-        "op": "082617",
-        "prod": "Vilem",
-        "var": "Fynn",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261015_174148_083770_pasted_image_1792066307553.png",
-        "cat": "Pedestals",
-        "mat": "Structure: Indian Teak (Suncity)",
-        "sz": "Outer: W10\" x D10\" x H27.5\"",
-        "fld": "https://drive.google.com/drive/folders/1YlGYW4d2ECOpK99WTnjL9e9gL3UcmdzJ",
-        "des": "Dilip Jangir",
-        "dl": "03-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Nov-2026",
-          "a": "",
-          "rm": "suncity polish"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
         "op": "092601",
         "prod": "Canopy",
         "var": "Adi",
@@ -4575,6 +4533,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Manish Marble (Jaipur)"
+      },
+      {
+        "op": "092618",
+        "prod": "Abaya",
+        "var": "June",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260325_153524_537142_pasted_image_1774433119577.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Travertine (Mirror Buffing)\nStructure: White Oak (Olive)",
+        "sz": "Outer: W18\" x D18\" x H20\"",
+        "fld": "https://drive.google.com/drive/folders/1aXeAb9FbCKEVud28QgpPHSkzGMTgtF01",
+        "des": "Hetvi Shah",
+        "dl": "05-Apr-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Olive finish",
+        "v": {
+          "c": "15-Oct-2026",
+          "a": "",
+          "rm": "trevartine 422mm dia"
+        },
+        "vendorDisplayName": "Manish Marble (Jaipur)"
       }
     ],
     "the_art_room": [
@@ -5946,6 +5925,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-08T05:07:41.223Z"
+    "timestamp": "2026-12-08T05:22:32.862Z"
   }
 }
