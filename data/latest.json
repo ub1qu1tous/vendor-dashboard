@@ -1731,27 +1731,6 @@
       },
       {
         "op": "022622",
-        "prod": "Urbe",
-        "var": "Zuri",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261209_131827_395555_Urbe_Zuri.jpg",
-        "cat": "Benches",
-        "mat": "Structure: Sheesham (Peca)",
-        "sz": "Outer: W72\" x D21\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1LBiEN_vpKHHTghItJVGT4bU3IWtrz65k",
-        "des": "Parthsarthi Suthar",
-        "dl": "06-Aug-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "G.F. Foyer ",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
-        "op": "022622",
         "prod": "Vitro",
         "var": "Swoon",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260810_133253_396574_pasted_image_1786348971811.png",
@@ -5862,6 +5841,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-09T12:37:23.884Z"
+    "timestamp": "2026-12-09T13:07:26.613Z"
   }
 }
