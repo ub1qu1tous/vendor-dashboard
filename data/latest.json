@@ -5876,32 +5876,9 @@
         },
         "vendorDisplayName": "V9 Home Decor"
       }
-    ],
-    "rajeshbhai_sculpture": [
-      {
-        "op": "112615",
-        "prod": "Ila",
-        "var": "Lux",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261121_141049_454535_pasted_image_1795250448960.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Banswada White (Mirror Buffing)\nAccessories: Indian Teak (Clear)",
-        "sz": "Outer: W8\" x D8\" x H7.25\"",
-        "fld": "https://drive.google.com/drive/folders/1McYep0kHhQ-CaFd-shwVReU9bWonH87v",
-        "des": "Fainy Thakor",
-        "dl": "21-Nov-2026",
-        "q": 1,
-        "pm": "Devansh Vora",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Rajeshbhai Sculpture"
-      }
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-10T13:52:55.861Z"
+    "timestamp": "2026-12-10T14:09:01.797Z"
   }
 }
