@@ -618,27 +618,6 @@
       },
       {
         "op": "022622",
-        "prod": "Moritz",
-        "var": "Marbella",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260826_135022_537877_Screenshot_2026-08-26_133846.png",
-        "cat": "Coffee Table Sets",
-        "mat": "Top: Banswada White (Mirror Buffing)\nLegs: Mild Steel (ICA VMA 3010 Creativa Antique Satin Metal)\nSupport: 12mm MDF (White Matt Duco)",
-        "sz": "Outer: W63.5\" x D38\" x H18\"\nOval Accent: W20.5\" x D12\" x H12\"\nRound Accent: W20\" x D\" x H\"",
-        "fld": "https://drive.google.com/drive/folders/12u54yK2Ps3vYVEHURg-QY3MsS4SEjXg7",
-        "des": "Tanmay Shah",
-        "dl": "19-Aug-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "F.F. Living Room",
-        "v": {
-          "c": "15-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "022622",
         "prod": "Vitez",
         "var": "Valentina",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260826_134835_594858_Screenshot_2026-08-26_134529.png",
@@ -823,27 +802,6 @@
           "c": "10-Dec-2026",
           "a": "",
           "rm": "metal frame in 20x20 ms square pipe"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072612",
-        "prod": "Nigma",
-        "var": "Marc",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260416_193555_605938_jpeg-optimizer_terracotta_lounge_rule_a_plain_background.jpeg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Harmel Home H2337 236-2)\nBase: Stainless Steel 304 Matt (Gold PVD)\n1 Medium Rectangular Kidney Pillow: Foam Upholstery ()",
-        "sz": "Outer: W31\" x D36.5\" x H36.5\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1qcqnsEDljR_Y2HWSGxG0Fj6-QtvOC63o",
-        "des": "Shivani Oza",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Lounge Accent Chair",
-        "v": {
-          "c": "12-Oct-2026",
-          "a": "",
-          "rm": "metal frame ss gold pvd matt"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -6030,6 +5988,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-10T13:22:24.115Z"
+    "timestamp": "2026-12-10T13:38:06.117Z"
   }
 }
