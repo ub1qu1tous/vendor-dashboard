@@ -3965,6 +3965,27 @@
       },
       {
         "op": "122217",
+        "prod": "Saoirse",
+        "var": "Upsilon",
+        "url": "https://i.ibb.co/b5200B8/0001.jpg",
+        "cat": "Accent Tables",
+        "mat": "Top: 8mm Glass (Black Tinted)\nBase: HDHMR (Finish TBC)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W18\" x D18\" x H22.5\"",
+        "fld": "https://drive.google.com/drive/folders/1Q8XzH-VgFvA-5KlvpaRfGmk2Hb5hpYqn",
+        "des": "Tanmay Shah",
+        "dl": "10-Sept-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Reception Area",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122217",
         "prod": "Snapdragon",
         "var": "Walmsley",
         "url": "https://i.ibb.co/2Z2NZc7/0002.jpg",
@@ -5841,6 +5862,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-10T05:37:26.849Z"
+    "timestamp": "2026-12-10T05:52:21.679Z"
   }
 }
