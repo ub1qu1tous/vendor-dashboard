@@ -342,48 +342,6 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
       {
-        "op": "072605",
-        "prod": "Colbert",
-        "var": "Geoff",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261010_150818_619277_pasted_image_1791625096844.png",
-        "cat": "Accent Tables",
-        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Sheesham (Peca)",
-        "sz": "Outer: W18\" x D18\" x H24\"",
-        "fld": "https://drive.google.com/drive/folders/1wTml4kA3xUQ4PJNZ1e6OpJfuAbvIBC2D",
-        "des": "Dilip Jangir",
-        "dl": "04-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "peca"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
-        "op": "072605",
-        "prod": "Colbert",
-        "var": "Sylvia",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261010_151727_068947_pasted_image_1791625645648.png",
-        "cat": "Accent Tables",
-        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Sheesham (Peca)",
-        "sz": "Outer: W18\" x D18\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1tCLVSCMU6ck3eo0rQOFlh99kOs0oL-uY",
-        "des": "Dilip Jangir",
-        "dl": "03-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "peca"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
         "op": "072608",
         "prod": "Tauris",
         "var": "Cormac",
@@ -697,27 +655,6 @@
           "c": "",
           "a": "",
           "rm": "2 frame need to make new"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "062603",
-        "prod": "Milano",
-        "var": "Klingon",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
-        "cat": "Dining Chairs",
-        "mat": "Frame: Indian Teak (Suncity)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 18.5\"",
-        "fld": "https://drive.google.com/drive/u/1/folders/1oZKdOks7q8ija_J7QuND-Dyl1rPYlgDS",
-        "des": "Saniya Deshpande",
-        "dl": "22-Mar-2023",
-        "q": 6,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Room Dining Chairs",
-        "v": {
-          "c": "05-Dec-2026",
-          "a": "",
-          "rm": "ss 12mm dia pipe 420mm length both side tapping 6mm , Qty= 6, 20 mm dia  washer ss with 7mm hole qty= 20  "
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -5827,29 +5764,6 @@
         "vendorDisplayName": "Vishwakarma Glass"
       }
     ],
-    "casa_creations": [
-      {
-        "op": "062612",
-        "prod": "Highrose",
-        "var": "Rusts",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261006_101917_340578_Highrose_Rusts.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: White Oak (Black)\nSeat: Ply & Foam Upholstery (Choice of Fabric)\nHandle: Ply & Foam Upholstery (Choice of Fabric)\nHandle: Leatherette (Tan Faux Leather)\nBase: Stainless Steel 304 Matt (Antique Brass)",
-        "sz": "Outer: W34\" x D35\" x H29\"",
-        "fld": "https://drive.google.com/drive/folders/18XzowNy1yFmcNQpHswvmm2ZgugGFSJCU",
-        "des": "Tanmay Shah",
-        "dl": "04-Oct-2026",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "03-Oct-2026",
-          "a": "",
-          "rm": "metal part with antique brass matt finish for 2 chairs"
-        },
-        "vendorDisplayName": "Casa Creations"
-      }
-    ],
     "nishant_cnc": [
       {
         "op": "072605",
@@ -5988,6 +5902,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-10T13:38:06.117Z"
+    "timestamp": "2026-12-10T13:52:55.861Z"
   }
 }
