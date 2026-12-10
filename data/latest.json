@@ -191,6 +191,27 @@
           "rm": ""
         },
         "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
+        "op": "112623",
+        "prod": "Asperula",
+        "var": "Bliss",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260709_111257_617743_Screenshot_2026-07-09_111133.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Recycled Teak (Suncity)\nSeat: Ply & Foam Upholstery (Odeon Collection 704)\nWeaving: Pre-woven Rattan (Clear Lacquered)\nCap: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W29.3\" x D29\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1GXQRZ1W_jIpagOcLcz0ZJ1YklEZTVoF0",
+        "des": "Akarsha Jha",
+        "dl": "17-Jun-2023",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "Need cushions 14x14 inch\nFabric will provided by client",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
       }
     ],
     "krishna_furnitech_polish": [
@@ -527,6 +548,27 @@
           "c": "",
           "a": "",
           "rm": ""
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": "112623",
+        "prod": "Asperula",
+        "var": "Bliss",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260709_111257_617743_Screenshot_2026-07-09_111133.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Recycled Teak (Suncity)\nSeat: Ply & Foam Upholstery (Odeon Collection 704)\nWeaving: Pre-woven Rattan (Clear Lacquered)\nCap: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W29.3\" x D29\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1GXQRZ1W_jIpagOcLcz0ZJ1YklEZTVoF0",
+        "des": "Akarsha Jha",
+        "dl": "17-Jun-2023",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "Need cushions 14x14 inch\nFabric will provided by client",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Krishna Furnitech - Polish"
       }
@@ -3332,6 +3374,27 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
+        "op": "112623",
+        "prod": "Asperula",
+        "var": "Bliss",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260709_111257_617743_Screenshot_2026-07-09_111133.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Recycled Teak (Suncity)\nSeat: Ply & Foam Upholstery (Odeon Collection 704)\nWeaving: Pre-woven Rattan (Clear Lacquered)\nCap: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W29.3\" x D29\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1GXQRZ1W_jIpagOcLcz0ZJ1YklEZTVoF0",
+        "des": "Akarsha Jha",
+        "dl": "17-Jun-2023",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "Need cushions 14x14 inch\nFabric will provided by client",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
         "op": "122217",
         "prod": "Nimbus",
         "var": "Oliver",
@@ -5051,6 +5114,27 @@
         "vendorDisplayName": "Client/Fabric"
       },
       {
+        "op": "112623",
+        "prod": "Asperula",
+        "var": "Bliss",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260709_111257_617743_Screenshot_2026-07-09_111133.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Recycled Teak (Suncity)\nSeat: Ply & Foam Upholstery (Odeon Collection 704)\nWeaving: Pre-woven Rattan (Clear Lacquered)\nCap: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W29.3\" x D29\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1GXQRZ1W_jIpagOcLcz0ZJ1YklEZTVoF0",
+        "des": "Akarsha Jha",
+        "dl": "17-Jun-2023",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "Need cushions 14x14 inch\nFabric will provided by client",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "2 pc - 2m fabric for chairs cushion 14x14 inch\n1m cushion fabric additional"
+        },
+        "vendorDisplayName": "Client/Fabric"
+      },
+      {
         "op": "122522",
         "prod": "Umbrella",
         "var": "Insignia",
@@ -5946,6 +6030,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-10T10:41:02.468Z"
+    "timestamp": "2026-12-10T11:07:26.085Z"
   }
 }
