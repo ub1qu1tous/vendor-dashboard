@@ -100,7 +100,7 @@
         "dl": "27-Nov-2026",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Master's Room Nightstands",
+        "cr": "Master's Room - Media Consoles",
         "v": {
           "c": "05-Dec-2026",
           "a": "",
@@ -121,7 +121,7 @@
         "dl": "27-Nov-2026",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Master's Room Wardrobes",
+        "cr": "Master's Room - Nightstands",
         "v": {
           "c": "05-Dec-2026",
           "a": "",
@@ -650,7 +650,7 @@
         "dl": "04-Dec-2022",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Dining Room Dining Tables",
+        "cr": "Dining Room - Accent Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -671,7 +671,7 @@
         "dl": "27-Nov-2026",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Master's Room Wardrobes",
+        "cr": "Master's Room - Nightstands",
         "v": {
           "c": "05-Dec-2026",
           "a": "",
@@ -1072,7 +1072,7 @@
         "dl": "20-Feb-2024",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Guest's Room Beds",
+        "cr": "Guest's Room - Nightstands",
         "v": {
           "c": "",
           "a": "",
@@ -1998,7 +1998,7 @@
         "dl": "22-Mar-2023",
         "q": 6,
         "pm": "Maulik Parmar",
-        "cr": "Dining Room Dining Chairs",
+        "cr": "Dining Room - Dining Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -2945,7 +2945,7 @@
         "dl": "04-Dec-2022",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Dining Room Dining Tables",
+        "cr": "Dining Room - Accent Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -2966,7 +2966,7 @@
         "dl": "",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Living Room Accent Chairs",
+        "cr": "Living Room - Accent Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -3598,7 +3598,7 @@
         "dl": "",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Living Room Accent Chairs",
+        "cr": "Living Room - Accent Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -5518,7 +5518,7 @@
         "dl": "28-Nov-2026",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Kids Room Beds",
+        "cr": "Kids Room - Beds",
         "v": {
           "c": "",
           "a": "",
@@ -5627,7 +5627,7 @@
         "dl": "",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Living Room Accent Chairs",
+        "cr": "Living Room - Accent Chairs",
         "v": {
           "c": "",
           "a": "",
@@ -5879,6 +5879,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-12T10:07:50.367Z"
+    "timestamp": "2026-12-12T10:28:49.934Z"
   }
 }
