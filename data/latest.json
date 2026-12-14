@@ -509,6 +509,27 @@
       },
       {
         "op": "072612",
+        "prod": "Rosenfeld",
+        "var": "Finch",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20250922_164654_572539_pasted_image_1758539819298.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: Burma Border Teak (Natural)\nLegs: Burma Border Teak (Natural)",
+        "sz": "Outer: W24\" x D16\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1grRYpp4hqpZ608VeXSQcn9lGQPHsz9yZ",
+        "des": "Hetvi Shah",
+        "dl": "30-Sept-2025",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": ""
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
         "prod": "Sinonimos",
         "var": "Indiana",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260210_115852_454073_pasted_image_1770704960830.png",
@@ -2133,27 +2154,6 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
-        "op": "072612",
-        "prod": "Shinjen",
-        "var": "Cyril",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
-        "cat": "Accent Tables",
-        "mat": "Structure: Sheesham (Harvest)",
-        "sz": "Outer: W24\" x D24\" x H24\"",
-        "fld": "https://drive.google.com/drive/folders/1fvH9daaR3c9ynK2Sif8rbfb0p0JMrGMi",
-        "des": "Tanmay Shah",
-        "dl": "07-Oct-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Accent Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
         "op": "102607",
         "prod": "Perla",
         "var": "Kos",
@@ -2169,48 +2169,6 @@
         "cr": "",
         "v": {
           "c": "13-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "102612",
-        "prod": "Schuster",
-        "var": "Chantilly",
-        "url": "https://i.ibb.co/vjQqdQg/0003.jpg",
-        "cat": "Coffee Tables",
-        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Mild Steel (Black Powder Coat)\nLegs: White Ash (Suncity)",
-        "sz": "Outer: W34\" x D34\" x H14\"",
-        "fld": "https://drive.google.com/drive/u/1/folders/1DqXmlp9F90NuLDUcsjfYBCLGaIJfBIHo",
-        "des": "Parthsarthi Suthar",
-        "dl": "08-Jun-2021",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "102614",
-        "prod": "Osaka",
-        "var": "Voorp",
-        "url": "https://i.ibb.co/X3wwDDJ/0002.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Frame: White Oak (Smoke Grey)\nSeat: Ply & Foam Upholstery (D'Decor Aura Splendor Sr No 103)\nBackrest: Ply & Foam Upholstery (The White AW-76)",
-        "sz": "Outer: W32\" x D36\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1nOI-S4k4UZeWc8eaGjJJdkWKgAfVv0Zs",
-        "des": "Parth Gada",
-        "dl": "10-Jan-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
           "a": "",
           "rm": "no special instructions"
         },
@@ -3405,27 +3363,6 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "102614",
-        "prod": "Osaka",
-        "var": "Voorp",
-        "url": "https://i.ibb.co/X3wwDDJ/0002.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Frame: White Oak (Smoke Grey)\nSeat: Ply & Foam Upholstery (D'Decor Aura Splendor Sr No 103)\nBackrest: Ply & Foam Upholstery (The White AW-76)",
-        "sz": "Outer: W32\" x D36\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1nOI-S4k4UZeWc8eaGjJJdkWKgAfVv0Zs",
-        "des": "Parth Gada",
-        "dl": "10-Jan-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
       }
     ],
     "aidan_dudy": [
@@ -3955,27 +3892,6 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
-        "op": "102614",
-        "prod": "Osaka",
-        "var": "Voorp",
-        "url": "https://i.ibb.co/X3wwDDJ/0002.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Frame: White Oak (Smoke Grey)\nSeat: Ply & Foam Upholstery (D'Decor Aura Splendor Sr No 103)\nBackrest: Ply & Foam Upholstery (The White AW-76)",
-        "sz": "Outer: W32\" x D36\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1nOI-S4k4UZeWc8eaGjJJdkWKgAfVv0Zs",
-        "des": "Parth Gada",
-        "dl": "10-Jan-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
         "op": "112604",
         "prod": "Silverleaf",
         "var": "Justo",
@@ -4310,6 +4226,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Parents Bedroom Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": "072612",
+        "prod": "Shinjen",
+        "var": "Cyril",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
+        "cat": "Accent Tables",
+        "mat": "Structure: Sheesham (Harvest)",
+        "sz": "Outer: W24\" x D24\" x H24\"",
+        "fld": "https://drive.google.com/drive/folders/1fvH9daaR3c9ynK2Sif8rbfb0p0JMrGMi",
+        "des": "Tanmay Shah",
+        "dl": "07-Oct-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Table",
         "v": {
           "c": "",
           "a": "",
@@ -5046,6 +4983,27 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
+        "op": "072612",
+        "prod": "Shinjen",
+        "var": "Cyril",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
+        "cat": "Accent Tables",
+        "mat": "Structure: Sheesham (Harvest)",
+        "sz": "Outer: W24\" x D24\" x H24\"",
+        "fld": "https://drive.google.com/drive/folders/1fvH9daaR3c9ynK2Sif8rbfb0p0JMrGMi",
+        "des": "Tanmay Shah",
+        "dl": "07-Oct-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
         "op": "112619",
         "prod": "Sumruss",
         "var": "Groot",
@@ -5375,6 +5333,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-14T13:22:19.381Z"
+    "timestamp": "2026-12-14T13:37:23.699Z"
   }
 }
