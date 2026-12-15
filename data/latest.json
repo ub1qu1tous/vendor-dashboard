@@ -2964,6 +2964,27 @@
         "vendorDisplayName": "Client/Fabric"
       },
       {
+        "op": "112623",
+        "prod": "Gregory",
+        "var": "Fiesta",
+        "url": "https://i.ibb.co/rFZYcyk/c0002IBB.jpg",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Burma Border Teak (Natural)\nSeat: Foam Upholstery (ALURR 59 DISKIT)\n1 Centre Cushion: Recron Filling (ALURR 61 TREVI)",
+        "sz": "Outer: W28.5\" x D30.5\" x H31\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1H1puCOPpPi17lsLenimJebGHJ-AmkQh0",
+        "des": "Vikas Jangir",
+        "dl": "02-Jan-2010",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "3 mtr each Fabric COM from Client",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "30/11: Fabric received and given to Ramdevbhai"
+        },
+        "vendorDisplayName": "Client/Fabric"
+      },
+      {
         "op": "122522",
         "prod": "Umbrella",
         "var": "Insignia",
@@ -5195,27 +5216,6 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
-        "op": "112623",
-        "prod": "Gregory",
-        "var": "Fiesta",
-        "url": "https://i.ibb.co/rFZYcyk/c0002IBB.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Burma Border Teak (Natural)\nSeat: Foam Upholstery (ALURR 59 DISKIT)\n1 Centre Cushion: Recron Filling (ALURR 61 TREVI)",
-        "sz": "Outer: W28.5\" x D30.5\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1H1puCOPpPi17lsLenimJebGHJ-AmkQh0",
-        "des": "Vikas Jangir",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "3 mtr each Fabric COM from Client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": ""
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
         "op": "122611",
         "prod": "Malmo",
         "var": "Deepa",
@@ -5394,6 +5394,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-15T07:37:26.553Z"
+    "timestamp": "2026-12-15T07:52:28.817Z"
   }
 }
