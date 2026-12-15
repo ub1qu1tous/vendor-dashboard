@@ -214,6 +214,27 @@
         "vendorDisplayName": "AWS"
       },
       {
+        "op": "062603",
+        "prod": "Decker",
+        "var": "Yumyum",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183105_736165_Screenshot_2026-11-19_183018.png",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nBase: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/12HHgXHbD4G91N_qxqc6dwwCkWeArwP9I",
+        "des": "Maulik Parmar",
+        "dl": "04-Dec-2022",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room - Accent Chairs",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
         "op": "072409",
         "prod": "Carnival",
         "var": "Turkey",
@@ -1332,6 +1353,27 @@
       },
       {
         "op": "062603",
+        "prod": "Miu",
+        "var": "Summit",
+        "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
+        "cat": "Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (D'Decor Ballard Sr No 36)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W84\" x D30\" x H30\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1itY-lZMw0JZdK6bhh8W9SQrRG_RjbIND",
+        "des": "Akarsha Jha",
+        "dl": "11-Apr-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "062603",
         "prod": "Rosemare",
         "var": "Otra",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103852_958343_Screenshot_2026-11-20_103808.png",
@@ -1346,27 +1388,6 @@
         "cr": "Master's Room - Nightstands",
         "v": {
           "c": "05-Dec-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072605",
-        "prod": "Holl",
-        "var": "Dwight",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261009_162404_748415_Screenshot_2026-10-09_161149.png",
-        "cat": "Mirrors",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
-        "sz": "Outer: W30\" x D1\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1yVHQLuTK0n0pRBX_E5-QArkPYg0qI39Y",
-        "des": "Dilip Jangir",
-        "dl": "17-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "20-Nov-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -1621,27 +1642,6 @@
         "cr": "Son's Bedroom",
         "v": {
           "c": "16-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
-        "op": "072605",
-        "prod": "Holl",
-        "var": "Dwight",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261009_162404_748415_Screenshot_2026-10-09_161149.png",
-        "cat": "Mirrors",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
-        "sz": "Outer: W30\" x D1\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1yVHQLuTK0n0pRBX_E5-QArkPYg0qI39Y",
-        "des": "Dilip Jangir",
-        "dl": "17-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "20-Nov-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -3218,6 +3218,48 @@
         "vendorDisplayName": "Aavaran"
       },
       {
+        "op": "062603",
+        "prod": "Fumui",
+        "var": "Typex",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_173850_003592_Screenshot_2026-11-19_173833.png",
+        "cat": "Back Panels",
+        "mat": "Headboard: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W132\" x D2\" x H28\"",
+        "fld": "https://drive.google.com/drive/folders/1nPQHh1xIjgQjR8QRampHP-2iJG2YpVol",
+        "des": "Maulik Parmar",
+        "dl": "03-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room - Back Panels",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
+        "prod": "Miu",
+        "var": "Summit",
+        "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
+        "cat": "Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (D'Decor Ballard Sr No 36)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W84\" x D30\" x H30\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1itY-lZMw0JZdK6bhh8W9SQrRG_RjbIND",
+        "des": "Akarsha Jha",
+        "dl": "11-Apr-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
         "op": "072420",
         "prod": "Lantana",
         "var": "Purcell",
@@ -3746,27 +3788,6 @@
       },
       {
         "op": "062603",
-        "prod": "Decker",
-        "var": "Yumyum",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183105_736165_Screenshot_2026-11-19_183018.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/12HHgXHbD4G91N_qxqc6dwwCkWeArwP9I",
-        "des": "Maulik Parmar",
-        "dl": "04-Dec-2022",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Room - Accent Chairs",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
-        "op": "062603",
         "prod": "Dorjee",
         "var": "Ewan",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
@@ -3779,6 +3800,48 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Living Room - Accent Chairs",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
+        "prod": "Fumui",
+        "var": "Typex",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_173850_003592_Screenshot_2026-11-19_173833.png",
+        "cat": "Back Panels",
+        "mat": "Headboard: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W132\" x D2\" x H28\"",
+        "fld": "https://drive.google.com/drive/folders/1nPQHh1xIjgQjR8QRampHP-2iJG2YpVol",
+        "des": "Maulik Parmar",
+        "dl": "03-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room - Back Panels",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
+        "prod": "Miu",
+        "var": "Summit",
+        "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
+        "cat": "Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (D'Decor Ballard Sr No 36)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W84\" x D30\" x H30\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1itY-lZMw0JZdK6bhh8W9SQrRG_RjbIND",
+        "des": "Akarsha Jha",
+        "dl": "11-Apr-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Sofas",
         "v": {
           "c": "",
           "a": "",
@@ -4834,27 +4897,6 @@
         "vendorDisplayName": "Vishwakarma Glass"
       },
       {
-        "op": "072605",
-        "prod": "Holl",
-        "var": "Dwight",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261009_162404_748415_Screenshot_2026-10-09_161149.png",
-        "cat": "Mirrors",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
-        "sz": "Outer: W30\" x D1\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1yVHQLuTK0n0pRBX_E5-QArkPYg0qI39Y",
-        "des": "Dilip Jangir",
-        "dl": "17-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "20-Nov-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vishwakarma Glass"
-      },
-      {
         "op": "072611",
         "prod": "Rozner",
         "var": "Walmsley",
@@ -4937,6 +4979,92 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Vishwakarma Glass"
+      }
+    ],
+    "surat_pvd": [
+      {
+        "op": "062603",
+        "prod": "Miu",
+        "var": "Summit",
+        "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
+        "cat": "Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (D'Decor Ballard Sr No 36)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W84\" x D30\" x H30\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1itY-lZMw0JZdK6bhh8W9SQrRG_RjbIND",
+        "des": "Akarsha Jha",
+        "dl": "11-Apr-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "072610",
+        "prod": "Susan",
+        "var": "Redcedar",
+        "url": "https://i.ibb.co/YNt9474/0002.jpg",
+        "cat": "Dining Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W19.5\" x D23.5\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1fAQMhVEyEm9FALTyX6bwBGbxhIBfiUA1",
+        "des": "Pradeep Kumar",
+        "dl": "13-Sept-2018",
+        "q": 16,
+        "pm": "Maulik Parmar",
+        "cr": "Fabric Required: 1.5 meters",
+        "v": {
+          "c": "11-Aug-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "092601",
+        "prod": "Canopy",
+        "var": "Adi",
+        "url": "https://i.ibb.co/JWysGYqw/0001.jpg",
+        "cat": "Console Tables",
+        "mat": "Top: Mild Steel (Weathered)\nSupport: Sandstone (Mirror Buffing)\nLegs: Stainless Steel 304 Matt (Gold PVD)\nMounting: Recycled Teak (Natural)",
+        "sz": "Outer: W72\" x D21\" x H36\"",
+        "fld": "https://drive.google.com/drive/folders/1MVJFgYLb0ArI-LxmLFShRpC-2IoBIrjP",
+        "des": "Hetvi Shah",
+        "dl": "05-Sept-2024",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "122217",
+        "prod": "Abuja",
+        "var": "Leben",
+        "url": "https://i.ibb.co/5xmvQMP/0002.jpg",
+        "cat": "Study Tables",
+        "mat": "Top: 10mm Glass (Black Tinted)\nCarcass: Indian Teak (Jacobean)\nFrame: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W60\" x D24\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1sTatxjOmwLLnzX__RsnyZJ0VHoHzzu2e",
+        "des": "Hetvi Shah",
+        "dl": "27-Aug-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Accounts Cabin",
+        "v": {
+          "c": "05-Nov-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
       }
     ],
     "vittal_wood_tech": [
@@ -5130,94 +5258,6 @@
         "vendorDisplayName": "Vittal Wood-tech"
       }
     ],
-    "nishant_cnc": [
-      {
-        "op": "072605",
-        "prod": "Holl",
-        "var": "Dwight",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261009_162404_748415_Screenshot_2026-10-09_161149.png",
-        "cat": "Mirrors",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
-        "sz": "Outer: W30\" x D1\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1yVHQLuTK0n0pRBX_E5-QArkPYg0qI39Y",
-        "des": "Dilip Jangir",
-        "dl": "17-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "20-Nov-2026",
-          "a": "",
-          "rm": "12mm mdf round"
-        },
-        "vendorDisplayName": "Nishant CNC"
-      }
-    ],
-    "surat_pvd": [
-      {
-        "op": "072610",
-        "prod": "Susan",
-        "var": "Redcedar",
-        "url": "https://i.ibb.co/YNt9474/0002.jpg",
-        "cat": "Dining Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W19.5\" x D23.5\" x H34\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1fAQMhVEyEm9FALTyX6bwBGbxhIBfiUA1",
-        "des": "Pradeep Kumar",
-        "dl": "13-Sept-2018",
-        "q": 16,
-        "pm": "Maulik Parmar",
-        "cr": "Fabric Required: 1.5 meters",
-        "v": {
-          "c": "11-Aug-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Surat PVD"
-      },
-      {
-        "op": "092601",
-        "prod": "Canopy",
-        "var": "Adi",
-        "url": "https://i.ibb.co/JWysGYqw/0001.jpg",
-        "cat": "Console Tables",
-        "mat": "Top: Mild Steel (Weathered)\nSupport: Sandstone (Mirror Buffing)\nLegs: Stainless Steel 304 Matt (Gold PVD)\nMounting: Recycled Teak (Natural)",
-        "sz": "Outer: W72\" x D21\" x H36\"",
-        "fld": "https://drive.google.com/drive/folders/1MVJFgYLb0ArI-LxmLFShRpC-2IoBIrjP",
-        "des": "Hetvi Shah",
-        "dl": "05-Sept-2024",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Surat PVD"
-      },
-      {
-        "op": "122217",
-        "prod": "Abuja",
-        "var": "Leben",
-        "url": "https://i.ibb.co/5xmvQMP/0002.jpg",
-        "cat": "Study Tables",
-        "mat": "Top: 10mm Glass (Black Tinted)\nCarcass: Indian Teak (Jacobean)\nFrame: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W60\" x D24\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1sTatxjOmwLLnzX__RsnyZJ0VHoHzzu2e",
-        "des": "Hetvi Shah",
-        "dl": "27-Aug-2024",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Accounts Cabin",
-        "v": {
-          "c": "05-Nov-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Surat PVD"
-      }
-    ],
     "fs_sofa_legs": [
       {
         "op": "072612",
@@ -5354,6 +5394,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-15T06:37:23.170Z"
+    "timestamp": "2026-12-15T06:54:01.485Z"
   }
 }
