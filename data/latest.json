@@ -2113,6 +2113,27 @@
       },
       {
         "op": "072612",
+        "prod": "Dorothy",
+        "var": "Bagel",
+        "url": "https://i.ibb.co/yskJF0g/Bagel-1.jpg",
+        "cat": "Accent Tables",
+        "mat": "Top: White Oak (Natural)\nBase: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W16\" x D16\" x H20\"",
+        "fld": "https://drive.google.com/drive/folders/1hZzHp2z6_ewkmD7Twc3aO0wxKErhmIJA",
+        "des": "Tarishi Rathore",
+        "dl": "28-Dec-2021",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "072612",
         "prod": "Matias",
         "var": "Wren",
         "url": "https://i.ibb.co/bNZ0Zrj/0002.jpg",
@@ -5373,6 +5394,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-16T06:22:19.824Z"
+    "timestamp": "2026-12-16T06:37:21.623Z"
   }
 }
