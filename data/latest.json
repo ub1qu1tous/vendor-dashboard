@@ -1014,6 +1014,27 @@
         "vendorDisplayName": "Vipra"
       },
       {
+        "op": "022622",
+        "prod": "Tillian",
+        "var": "Cory",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261216_125439_843880_Screenshot_2026-12-16_125310.png",
+        "cat": "Temple Units",
+        "mat": "Top: Marble TBC (Mirror Buffing)\nCarcass: HDHMR (White PU)\nShutter: Fluted HDHMR (White PU)\nDrawer Fascia: Fluted HDHMR (White PU)\nInternal Carcass: 16mm Plywood (Deluxe-02 Frosty White)",
+        "sz": "Outer: W59\" x D21\" x H24\"",
+        "fld": "https://drive.google.com/drive/folders/1y9_HAEDyxdU-u3pqTWae4QEPYii4u58A",
+        "des": "IK Architects",
+        "dl": "16-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Temple Unit",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
         "op": "072611",
         "prod": "Rozner",
         "var": "Walmsley",
@@ -1457,27 +1478,6 @@
         "vendorDisplayName": "Arbuda Metal"
       },
       {
-        "op": "072612",
-        "prod": "Quentin",
-        "var": "Natsu",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164833_368619_Screenshot_2026-08-24_164815.png",
-        "cat": "Beds",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nBack Panel: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Mild Steel (Blackodise)\nMounting: Leatherette (Choice of Fabric)",
-        "sz": "Outer: W120\" x D1.5\" x H54\"\nPlatform: W\" x D\" x H\"\nMattress: W\" x D\" x H8\"",
-        "fld": "https://drive.google.com/drive/folders/1-D-KfbNCNLSe3ZXhS-aa8fo16GmS3LI_",
-        "des": "Rohan Parmar",
-        "dl": "04-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Guest Bedroom King Bed",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
         "op": "102607",
         "prod": "Perla",
         "var": "Kos",
@@ -1663,27 +1663,6 @@
         "cr": "Son's Bedroom",
         "v": {
           "c": "16-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
-        "op": "072612",
-        "prod": "Quentin",
-        "var": "Natsu",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164833_368619_Screenshot_2026-08-24_164815.png",
-        "cat": "Beds",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nBack Panel: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Mild Steel (Blackodise)\nMounting: Leatherette (Choice of Fabric)",
-        "sz": "Outer: W120\" x D1.5\" x H54\"\nPlatform: W\" x D\" x H\"\nMattress: W\" x D\" x H8\"",
-        "fld": "https://drive.google.com/drive/folders/1-D-KfbNCNLSe3ZXhS-aa8fo16GmS3LI_",
-        "des": "Rohan Parmar",
-        "dl": "04-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Guest Bedroom King Bed",
-        "v": {
-          "c": "",
           "a": "",
           "rm": "no special instructions"
         },
@@ -2610,6 +2589,27 @@
         "q": 2,
         "pm": "Maulik Parmar",
         "cr": "Guest Bedroom Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Manish Marble (Jaipur)"
+      },
+      {
+        "op": "072612",
+        "prod": "Oscar",
+        "var": "Istred",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164209_489120_Screenshot_2026-08-24_164153.png",
+        "cat": "Console Tables",
+        "mat": "Structure: Sheesham (Harvest)\nTop: Banswada White (Mirror Buffing)",
+        "sz": "Outer: W60\" x D20\" x H34\"",
+        "fld": "https://drive.google.com/drive/folders/13vBZ1bGsUXHeoQMFCyzfGQwKW5s8PhPJ",
+        "des": "Shivani Oza",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parents Bedroom Media Console",
         "v": {
           "c": "",
           "a": "",
@@ -4403,27 +4403,6 @@
       },
       {
         "op": "072612",
-        "prod": "Oscar",
-        "var": "Istred",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_164209_489120_Screenshot_2026-08-24_164153.png",
-        "cat": "Console Tables",
-        "mat": "Structure: Sheesham (Harvest)\nTop: Banswada White (Mirror Buffing)",
-        "sz": "Outer: W60\" x D20\" x H34\"",
-        "fld": "https://drive.google.com/drive/folders/13vBZ1bGsUXHeoQMFCyzfGQwKW5s8PhPJ",
-        "des": "Shivani Oza",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Parents Bedroom Media Console",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
-        "op": "072612",
         "prod": "Shinjen",
         "var": "Cyril",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
@@ -5457,6 +5436,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-16T07:22:23.443Z"
+    "timestamp": "2026-12-16T07:41:05.540Z"
   }
 }
