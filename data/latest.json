@@ -235,6 +235,27 @@
         "vendorDisplayName": "AWS"
       },
       {
+        "op": "072407",
+        "prod": "Amithi",
+        "var": "Lux",
+        "url": "https://i.ibb.co/QvVKqjJ/a0001IBB.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: White Oak (Suncity)\nInternal Carcass: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W66\" x D18\" x H18.2\"\nTrunk: W63.5\" x D18\" x H12\"\nSeat Height: 18.2\"",
+        "fld": "https://drive.google.com/drive/folders/1rvoPnJMacDtdid4nRisn8Q_9NAR-e6Pq",
+        "des": "Hetvi Shah",
+        "dl": "24-Feb-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Bench - Timeline 10 Days",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Bench Frame"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
         "op": "072409",
         "prod": "Carnival",
         "var": "Turkey",
@@ -3913,6 +3934,27 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
+        "op": "072407",
+        "prod": "Amithi",
+        "var": "Lux",
+        "url": "https://i.ibb.co/QvVKqjJ/a0001IBB.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: White Oak (Suncity)\nInternal Carcass: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W66\" x D18\" x H18.2\"\nTrunk: W63.5\" x D18\" x H12\"\nSeat Height: 18.2\"",
+        "fld": "https://drive.google.com/drive/folders/1rvoPnJMacDtdid4nRisn8Q_9NAR-e6Pq",
+        "des": "Hetvi Shah",
+        "dl": "24-Feb-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Bench - Timeline 10 Days",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
         "op": "072612",
         "prod": "Almond",
         "var": "Ureta",
@@ -4314,6 +4356,27 @@
           "c": "",
           "a": "",
           "rm": "3 Shutters, White Wash Polish"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": "072407",
+        "prod": "Amithi",
+        "var": "Lux",
+        "url": "https://i.ibb.co/QvVKqjJ/a0001IBB.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: White Oak (Suncity)\nInternal Carcass: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W66\" x D18\" x H18.2\"\nTrunk: W63.5\" x D18\" x H12\"\nSeat Height: 18.2\"",
+        "fld": "https://drive.google.com/drive/folders/1rvoPnJMacDtdid4nRisn8Q_9NAR-e6Pq",
+        "des": "Hetvi Shah",
+        "dl": "24-Feb-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Bench - Timeline 10 Days",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Suncity Polish"
         },
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
@@ -5394,6 +5457,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-16T06:52:23.575Z"
+    "timestamp": "2026-12-16T07:09:50.193Z"
   }
 }
