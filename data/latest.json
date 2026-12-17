@@ -320,27 +320,6 @@
       },
       {
         "op": "072612",
-        "prod": "Armin",
-        "var": "Willis",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162737_907372_Screenshot_2026-08-24_162654.png",
-        "cat": "Coffee Tables",
-        "mat": "Top: White Oak (Harvest)\nBase: Sheesham (Black Matt)",
-        "sz": "Outer: W48\" x D48\" x H17\"",
-        "fld": "https://drive.google.com/drive/folders/1fMynkI-j6YmWkFnp1__xfw_pqVJFQrdD",
-        "des": "Tanmay Shah",
-        "dl": "09-Oct-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Coffee Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
         "prod": "Ayana",
         "var": "Faani",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260216_202051_691171_ayana_faani_nightstand_2048.png",
@@ -4361,6 +4340,27 @@
       },
       {
         "op": "072612",
+        "prod": "Armin",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162737_907372_Screenshot_2026-08-24_162654.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: White Oak (Harvest)\nBase: Sheesham (Black Matt)",
+        "sz": "Outer: W48\" x D48\" x H17\"",
+        "fld": "https://drive.google.com/drive/folders/1fMynkI-j6YmWkFnp1__xfw_pqVJFQrdD",
+        "des": "Tanmay Shah",
+        "dl": "09-Oct-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Coffee Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": "072612",
         "prod": "Shinjen",
         "var": "Cyril",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
@@ -5154,6 +5154,27 @@
       },
       {
         "op": "072612",
+        "prod": "Armin",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162737_907372_Screenshot_2026-08-24_162654.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: White Oak (Harvest)\nBase: Sheesham (Black Matt)",
+        "sz": "Outer: W48\" x D48\" x H17\"",
+        "fld": "https://drive.google.com/drive/folders/1fMynkI-j6YmWkFnp1__xfw_pqVJFQrdD",
+        "des": "Tanmay Shah",
+        "dl": "09-Oct-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Coffee Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
+        "op": "072612",
         "prod": "Levi",
         "var": "Fynn",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260817_173359_270934_pasted_image_1786968237606.png",
@@ -5394,6 +5415,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-17T05:07:24.081Z"
+    "timestamp": "2026-12-17T05:22:25.818Z"
   }
 }
