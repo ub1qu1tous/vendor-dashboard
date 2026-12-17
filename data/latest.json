@@ -1036,6 +1036,27 @@
       },
       {
         "op": "072611",
+        "prod": "Artemis",
+        "var": "Zuri",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_180231_231302_pasted_image_1796301150151.png",
+        "cat": "Console Tables",
+        "mat": "Top: Marble TBC (Mirror Buffing)\nBase: HDHMR (RAL/NCS Matt Polyurethane (PU))",
+        "sz": "Outer: W48\" x D18\" x H36\"",
+        "fld": "https://drive.google.com/drive/folders/1AT_Mt93_gVcG6u-MqNGwmrIx-9ltjd_M",
+        "des": "Dilip Jangir",
+        "dl": "02-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Console Table Foyer",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "PU colour sample required asap , push to open ,ventilation grill in both side vertical because it is a shoes cabinet"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
         "prod": "Rozner",
         "var": "Walmsley",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261202_111642_716475_Baa_Bathroom_Wardrobe_1.png",
@@ -5667,6 +5688,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-17T18:22:19.623Z"
+    "timestamp": "2026-12-17T18:37:21.610Z"
   }
 }
