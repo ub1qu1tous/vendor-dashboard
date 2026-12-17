@@ -214,6 +214,27 @@
         "vendorDisplayName": "AWS"
       },
       {
+        "op": "062603",
+        "prod": "Keelson",
+        "var": "Adelia",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20251110_132158_332514_pasted_image_1762761127115.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: Walnut Veneer (Natural)\nFrame: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W40\" x D40\" x H16\"",
+        "fld": "https://drive.google.com/drive/u/0/folders/1GPoefVMuRI4Io5jCHRZNB9uPcsurAu4u",
+        "des": "Tanmay Shah",
+        "dl": "12-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room - Coffee Tables",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
         "op": "072407",
         "prod": "Amithi",
         "var": "Lux",
@@ -985,6 +1006,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Temple Unit",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "062603",
+        "prod": "Bottego",
+        "var": "Komorebi",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_175742_690732_Screenshot_2026-11-19_175546.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 16mm Plywood (Teak Laminate)\nDrawer Internal: 16mm Plywood (Teak Laminate)",
+        "sz": "Outer: W12\" x D30\" x H9\"",
+        "fld": "https://drive.google.com/drive/folders/1auS2scBEfHzHZoIhEu3SuD7Z41AcOkWb",
+        "des": "Tanmay Shah",
+        "dl": "06-Dec-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room - Nightstands",
         "v": {
           "c": "",
           "a": "",
@@ -1882,6 +1924,69 @@
       },
       {
         "op": "062603",
+        "prod": "Brolin",
+        "var": "Groot",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_180109_902678_Screenshot_2026-11-19_175941.png",
+        "cat": "Sectional Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nServing Tray: Sheesham (Peca)",
+        "sz": "Outer: W143\" x D118\" x H27\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1_ZRCW3MrasZD8gCvVhNACvlUqvoF6JKO",
+        "des": "Tanmay Shah",
+        "dl": "10-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parent's Room - Sectional Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Legs"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "062603",
+        "prod": "Cray",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_092512_967716_Screenshot_2026-11-20_092410.png",
+        "cat": "Dining Tables",
+        "mat": "Top: Banswada White (Mirror Buffing)\nBase: Indian Teak (Suncity)\nFixture: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W66\" x D39\" x H31\"",
+        "fld": "https://drive.google.com/drive/folders/1FkCF0_uh3j9fKmIbGhH3mqTv8pJrEz_D",
+        "des": "Tanmay Shah",
+        "dl": "12-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parent's Room - Dining Tables",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "1. Top Banswada marble aapko hi dena hai\n2. Base \"Recycle teak Suncity\" ki jagah \"Sheesham Suncity\" bhi chalega\n3. Flutting nahi krni hai, plain rahega"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "062603",
+        "prod": "Jamuna",
+        "var": "Otra",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183436_986797_Screenshot_2026-11-19_183346.png",
+        "cat": "Storage Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W113\" x D85\" x H37\"\nMattress: W60\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1zuGQ3N8S4iK06XJ0g5uRbwgp6FnWdCpw",
+        "des": "Tanmay Shah",
+        "dl": "12-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Jahanvi's Room - Storage Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "legs"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "062603",
         "prod": "Milano",
         "var": "Klingon",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
@@ -1898,6 +2003,27 @@
           "c": "",
           "a": "",
           "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "062603",
+        "prod": "Saskia",
+        "var": "Hyde",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103530_138689_Screenshot_2026-11-20_103514.png",
+        "cat": "Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W100\" x D100\" x H42\"\nMattress: W72\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1dswf78k4KNEyrJshDC-iWqoaDFeNzcNP",
+        "des": "Tanmay Shah",
+        "dl": "13-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "legs"
         },
         "vendorDisplayName": "Krishna Furnitech"
       },
@@ -3198,6 +3324,48 @@
       },
       {
         "op": "062603",
+        "prod": "Ammersee",
+        "var": "Zuri",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_164040_484280_Screenshot_2026-11-19_163945.png",
+        "cat": "Storage Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W81\" x D85\" x H43\"\nMattress: W72\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1Ppc0yqCOenYyXwI4aBTKOZRSwh38zCWz",
+        "des": "Tanmay Shah",
+        "dl": "06-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parent's Room - Storage Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
+        "prod": "Brolin",
+        "var": "Groot",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_180109_902678_Screenshot_2026-11-19_175941.png",
+        "cat": "Sectional Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nServing Tray: Sheesham (Peca)",
+        "sz": "Outer: W143\" x D118\" x H27\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1_ZRCW3MrasZD8gCvVhNACvlUqvoF6JKO",
+        "des": "Tanmay Shah",
+        "dl": "10-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parent's Room - Sectional Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
         "prod": "Dorjee",
         "var": "Ewan",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
@@ -3240,6 +3408,27 @@
       },
       {
         "op": "062603",
+        "prod": "Jamuna",
+        "var": "Otra",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183436_986797_Screenshot_2026-11-19_183346.png",
+        "cat": "Storage Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W113\" x D85\" x H37\"\nMattress: W60\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1zuGQ3N8S4iK06XJ0g5uRbwgp6FnWdCpw",
+        "des": "Tanmay Shah",
+        "dl": "12-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Jahanvi's Room - Storage Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
         "prod": "Miu",
         "var": "Summit",
         "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
@@ -3252,6 +3441,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Master's Room - Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
+        "prod": "Saskia",
+        "var": "Hyde",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103530_138689_Screenshot_2026-11-20_103514.png",
+        "cat": "Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W100\" x D100\" x H42\"\nMattress: W72\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1dswf78k4KNEyrJshDC-iWqoaDFeNzcNP",
+        "des": "Tanmay Shah",
+        "dl": "13-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Beds",
         "v": {
           "c": "",
           "a": "",
@@ -3788,6 +3998,48 @@
       },
       {
         "op": "062603",
+        "prod": "Ammersee",
+        "var": "Zuri",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_164040_484280_Screenshot_2026-11-19_163945.png",
+        "cat": "Storage Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W81\" x D85\" x H43\"\nMattress: W72\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1Ppc0yqCOenYyXwI4aBTKOZRSwh38zCWz",
+        "des": "Tanmay Shah",
+        "dl": "06-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parent's Room - Storage Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
+        "prod": "Brolin",
+        "var": "Groot",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_180109_902678_Screenshot_2026-11-19_175941.png",
+        "cat": "Sectional Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nServing Tray: Sheesham (Peca)",
+        "sz": "Outer: W143\" x D118\" x H27\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1_ZRCW3MrasZD8gCvVhNACvlUqvoF6JKO",
+        "des": "Tanmay Shah",
+        "dl": "10-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Parent's Room - Sectional Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
         "prod": "Dorjee",
         "var": "Ewan",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
@@ -3830,6 +4082,27 @@
       },
       {
         "op": "062603",
+        "prod": "Jamuna",
+        "var": "Otra",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183436_986797_Screenshot_2026-11-19_183346.png",
+        "cat": "Storage Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W113\" x D85\" x H37\"\nMattress: W60\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1zuGQ3N8S4iK06XJ0g5uRbwgp6FnWdCpw",
+        "des": "Tanmay Shah",
+        "dl": "12-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Jahanvi's Room - Storage Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
         "prod": "Miu",
         "var": "Summit",
         "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
@@ -3842,6 +4115,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Master's Room - Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
+        "prod": "Saskia",
+        "var": "Hyde",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103530_138689_Screenshot_2026-11-20_103514.png",
+        "cat": "Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W100\" x D100\" x H42\"\nMattress: W72\" x D78\" x H8\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1dswf78k4KNEyrJshDC-iWqoaDFeNzcNP",
+        "des": "Tanmay Shah",
+        "dl": "13-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Beds",
         "v": {
           "c": "",
           "a": "",
@@ -5415,6 +5709,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-17T12:37:26.685Z"
+    "timestamp": "2026-12-17T12:53:46.421Z"
   }
 }
