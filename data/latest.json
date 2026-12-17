@@ -1331,27 +1331,6 @@
         "vendorDisplayName": "Arbuda Metal"
       },
       {
-        "op": "022622",
-        "prod": "Richy",
-        "var": "Venus",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260826_140549_541663_Screenshot_2026-08-26_140522.png",
-        "cat": "Benches",
-        "mat": "Seat: Ply & Foam Upholstery (Fabric TBC)\nLegs: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W60\" x D28\" x H25\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1p0xFmBYfk6wz3LxethhyhR4ARfXdiNtG",
-        "des": "Shrutika Joshi",
-        "dl": "15-Sept-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Son's Bedroom",
-        "v": {
-          "c": "15-Oct-2026",
-          "a": "",
-          "rm": "metal frame, sizes for in to in from the bench made "
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
         "op": "062509",
         "prod": "Youhall",
         "var": "Helix",
@@ -1408,9 +1387,9 @@
         "pm": "Maulik Parmar",
         "cr": "Master's Room - Sofas",
         "v": {
-          "c": "",
+          "c": "22-Dec-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "4 L 132mm height legs, 1 T center leg ss gold pvd"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -2979,27 +2958,6 @@
           "c": "",
           "a": "",
           "rm": "marble from site"
-        },
-        "vendorDisplayName": "Baba Marble"
-      },
-      {
-        "op": "062509",
-        "prod": "Dupont",
-        "var": "Fedora",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251218_145348_823908_pasted_image_1766049843313.png",
-        "cat": "Accent Tables",
-        "mat": "Top: Black Panda Marble (Mirror Buffing)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W16\" x D16\" x H24\"",
-        "fld": "https://drive.google.com/drive/folders/1jDfN6xOLFcTe0sHJ9lPOGZLIIFpFIdVt",
-        "des": "Jahanvi Bhavsar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom (FF) Accent Table",
-        "v": {
-          "c": "05-Mar-2026",
-          "a": "",
-          "rm": "kailsh marble work"
         },
         "vendorDisplayName": "Baba Marble"
       }
@@ -5709,6 +5667,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-17T18:07:31.505Z"
+    "timestamp": "2026-12-17T18:22:19.623Z"
   }
 }
