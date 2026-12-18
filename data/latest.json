@@ -1666,7 +1666,7 @@
         "v": {
           "c": "",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "Legs banane hai aur, Wooden round top alg se bnana hai."
         },
         "vendorDisplayName": "Krishna Furnitech"
       },
@@ -3430,6 +3430,27 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
+        "op": "022622",
+        "prod": "Vitro",
+        "var": "Swoon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260810_133253_396574_pasted_image_1786348971811.png",
+        "cat": "Ottomans",
+        "mat": "Seat: Ply & Foam Upholstery (Fabric TBC)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W19\" x D19\" x H17\"",
+        "fld": "https://drive.google.com/drive/folders/1yL6c5pDZzcs_FAC3047OKrtfUwCYRiis",
+        "des": "Shrutika Joshi",
+        "dl": "15-Sept-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "F.F. Guest Bedroom",
+        "v": {
+          "c": "12-Oct-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
         "op": "052306",
         "prod": "Mexico",
         "var": "Pendula",
@@ -5056,6 +5077,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-18T13:39:12.302Z"
+    "timestamp": "2026-12-18T13:52:23.256Z"
   }
 }
