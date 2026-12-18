@@ -5041,27 +5041,6 @@
     "jain_marble": [
       {
         "op": "062509",
-        "prod": "Dupont",
-        "var": "Fedora",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251218_145348_823908_pasted_image_1766049843313.png",
-        "cat": "Accent Tables",
-        "mat": "Top: Black Panda Marble (Mirror Buffing)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W16\" x D16\" x H24\"",
-        "fld": "https://drive.google.com/drive/folders/1jDfN6xOLFcTe0sHJ9lPOGZLIIFpFIdVt",
-        "des": "Jahanvi Bhavsar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom (FF) Accent Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Jain Marble"
-      },
-      {
-        "op": "062509",
         "prod": "Fibbsinn",
         "var": "Kos",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260319_115548_280003_pasted_image_1773901547501.png",
@@ -5646,6 +5625,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-18T07:07:26.810Z"
+    "timestamp": "2026-12-18T07:22:26.177Z"
   }
 }
