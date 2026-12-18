@@ -1040,7 +1040,7 @@
         "var": "Zuri",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261203_180231_231302_pasted_image_1796301150151.png",
         "cat": "Console Tables",
-        "mat": "Top: Marble TBC (Mirror Buffing)\nBase: HDHMR (RAL/NCS Matt Polyurethane (PU))",
+        "mat": "Top: HDHMR (NCS 3060 R)\nBase: HDHMR (NCS 3060 R)",
         "sz": "Outer: W48\" x D18\" x H36\"",
         "fld": "https://drive.google.com/drive/folders/1AT_Mt93_gVcG6u-MqNGwmrIx-9ltjd_M",
         "des": "Dilip Jangir",
@@ -5667,6 +5667,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-18T09:22:29.119Z"
+    "timestamp": "2026-12-18T09:37:25.762Z"
   }
 }
