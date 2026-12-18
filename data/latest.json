@@ -2448,6 +2448,27 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
+        "op": "122604",
+        "prod": "Raisin",
+        "var": "Wren",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261202_160232_751394_pasted_image_1796207550716.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: White Ash (Black Matt)",
+        "sz": "Outer: W52\" x D31\" x H15\"",
+        "fld": "https://drive.google.com/drive/folders/1SfAWpiylPC2PJrudiRv22i0XuXslTKOJ",
+        "des": "Tanmay Shah",
+        "dl": "15-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
         "op": "122620",
         "prod": "Sinyoret",
         "var": "Kos",
@@ -2782,6 +2803,27 @@
           "c": "15-Oct-2026",
           "a": "",
           "rm": "trevartine 422mm dia"
+        },
+        "vendorDisplayName": "Manish Marble (Jaipur)"
+      },
+      {
+        "op": "122604",
+        "prod": "Raisin",
+        "var": "Wren",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261202_160232_751394_pasted_image_1796207550716.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: White Ash (Black Matt)",
+        "sz": "Outer: W52\" x D31\" x H15\"",
+        "fld": "https://drive.google.com/drive/folders/1SfAWpiylPC2PJrudiRv22i0XuXslTKOJ",
+        "des": "Tanmay Shah",
+        "dl": "15-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Manish Marble (Jaipur)"
       }
@@ -5688,6 +5730,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-18T12:37:23.602Z"
+    "timestamp": "2026-12-18T13:09:20.579Z"
   }
 }
