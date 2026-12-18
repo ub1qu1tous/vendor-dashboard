@@ -2856,27 +2856,6 @@
       },
       {
         "op": "062509",
-        "prod": "Eduardia",
-        "var": "Koan",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251217_151618_853379_pasted_image_1765964794351.png",
-        "cat": "Ottomans",
-        "mat": "Base: Sheesham (Black Matt)\nSeat: Ply & Foam Upholstery (Choice of Fabric)",
-        "sz": "Outer: W16\" x D16\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1fXkb2EOo_PmEr_al7XJ6HkySz0PnRVLh",
-        "des": "Hetvi Shah",
-        "dl": "16-Feb-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Daughter Bedroom Ottoman",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Chhoturam"
-      },
-      {
-        "op": "062509",
         "prod": "Leeson",
         "var": "Voila",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260210_154619_191606_pasted_image_1770718601561.png",
@@ -3760,27 +3739,6 @@
         "cr": "Guest Bedroom Accent Chair",
         "v": {
           "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
-        "op": "062509",
-        "prod": "Eduardia",
-        "var": "Koan",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251217_151618_853379_pasted_image_1765964794351.png",
-        "cat": "Ottomans",
-        "mat": "Base: Sheesham (Black Matt)\nSeat: Ply & Foam Upholstery (Choice of Fabric)",
-        "sz": "Outer: W16\" x D16\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1fXkb2EOo_PmEr_al7XJ6HkySz0PnRVLh",
-        "des": "Hetvi Shah",
-        "dl": "16-Feb-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Daughter Bedroom Ottoman",
-        "v": {
-          "c": "12-Oct-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -5688,6 +5646,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-18T05:22:22.676Z"
+    "timestamp": "2026-12-18T05:37:22.956Z"
   }
 }
