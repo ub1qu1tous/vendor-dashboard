@@ -2280,6 +2280,27 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
+        "op": "112521",
+        "prod": "Sinyoret",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260305_120450_871731_pasted_image_1772692517519.png",
+        "cat": "Accessories",
+        "mat": "Backrest: Recycled Teak (Natural)",
+        "sz": "Outer: W38\" x D1.25\" x H2\"",
+        "fld": "https://drive.google.com/drive/folders/1xlUhOOa30XrGZXzq50XF9xei-cATBEvE",
+        "des": "Hetvi Shah",
+        "dl": "06-Mar-2026",
+        "q": 7,
+        "pm": "Dilip Jangir",
+        "cr": "Back supports",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
         "op": "112603",
         "prod": "Trevossa",
         "var": "Bliss",
@@ -5667,6 +5688,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-18T10:07:23.724Z"
+    "timestamp": "2026-12-18T10:22:24.593Z"
   }
 }
