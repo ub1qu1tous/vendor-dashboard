@@ -1120,6 +1120,27 @@
       },
       {
         "op": "122524",
+        "prod": "Bartlett",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261209_145611_309154_pasted_image_1796808370190.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: HDHMR (Finish TBC)\nBase: Stainless Steel 304 Matt (Black PVD)\nDrawer: 16mm Plywood (Tan-Fabric Laminate)\nDrawer Fascia: HDHMR (Finish TBC)",
+        "sz": "Outer: W22\" x D18\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/11h2wCpkETC_M2exa5aWs6m7wih1tqJzQ",
+        "des": "Parth Gada",
+        "dl": "26-Feb-2023",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "25-Nov-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "122524",
         "prod": "Zweil",
         "var": "Willis",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
@@ -1453,6 +1474,27 @@
           "c": "25-Nov-2026",
           "a": "",
           "rm": "metal ptta on top as per farma"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122524",
+        "prod": "Bartlett",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261209_145611_309154_pasted_image_1796808370190.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: HDHMR (Finish TBC)\nBase: Stainless Steel 304 Matt (Black PVD)\nDrawer: 16mm Plywood (Tan-Fabric Laminate)\nDrawer Fascia: HDHMR (Finish TBC)",
+        "sz": "Outer: W22\" x D18\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/11h2wCpkETC_M2exa5aWs6m7wih1tqJzQ",
+        "des": "Parth Gada",
+        "dl": "26-Feb-2023",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "25-Nov-2026",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -5446,6 +5488,27 @@
       },
       {
         "op": "122524",
+        "prod": "Bartlett",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261209_145611_309154_pasted_image_1796808370190.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: HDHMR (Finish TBC)\nBase: Stainless Steel 304 Matt (Black PVD)\nDrawer: 16mm Plywood (Tan-Fabric Laminate)\nDrawer Fascia: HDHMR (Finish TBC)",
+        "sz": "Outer: W22\" x D18\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/11h2wCpkETC_M2exa5aWs6m7wih1tqJzQ",
+        "des": "Parth Gada",
+        "dl": "26-Feb-2023",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "122524",
         "prod": "Zweil",
         "var": "Willis",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
@@ -5581,6 +5644,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-19T11:52:29.066Z"
+    "timestamp": "2026-12-19T12:15:08.938Z"
   }
 }
