@@ -1041,7 +1041,7 @@
         "url": "https://i.ibb.co/cXCjXLs/0002.jpg",
         "cat": "Nightstands",
         "mat": "Carcass: White Ash (Smoke Grey)\nDrawer Box: White Ash (Smoke Grey)\nFrame: Mild Steel (Black Powder Coat)\nCap: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"",
+        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"\nSeat Height: Carcase\"",
         "fld": "https://drive.google.com/drive/folders/1QSUfRuUJaoSpO-E-PrIbibeQSOPTbTMX",
         "des": "Parth Gada",
         "dl": "22-May-2022",
@@ -1337,7 +1337,7 @@
         "url": "https://i.ibb.co/cXCjXLs/0002.jpg",
         "cat": "Nightstands",
         "mat": "Carcass: White Ash (Smoke Grey)\nDrawer Box: White Ash (Smoke Grey)\nFrame: Mild Steel (Black Powder Coat)\nCap: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"",
+        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"\nSeat Height: Carcase\"",
         "fld": "https://drive.google.com/drive/folders/1QSUfRuUJaoSpO-E-PrIbibeQSOPTbTMX",
         "des": "Parth Gada",
         "dl": "22-May-2022",
@@ -2645,7 +2645,7 @@
         "url": "https://i.ibb.co/cXCjXLs/0002.jpg",
         "cat": "Nightstands",
         "mat": "Carcass: White Ash (Smoke Grey)\nDrawer Box: White Ash (Smoke Grey)\nFrame: Mild Steel (Black Powder Coat)\nCap: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"",
+        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"\nSeat Height: Carcase\"",
         "fld": "https://drive.google.com/drive/folders/1QSUfRuUJaoSpO-E-PrIbibeQSOPTbTMX",
         "des": "Parth Gada",
         "dl": "22-May-2022",
@@ -5245,6 +5245,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-19T09:07:20.449Z"
+    "timestamp": "2026-12-19T09:23:22.529Z"
   }
 }
