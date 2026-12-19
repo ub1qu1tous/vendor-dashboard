@@ -1117,6 +1117,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "122524",
+        "prod": "Zweil",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 12mm MDF (Finish TBC)\nShelf: 12mm MDF (Finish TBC)\nFrame: Stainless Steel 304 Matt (Rose Gold PVD)\nInternal Carcass: 12mm MDF (Tan-Fabric Laminate)\nDrawer Fascia: 12mm MDF (Finish TBC)",
+        "sz": "Outer: W18\" x D13\" x H16\"",
+        "fld": "https://drive.google.com/drive/folders/1ocDJFdAqjmaNgoGSe5GLHTY5fCBEed2Y",
+        "des": "Parth Gada",
+        "dl": "02-Jan-2010",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
       }
     ],
     "arbuda_metal": [
@@ -1432,6 +1453,27 @@
           "c": "25-Nov-2026",
           "a": "",
           "rm": "metal ptta on top as per farma"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122524",
+        "prod": "Zweil",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 12mm MDF (Finish TBC)\nShelf: 12mm MDF (Finish TBC)\nFrame: Stainless Steel 304 Matt (Rose Gold PVD)\nInternal Carcass: 12mm MDF (Tan-Fabric Laminate)\nDrawer Fascia: 12mm MDF (Finish TBC)",
+        "sz": "Outer: W18\" x D13\" x H16\"",
+        "fld": "https://drive.google.com/drive/folders/1ocDJFdAqjmaNgoGSe5GLHTY5fCBEed2Y",
+        "des": "Parth Gada",
+        "dl": "02-Jan-2010",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -3617,6 +3659,27 @@
         "vendorDisplayName": "Aavaran"
       },
       {
+        "op": "122524",
+        "prod": "Valeri",
+        "var": "Avocet",
+        "url": "https://i.ibb.co/PzGS9Z5J/01-Valeri-Bianca-Yug-s.jpg",
+        "cat": "Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nHeadboard: Ply & Foam Upholstery (Choice of Fabric)\n1 Centre Cushion: Foam Upholstery (Choice of Fabric)\nLegs: Indian Teak (Black Matt)",
+        "sz": "Outer: W78.75\" x D90.5\" x H40.5\"\nMattress: W72\" x D78\" x H6\"\nSeat Height: 20\"",
+        "fld": "https://drive.google.com/drive/folders/1CKP74b2RH5UiNO4mLju3zKIx8C0MTSbr",
+        "des": "Tarishi Rathore",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
         "op": "122604",
         "prod": "Jared",
         "var": "Lux",
@@ -5382,6 +5445,27 @@
         "vendorDisplayName": "Surat PVD"
       },
       {
+        "op": "122524",
+        "prod": "Zweil",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 12mm MDF (Finish TBC)\nShelf: 12mm MDF (Finish TBC)\nFrame: Stainless Steel 304 Matt (Rose Gold PVD)\nInternal Carcass: 12mm MDF (Tan-Fabric Laminate)\nDrawer Fascia: 12mm MDF (Finish TBC)",
+        "sz": "Outer: W18\" x D13\" x H16\"",
+        "fld": "https://drive.google.com/drive/folders/1ocDJFdAqjmaNgoGSe5GLHTY5fCBEed2Y",
+        "des": "Parth Gada",
+        "dl": "02-Jan-2010",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "rosegold finish"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
         "op": "122604",
         "prod": "Jared",
         "var": "Lux",
@@ -5497,6 +5581,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-19T11:37:26.034Z"
+    "timestamp": "2026-12-19T11:52:29.066Z"
   }
 }
