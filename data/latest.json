@@ -3363,6 +3363,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "122604",
+        "prod": "Jared",
+        "var": "Lux",
+        "url": "https://i.ibb.co/pb0Dq3X/0002.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nLegs: Stainless Steel 304 Matt (Black PVD)",
+        "sz": "Outer: W59\" x D19\" x H15\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1oR5dJbKScQt1qJKbEGFQl5WJpgSoLQ0R",
+        "des": "Maulik Parmar",
+        "dl": "17-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
       }
     ],
     "aidan_dudy": [
@@ -4035,6 +4056,27 @@
           "c": "",
           "a": "",
           "rm": "Structure seat height: 6.5\"\nMake based on farma\nOther images are there to make structure"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "122604",
+        "prod": "Jared",
+        "var": "Lux",
+        "url": "https://i.ibb.co/pb0Dq3X/0002.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nLegs: Stainless Steel 304 Matt (Black PVD)",
+        "sz": "Outer: W59\" x D19\" x H15\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1oR5dJbKScQt1qJKbEGFQl5WJpgSoLQ0R",
+        "des": "Maulik Parmar",
+        "dl": "17-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Aidan Dudy"
       },
@@ -4790,6 +4832,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "122604",
+        "prod": "Jared",
+        "var": "Lux",
+        "url": "https://i.ibb.co/pb0Dq3X/0002.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nLegs: Stainless Steel 304 Matt (Black PVD)",
+        "sz": "Outer: W59\" x D19\" x H15\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1oR5dJbKScQt1qJKbEGFQl5WJpgSoLQ0R",
+        "des": "Maulik Parmar",
+        "dl": "17-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "black pvd"
+        },
+        "vendorDisplayName": "Surat PVD"
       }
     ],
     "vittal_wood_tech": [
@@ -5077,6 +5140,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-19T05:22:21.170Z"
+    "timestamp": "2026-12-19T05:40:25.856Z"
   }
 }
