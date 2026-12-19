@@ -446,27 +446,6 @@
       },
       {
         "op": "072612",
-        "prod": "Ubuntu",
-        "var": "Erken",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260422_172400_282532_pasted_image_1776858838604.png",
-        "cat": "Accent Tables",
-        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 18mm MDF (Black Matt Duco)",
-        "sz": "Outer: W21\" x D21\" x H21\"",
-        "fld": "https://drive.google.com/drive/folders/1deD9XnJD5WbFcjC79c51DENWQpUD50Pq",
-        "des": "Akarsha Jha",
-        "dl": "09-May-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Side Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
         "prod": "Woolon",
         "var": "Usera",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260415_191029_673046_jpeg-optimizer_sofa_exemplary_background_v3.jpeg",
@@ -1264,6 +1243,27 @@
           "c": "10-Dec-2026",
           "a": "",
           "rm": "metal frame in 20x20 ms square pipe"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072612",
+        "prod": "Ubuntu",
+        "var": "Erken",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260422_172400_282532_pasted_image_1776858838604.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 18mm MDF (Black Matt Duco)",
+        "sz": "Outer: W21\" x D21\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/1deD9XnJD5WbFcjC79c51DENWQpUD50Pq",
+        "des": "Akarsha Jha",
+        "dl": "09-May-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Side Table",
+        "v": {
+          "c": "26-Dec-2026",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -2530,6 +2530,27 @@
           "c": "",
           "a": "",
           "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Manish Marble (Jaipur)"
+      },
+      {
+        "op": "072612",
+        "prod": "Ubuntu",
+        "var": "Erken",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260422_172400_282532_pasted_image_1776858838604.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 18mm MDF (Black Matt Duco)",
+        "sz": "Outer: W21\" x D21\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/1deD9XnJD5WbFcjC79c51DENWQpUD50Pq",
+        "des": "Akarsha Jha",
+        "dl": "09-May-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Side Table",
+        "v": {
+          "c": "26-Dec-2026",
+          "a": "",
+          "rm": "21\" x 21\" balck marquino edge polished as per farma"
         },
         "vendorDisplayName": "Manish Marble (Jaipur)"
       },
@@ -5140,6 +5161,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-19T07:22:27.949Z"
+    "timestamp": "2026-12-19T07:37:21.353Z"
   }
 }
