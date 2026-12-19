@@ -1263,7 +1263,7 @@
         "v": {
           "c": "26-Dec-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "metal base"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -2660,6 +2660,27 @@
           "c": "15-Oct-2026",
           "a": "",
           "rm": "Base: Mild Steel (ICA VMA 3010 Creativa Antique Satin Metal)\n"
+        },
+        "vendorDisplayName": "Ashok Polish"
+      },
+      {
+        "op": "062603",
+        "prod": "Mirielle",
+        "var": "Rusts",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_101703_521136_Screenshot_2026-11-20_101653.png",
+        "cat": "Beds",
+        "mat": "Structure: Oak Veneer (Natural)\nFrame: White Oak (Natural)\nStorage: 16mm Plywood (Oak Laminate)",
+        "sz": "Outer: W75\" x D51\" x H66.5\"\nUpper Mattress: W72\" x D38\" x H8\"\nLower Mattress: W72\" x D48\" x H8\"\nSeat Height: 19\"",
+        "fld": "https://drive.google.com/drive/folders/1Y3htEnhlQvXLadt-UYYX_XFCKmlDA4iS",
+        "des": "Tanmay Shah",
+        "dl": "28-Nov-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Kids Room - Beds",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Ashok Polish"
       }
@@ -4616,27 +4637,6 @@
           "rm": "Please fastrack to send one chair for sample piece approval"
         },
         "vendorDisplayName": "Mandap"
-      },
-      {
-        "op": "062603",
-        "prod": "Mirielle",
-        "var": "Rusts",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_101703_521136_Screenshot_2026-11-20_101653.png",
-        "cat": "Beds",
-        "mat": "Structure: Oak Veneer (Natural)\nFrame: White Oak (Natural)\nStorage: 16mm Plywood (Oak Laminate)",
-        "sz": "Outer: W75\" x D51\" x H66.5\"\nUpper Mattress: W72\" x D38\" x H8\"\nLower Mattress: W72\" x D48\" x H8\"\nSeat Height: 19\"",
-        "fld": "https://drive.google.com/drive/folders/1Y3htEnhlQvXLadt-UYYX_XFCKmlDA4iS",
-        "des": "Tanmay Shah",
-        "dl": "28-Nov-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Kids Room - Beds",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Mandap"
       }
     ],
     "vishwakarma_glass": [
@@ -4790,93 +4790,28 @@
         "vendorDisplayName": "SRK Readymade Legs"
       }
     ],
-    "surat_pvd": [
+    "vittal_wood_tech": [
       {
         "op": "062603",
-        "prod": "Miu",
-        "var": "Summit",
-        "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
-        "cat": "Sofas",
-        "mat": "Structure: Ply & Foam Upholstery (D'Decor Ballard Sr No 36)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W84\" x D30\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1itY-lZMw0JZdK6bhh8W9SQrRG_RjbIND",
-        "des": "Akarsha Jha",
-        "dl": "11-Apr-2023",
+        "prod": "Mirielle",
+        "var": "Rusts",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_101703_521136_Screenshot_2026-11-20_101653.png",
+        "cat": "Beds",
+        "mat": "Structure: Oak Veneer (Natural)\nFrame: White Oak (Natural)\nStorage: 16mm Plywood (Oak Laminate)",
+        "sz": "Outer: W75\" x D51\" x H66.5\"\nUpper Mattress: W72\" x D38\" x H8\"\nLower Mattress: W72\" x D48\" x H8\"\nSeat Height: 19\"",
+        "fld": "https://drive.google.com/drive/folders/1Y3htEnhlQvXLadt-UYYX_XFCKmlDA4iS",
+        "des": "Tanmay Shah",
+        "dl": "28-Nov-2026",
         "q": 1,
         "pm": "Maulik Parmar",
-        "cr": "Master's Room - Sofas",
+        "cr": "Kids Room - Beds",
         "v": {
           "c": "",
           "a": "",
           "rm": "no special instructions"
         },
-        "vendorDisplayName": "Surat PVD"
+        "vendorDisplayName": "Vittal Wood-tech"
       },
-      {
-        "op": "072610",
-        "prod": "Susan",
-        "var": "Redcedar",
-        "url": "https://i.ibb.co/YNt9474/0002.jpg",
-        "cat": "Dining Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W19.5\" x D23.5\" x H34\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1fAQMhVEyEm9FALTyX6bwBGbxhIBfiUA1",
-        "des": "Pradeep Kumar",
-        "dl": "13-Sept-2018",
-        "q": 16,
-        "pm": "Maulik Parmar",
-        "cr": "Fabric Required: 1.5 meters",
-        "v": {
-          "c": "11-Aug-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Surat PVD"
-      },
-      {
-        "op": "122217",
-        "prod": "Abuja",
-        "var": "Leben",
-        "url": "https://i.ibb.co/5xmvQMP/0002.jpg",
-        "cat": "Study Tables",
-        "mat": "Top: 10mm Glass (Black Tinted)\nCarcass: Indian Teak (Jacobean)\nFrame: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W60\" x D24\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1sTatxjOmwLLnzX__RsnyZJ0VHoHzzu2e",
-        "des": "Hetvi Shah",
-        "dl": "27-Aug-2024",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Accounts Cabin",
-        "v": {
-          "c": "05-Nov-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Surat PVD"
-      },
-      {
-        "op": "122604",
-        "prod": "Jared",
-        "var": "Lux",
-        "url": "https://i.ibb.co/pb0Dq3X/0002.jpg",
-        "cat": "Benches",
-        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nLegs: Stainless Steel 304 Matt (Black PVD)",
-        "sz": "Outer: W59\" x D19\" x H15\"\nSeat Height: 15\"",
-        "fld": "https://drive.google.com/drive/folders/1oR5dJbKScQt1qJKbEGFQl5WJpgSoLQ0R",
-        "des": "Maulik Parmar",
-        "dl": "17-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "black pvd"
-        },
-        "vendorDisplayName": "Surat PVD"
-      }
-    ],
-    "vittal_wood_tech": [
       {
         "op": "062603",
         "prod": "Rosemare",
@@ -4987,7 +4922,7 @@
         "prod": "Ila",
         "var": "Lux",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261121_141049_454535_pasted_image_1795250448960.png",
-        "cat": "Accent Chairs",
+        "cat": "Accessories",
         "mat": "Structure: Banswada White (Mirror Buffing)\nAccessories: Indian Teak (Clear)",
         "sz": "Outer: W8\" x D8\" x H7.25\"",
         "fld": "https://drive.google.com/drive/folders/1McYep0kHhQ-CaFd-shwVReU9bWonH87v",
@@ -5065,6 +5000,92 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Vittal Wood-tech"
+      }
+    ],
+    "surat_pvd": [
+      {
+        "op": "062603",
+        "prod": "Miu",
+        "var": "Summit",
+        "url": "https://i.ibb.co/LQV5Sxj/0002.jpg",
+        "cat": "Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (D'Decor Ballard Sr No 36)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W84\" x D30\" x H30\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1itY-lZMw0JZdK6bhh8W9SQrRG_RjbIND",
+        "des": "Akarsha Jha",
+        "dl": "11-Apr-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master's Room - Sofas",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "072610",
+        "prod": "Susan",
+        "var": "Redcedar",
+        "url": "https://i.ibb.co/YNt9474/0002.jpg",
+        "cat": "Dining Chairs",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W19.5\" x D23.5\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1fAQMhVEyEm9FALTyX6bwBGbxhIBfiUA1",
+        "des": "Pradeep Kumar",
+        "dl": "13-Sept-2018",
+        "q": 16,
+        "pm": "Maulik Parmar",
+        "cr": "Fabric Required: 1.5 meters",
+        "v": {
+          "c": "11-Aug-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "122217",
+        "prod": "Abuja",
+        "var": "Leben",
+        "url": "https://i.ibb.co/5xmvQMP/0002.jpg",
+        "cat": "Study Tables",
+        "mat": "Top: 10mm Glass (Black Tinted)\nCarcass: Indian Teak (Jacobean)\nFrame: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W60\" x D24\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1sTatxjOmwLLnzX__RsnyZJ0VHoHzzu2e",
+        "des": "Hetvi Shah",
+        "dl": "27-Aug-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Accounts Cabin",
+        "v": {
+          "c": "05-Nov-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
+        "op": "122604",
+        "prod": "Jared",
+        "var": "Lux",
+        "url": "https://i.ibb.co/pb0Dq3X/0002.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nLegs: Stainless Steel 304 Matt (Black PVD)",
+        "sz": "Outer: W59\" x D19\" x H15\"\nSeat Height: 15\"",
+        "fld": "https://drive.google.com/drive/folders/1oR5dJbKScQt1qJKbEGFQl5WJpgSoLQ0R",
+        "des": "Maulik Parmar",
+        "dl": "17-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "black pvd"
+        },
+        "vendorDisplayName": "Surat PVD"
       }
     ],
     "fs_sofa_legs": [
@@ -5161,6 +5182,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-19T07:37:21.353Z"
+    "timestamp": "2026-12-19T07:52:25.030Z"
   }
 }
