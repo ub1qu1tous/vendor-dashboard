@@ -852,7 +852,7 @@
         "url": "https://i.ibb.co/gZcwysKD/Daughter-s-Bathroom-Wardrobe-1-jpg.jpg",
         "cat": "Wardrobes",
         "mat": "Carcass: 18mm Plywood \nShutter: 18mm HDHMR [PU RAL 1013]\nInternal Carcass: 18mm Plywood  [laminate ORZ 139]\nDrawer Fascia: 18 mm HDHMR [RAL 1013]\nOpen Shelf: 18 mm HDHMR [NCS 3060 R]",
-        "sz": "Outer: W72\" x D24\" x H96\"",
+        "sz": "Outer: W68.11\" x D24\" x H88.38\"",
         "fld": "https://drive.google.com/drive/folders/1hTVhTsHGKYwCsbXjYHu3wbwU8jUGTJf5",
         "des": "Shrutika Joshi",
         "dl": "06-Oct-2026",
@@ -870,7 +870,7 @@
         "op": "072611",
         "prod": "Tollefson",
         "var": "Voorp",
-        "url": "https://i.ibb.co/84NCGYvq/Baa-Bedroom-Wardrobe-1-jpg.jpg",
+        "url": "https://i.ibb.co/93y8shHg/Whats-App-Image-2026-11-25-at-6-08-07-PM.jpg",
         "cat": "Wardrobes",
         "mat": "Carcass: 18 mm Plywood\nInternal Carcass: 18 mm plywood  [Laminate ORZ 139]\nDrawer Fascia : 18 mm HDHMR [PU RAL 1013]\nShutter: 18 mm HDHMR [PU RAL 1013, RAL 6021]",
         "sz": "Outer: W113\" x D24\" x H87\"",
@@ -883,7 +883,7 @@
         "v": {
           "c": "15-Oct-2026",
           "a": "",
-          "rm": "NCS S 3005 Y20 R shutters, NCS 3005 Y20 R Drawers, Drawer lock required, Internal Laminate select after decorative laminate select, 4k light, left side visible"
+          "rm": "Shutter: PU RAL 1013, RAL 6021\nDrawers Fascia: RAL 1013\nInternal Laminate: ORZ 139\nGroove: 6mm x 6mm Groove with RAL 6021\nPtti: 14mm width x 7mm height D ptti both end capsule round with RAL 6021\nClear Glass: In all 6 drawers"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -904,7 +904,7 @@
         "v": {
           "c": "15-Oct-2026",
           "a": "",
-          "rm": "Shutter PU: RAL 1013, \nInternal Laminate: ORZ- 139\nLight: 4k 10mm thick\nOpen Shelves PU finish NCS 3060 R\nFiller on both side Pu finish with PU RAL 1013"
+          "rm": "Shutter Veneer as per selected \nInternal Laminate: ORZ- 139\nLight: 4k 10mm thick\n"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -5644,6 +5644,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-20T08:22:28.632Z"
+    "timestamp": "2026-12-20T08:38:11.272Z"
   }
 }
