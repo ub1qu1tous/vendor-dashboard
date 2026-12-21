@@ -831,7 +831,7 @@
         "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182344_613238_pasted_image_1796302423811.png",
         "cat": "Nightstands",
         "mat": "Carcass: Oak Veneer (Finish TBC)",
-        "sz": "Outer: W28\" x D16\" x H15\"",
+        "sz": "Outer: W28\" x D12\" x H13\"",
         "fld": "https://drive.google.com/drive/folders/1pbLrSEtWZW0HnNSFRmnAeFjlL6eOGU9s",
         "des": "Dilip Jangir",
         "dl": "20-Dec-2026",
@@ -839,7 +839,7 @@
         "pm": "Dilip Jangir",
         "cr": "Nightstand Guest Bedroom",
         "v": {
-          "c": "",
+          "c": "01-Jan-2027",
           "a": "",
           "rm": "2 nighstand with same veneer as wardrobe in guest room, push to open channel, circle in dark tone, need natural finish sample asap"
         },
@@ -5665,6 +5665,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-21T04:52:21.847Z"
+    "timestamp": "2026-12-21T05:20:30.263Z"
   }
 }
