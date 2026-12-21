@@ -826,6 +826,27 @@
       },
       {
         "op": "072611",
+        "prod": "Niami",
+        "var": "Wolfric",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182321_383455_pasted_image_1796302400396.png",
+        "cat": "Storage Beds",
+        "mat": "Headboard: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Oak Veneer (Natural)\nAccessories: Stainless Steel 304 Matt (Finish TBC)",
+        "sz": "Outer: W70\" x D76\" x H\"\nmattress: W60\" x D78\" x H5\"",
+        "fld": "https://drive.google.com/drive/folders/1R0YQHP4lb2SBeZw9cu_GU4szsIFKXak-",
+        "des": "Dilip Jangir",
+        "dl": "21-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Storage Bed Guest Bedroom",
+        "v": {
+          "c": "01-Jan-2027",
+          "a": "",
+          "rm": "veneer same as wardrobe, storage bed , mattress size 5' x 6'6\""
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
         "prod": "Orebro",
         "var": "Willis",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182344_613238_pasted_image_1796302423811.png",
@@ -5413,6 +5434,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-21T13:11:00.488Z"
+    "timestamp": "2026-12-21T13:58:05.605Z"
   }
 }
