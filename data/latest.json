@@ -2383,6 +2383,48 @@
           "rm": "Back supports"
         },
         "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "122620",
+        "prod": "Hazleton",
+        "var": "Wren",
+        "url": "",
+        "cat": "",
+        "mat": ":  ()",
+        "sz": "Outer: W48\" x D24\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1LtYUYbGePCUGyXv-Y232GOiXEm7lBZ9x",
+        "des": "Tanmay Shah",
+        "dl": "22-Dec-2026",
+        "q": 7,
+        "pm": "Dilip Jangir",
+        "cr": "Sinyoret Sofa Back supports",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Back supports"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "122620",
+        "prod": "Pontiac",
+        "var": "Latten",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_104538_665364_pasted_image_1797916539236.png",
+        "cat": "",
+        "mat": ":  ()",
+        "sz": "Outer: W13.7\" x D13.7\" x H19.7\"",
+        "fld": "https://drive.google.com/drive/folders/1xcPEIrsdAV9yUVGTySCsKfmM8AW9KFqo",
+        "des": "Tanmay Shah",
+        "dl": "22-Dec-2026",
+        "q": 7,
+        "pm": "Dilip Jangir",
+        "cr": "Sinyoret Sofa Back supports",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Back supports"
+        },
+        "vendorDisplayName": "Krishna Furnitech"
       }
     ],
     "manish_marble_jaipur": [
@@ -5434,6 +5476,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-22T05:07:43.509Z"
+    "timestamp": "2026-12-22T05:36:17.912Z"
   }
 }
