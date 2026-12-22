@@ -2383,48 +2383,6 @@
           "rm": "Back supports"
         },
         "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "122620",
-        "prod": "Hazleton",
-        "var": "Wren",
-        "url": "",
-        "cat": "",
-        "mat": ":  ()",
-        "sz": "Outer: W48\" x D24\" x H84\"",
-        "fld": "https://drive.google.com/drive/folders/1LtYUYbGePCUGyXv-Y232GOiXEm7lBZ9x",
-        "des": "Tanmay Shah",
-        "dl": "22-Dec-2026",
-        "q": 7,
-        "pm": "Dilip Jangir",
-        "cr": "Sinyoret Sofa Back supports",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Back supports"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "122620",
-        "prod": "Pontiac",
-        "var": "Latten",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_104538_665364_pasted_image_1797916539236.png",
-        "cat": "",
-        "mat": ":  ()",
-        "sz": "Outer: W13.7\" x D13.7\" x H19.7\"",
-        "fld": "https://drive.google.com/drive/folders/1xcPEIrsdAV9yUVGTySCsKfmM8AW9KFqo",
-        "des": "Tanmay Shah",
-        "dl": "22-Dec-2026",
-        "q": 7,
-        "pm": "Dilip Jangir",
-        "cr": "Sinyoret Sofa Back supports",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Back supports"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
       }
     ],
     "manish_marble_jaipur": [
@@ -4757,6 +4715,48 @@
           "rm": "Suncity Polish"
         },
         "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": 122622,
+        "prod": "Hazleton",
+        "var": "Wren",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_111322_645785_pasted_image_1797918202086.png",
+        "cat": "Swings",
+        "mat": "Structure: Recycled Teak (Natural)\nSeat: Pre-woven Rattan (Natural)\nBackrest: Pre-woven Rattan (Natural)\nSeat: Foam Upholstery (Choice of Fabric)\n1 Centre Cushion: Foam Upholstery (Choice of Fabric)\nBolster: Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W48\" x D24\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1LtYUYbGePCUGyXv-Y232GOiXEm7lBZ9x",
+        "des": "Tanmay Shah",
+        "dl": "22-Dec-2026",
+        "q": 1,
+        "pm": "#N/A",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": 122622,
+        "prod": "Pontiac",
+        "var": "Latten",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_104538_665364_pasted_image_1797916539236.png",
+        "cat": "Accessories",
+        "mat": "Structure: Recycled Teak (Natural)",
+        "sz": "Outer: W13.7\" x D13.7\" x H19.7\"",
+        "fld": "https://drive.google.com/drive/folders/1xcPEIrsdAV9yUVGTySCsKfmM8AW9KFqo",
+        "des": "Tanmay Shah",
+        "dl": "22-Dec-2026",
+        "q": 1,
+        "pm": "#N/A",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
       }
     ],
     "kamlesh_jangid": [
@@ -5273,6 +5273,48 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
+        "op": 122622,
+        "prod": "Hazleton",
+        "var": "Wren",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_111322_645785_pasted_image_1797918202086.png",
+        "cat": "Swings",
+        "mat": "Structure: Recycled Teak (Natural)\nSeat: Pre-woven Rattan (Natural)\nBackrest: Pre-woven Rattan (Natural)\nSeat: Foam Upholstery (Choice of Fabric)\n1 Centre Cushion: Foam Upholstery (Choice of Fabric)\nBolster: Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W48\" x D24\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1LtYUYbGePCUGyXv-Y232GOiXEm7lBZ9x",
+        "des": "Tanmay Shah",
+        "dl": "22-Dec-2026",
+        "q": 1,
+        "pm": "#N/A",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Back supports"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
+        "op": 122622,
+        "prod": "Pontiac",
+        "var": "Latten",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_104538_665364_pasted_image_1797916539236.png",
+        "cat": "Accessories",
+        "mat": "Structure: Recycled Teak (Natural)",
+        "sz": "Outer: W13.7\" x D13.7\" x H19.7\"",
+        "fld": "https://drive.google.com/drive/folders/1xcPEIrsdAV9yUVGTySCsKfmM8AW9KFqo",
+        "des": "Tanmay Shah",
+        "dl": "22-Dec-2026",
+        "q": 1,
+        "pm": "#N/A",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Back supports"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
       }
     ],
     "surat_pvd": [
@@ -5476,6 +5518,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-22T05:37:23.624Z"
+    "timestamp": "2026-12-22T06:12:04.873Z"
   }
 }
