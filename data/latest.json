@@ -1,660 +1,5 @@
 {
   "vendors": {
-    "divine": [
-      {
-        "op": "012607",
-        "prod": "Porth",
-        "var": "Carter",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260113_142731_455471_pasted_image_1768294668311.png",
-        "cat": "Bar & Counter Stools",
-        "mat": "Frame: Pre-Laminated  Engineered Wood (Walnut Laminate)\nSeat: Ply & Foam Upholstery (Black Leatherette)\nBackrest: Ply & Foam Upholstery (Black Leatherette)\nLeg-Rest: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W16\" x D16\" x H38.5\"\nSeat Height: 26\"",
-        "fld": "https://drive.google.com/drive/folders/1Y1fhcSvWPpSSVfxIZnOHjcZjIo8R77Eu",
-        "des": "Readymade",
-        "dl": "01-Jan-2010",
-        "q": 2,
-        "pm": "Amish Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Divine"
-      }
-    ],
-    "aws": [
-      {
-        "op": "022619",
-        "prod": "Davis",
-        "var": "Iris",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260209_181748_856795_pasted_image_1770641296253.png",
-        "cat": "Accent Chairs",
-        "mat": "Frame: Mild Steel (Grey Powder Coat)\nMembrane: Canvas Upholstery (Bukatti Jade No 01)\n2 Cushions: Foam Upholstery (Jackpot Colour: M804)",
-        "sz": "Outer: W23.1\" x D26\" x H32.4\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1d2ZIKxFJbaE0QxlJTPe9ndGyi9pRi1-9?usp=sharing",
-        "des": "Parth Gada",
-        "dl": "20-Dec-2022",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "022622",
-        "prod": "Gideon",
-        "var": "Ivy",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260826_135250_270073_Screenshot_2026-08-26_124151.png",
-        "cat": "Console Tables",
-        "mat": "Mounting: Acrylic Solid Surface (Krayon A-104 Dark Grey)\nCarcass: 16mm Plywood (Tan-Fabric Laminate)\nTop: 8mm Glass (Finish TBC)",
-        "sz": "Outer: W65\" x D14.5\" x H26\"",
-        "fld": "https://drive.google.com/drive/folders/1skm1NCYogUGOImX74saDSQuVviQWSKHK",
-        "des": "Amish Parmar",
-        "dl": "26-Nov-2024",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Son's Bedroom",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "022622",
-        "prod": "Kokopo",
-        "var": "Zucchini",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260901_124541_869610_pasted_image_1788246939407.png",
-        "cat": "Outdoor Coffee Tables",
-        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Aluminium (Munshell Grey (G321-HB) Powdercoat)\nWeaving: 4mm Rope (Cement Grey)\nHandle: Recycled Teak (Suncity)",
-        "sz": "Outer: W24\" x D30\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1QNHu8kHKZ54RqHbyHYgxnnTBQsbHq_kH",
-        "des": "Hetvi Shah",
-        "dl": "17-Aug-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "F.F. Master Bedroom Balcony",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Ajay"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "022623",
-        "prod": "Seoul",
-        "var": "Haine",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260226_111926_038887_pasted_image_1772084992131.png",
-        "cat": "Coffee Tables",
-        "mat": "Top: Banswada White (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 12mm MDF (White Matt Duco)",
-        "sz": "Outer: W30\" x D30\" x H14\"",
-        "fld": "https://drive.google.com/drive/folders/1HH4d5xbmn5JCZx1pAvoUfhXprNhe66zy",
-        "des": "Hetvi Shah",
-        "dl": "26-Feb-2026",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "052306",
-        "prod": "Mexico",
-        "var": "Pendula",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260414_195632_334901_WhatsApp_Image_2026-04-14_at_19_55_46__1_.jpeg",
-        "cat": "Dining Chairs",
-        "mat": "Frame: Sheesham (Black Matt)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nAccessories: Brass (Mirror Buffing)",
-        "sz": "Outer: W21\" x D22\" x H33.5\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/u/1/folders/1xQxmx5FlbVMvuW6TLLvT4aD94Ed6U7d4",
-        "des": "Maulik Parmar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Parth Gada",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "brass inlay"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "052617",
-        "prod": "Avocado",
-        "var": "Agatha",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260421_150426_767703_jpeg-optimizer_product_a_small_pedestal_table_rule_a_plain_background.jpeg",
-        "cat": "Accent Tables",
-        "mat": "Top: White Oak (Natural)\nMounting: Mild Steel (Black Powder Coat)\nBase: Sheesham (Black Matt)",
-        "sz": "Outer: W11.5\" x D11.5\" x H21.5\"",
-        "fld": "https://drive.google.com/drive/u/0/folders/1ln7zxfz1b5DPHbQSsU_274WCQ2IbhtfY\n\n",
-        "des": "Lavanya Nagpal",
-        "dl": "02-Jan-2010",
-        "q": 4,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "062603",
-        "prod": "Aynar",
-        "var": "Lux",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_181124_319889_Screenshot_2026-11-19_180920.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: 16mm Plywood (21066 BR Black VNR Laminate)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W18\" x D15\" x H21\"",
-        "fld": "https://drive.google.com/drive/folders/193D9yAzmeDFXZIt03rtF16JvH8LWCmkf",
-        "des": "Ravi Malladi",
-        "dl": "20-Feb-2024",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "From Stock"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "062603",
-        "prod": "Decker",
-        "var": "Yumyum",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183105_736165_Screenshot_2026-11-19_183018.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/12HHgXHbD4G91N_qxqc6dwwCkWeArwP9I",
-        "des": "Maulik Parmar",
-        "dl": "04-Dec-2022",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "062603",
-        "prod": "Keelson",
-        "var": "Adelia",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251110_132158_332514_pasted_image_1762761127115.png",
-        "cat": "Coffee Tables",
-        "mat": "Top: Walnut Veneer (Natural)\nFrame: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W40\" x D40\" x H16\"",
-        "fld": "https://drive.google.com/drive/u/0/folders/1GPoefVMuRI4Io5jCHRZNB9uPcsurAu4u",
-        "des": "Tanmay Shah",
-        "dl": "12-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072409",
-        "prod": "Carnival",
-        "var": "Turkey",
-        "url": "https://i.ibb.co/LPCMDjy/v09.jpg",
-        "cat": "Credenzas",
-        "mat": "Top: 10mm Glass (Black Matt)\nShutter Internal: White Ash (Jacobean)\nShutter Panel: 18mm MDF (Black Matt)\nDrawer Fascia: HDHMR (Black Matt)\nInternal Carcass: 16mm Plywood (Tan-Fabric Laminate)\nCarcass: HDHMR (Black Matt)\nBase: White Ash (Jacobean)",
-        "sz": "Outer: W78\" x D14.5\" x H30.25\"",
-        "fld": "https://drive.google.com/drive/folders/1hzGvu6mPcgZSY49ewYtmNlWxG0vHBeGB",
-        "des": "Atharva Kelkar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom 01\r\n",
-        "v": {
-          "c": "30-Jun-2025",
-          "a": "",
-          "rm": "Black back painted glass, Edge polished\nProgress pause by client (Rajeshbhai)"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Almond",
-        "var": "Ureta",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260418_135308_307823_pasted_image_1776500584197.png",
-        "cat": "Dining Chairs",
-        "mat": "Base: Sheesham (Finish TBC)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
-        "sz": "Outer: W21\" x D22.75\" x H38\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/14eOseSQAoufbDjZI1nrlQ6HXokNVt4nc",
-        "des": "Saniya Deshpande",
-        "dl": "11-May-2023",
-        "q": 6,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Dining Chair",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Aramayo",
-        "var": "Serin",
-        "url": "https://i.ibb.co/fvh89ZP/Whats-App-Image-2023-03-05-at-7-12-18-PM-1.jpg",
-        "cat": "Benches",
-        "mat": "Seat: Ply & Foam Upholstery (Bharat Furnishings CJ0167 SRN 556)\nBolster: Foam Upholstery (Bharat Furnishings CJ0167 SRN 556)\nBase: Sheesham (Black Matt)\nMounting: White Ash (Harvest)",
-        "sz": "Outer: W66\" x D21\" x H20\"\nSeat Height: 14.5\"",
-        "fld": "https://drive.google.com/drive/folders/1_y3xBv1L2hmwD0QZA4TBh6UEm3xDNP9l",
-        "des": "Hetvi Shah",
-        "dl": "12-Feb-2025",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom Bench",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Ayana",
-        "var": "Faani",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260216_202051_691171_ayana_faani_nightstand_2048.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: Sheesham (Rich Tobacco)\nDrawer: Sheesham (Rich Tobacco)\nHandle: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W20\" x D16\" x H19\"",
-        "fld": "https://drive.google.com/drive/folders/1pfIc9MgpZ-ds-mjoS7LyshLMLemZ7EXJ",
-        "des": "Parthsarthi Suthar",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Kids Bedroom Side Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Gildora",
-        "var": "Ethel",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162759_230866_Screenshot_2026-08-24_161957.png",
-        "cat": "Beds",
-        "mat": "Headboard: Ply & Foam Upholstery (Fabric TBC)\nStructure: Indian Teak (Finish TBC)\nBed Slat Support: 12mm Plywood (Teak Laminate)\nPosters: Indian Teak (Finish TBC)\nCanopy: Indian Teak (Finish TBC)",
-        "sz": "Outer: W74\" x D80\" x H84\"\nMattress Size: W72\" x D78\" x H10\"\nSeat Height: 25\"",
-        "fld": "https://drive.google.com/drive/folders/1jGFrEtH9VM1rt2sPW_bYV3MUXJoppXFy",
-        "des": "Parthsarthi Suthar",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom King Bed\n",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Jakarta",
-        "var": "Ewan",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260209_121455_263850_pasted_image_1770619523945.png",
-        "cat": "Dining Tables",
-        "mat": "Top: White Oak (Smoke Grey)\nLegs: White Oak (Grey Distressed)",
-        "sz": "Outer: W96\" x D42\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1Bs2Wu4kva_ROXiZUJVenKNL5-Pbcuv6Z",
-        "des": "Parth Gada",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Dining Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Jiamaya",
-        "var": "Puma",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_160503_721126_pasted_image_1787567702365.png",
-        "cat": "Media Consoles",
-        "mat": "Carcass: HDHMR (Black Matt PU)\nInternal Carcass: 16mm Plywood (Deluxe-02 Frosty White)\nDrawer Fascia: HDHMR (Black Matt PU)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W63\" x D16\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/129ZmAxcHddAu5qhcRBaUtMSmPRCxghCk",
-        "des": "Usine Studio",
-        "dl": "27-Feb-2024",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Guest Bedroom Media Console",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Lantana",
-        "var": "Purcell",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260414_193541_161822_WhatsApp_Image_2026-04-14_at_19_14_52__1_.jpeg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Indian Teak (Black Distressed/Charcoal)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nBackrest: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W25\" x D25\" x H34\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1FzV5Oj36eqb1k8aPliMy3Qrgi5LbD__y",
-        "des": "Readymade",
-        "dl": "01-Jan-2010",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Accent Chair",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Magnith",
-        "var": "Rust",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_160142_997519_pasted_image_1787567501677.png",
-        "cat": "Credenzas",
-        "mat": "Structure: HDHMR (Black Matt PU)\nShutter: HDHMR (Black Matt PU)\nDrawer Fascia: HDHMR (Black Matt PU)\nPanel: 12mm Plywood (Finish TBC)\nTop: Banswada White (Mirror Buffing)",
-        "sz": "Outer: W66\" x D20\" x H36\"",
-        "fld": "https://drive.google.com/drive/folders/1ril8l2DM8GxWFrps6yp8XJU2ZwxjUtPk",
-        "des": "Parthsarthi Suthar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Media Unit",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Rosenfeld",
-        "var": "Finch",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20250922_164654_572539_pasted_image_1758539819298.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: Burma Border Teak (Natural)\nLegs: Burma Border Teak (Natural)",
-        "sz": "Outer: W24\" x D16\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1grRYpp4hqpZ608VeXSQcn9lGQPHsz9yZ",
-        "des": "Hetvi Shah",
-        "dl": "30-Sept-2025",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom Side Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": ""
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Sinonimos",
-        "var": "Indiana",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260210_115852_454073_pasted_image_1770704960830.png",
-        "cat": "Media Consoles",
-        "mat": "Structure: Burma Border Teak (Natural)\nHandle: Brass (Matt Buffing)\nDrawer Internal: 16mm Plywood (Merino Tahiti Teak 10803 SF)\nDrawer Fascia: Teak Veneer (Natural)",
-        "sz": "Outer: W60\" x D16\" x H32\"",
-        "fld": "https://drive.google.com/drive/folders/1-xWgp77NSsNVRdUcHdS2stdFclHZxuu2",
-        "des": "Ravi Malladi",
-        "dl": "04-Oct-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom Media Console",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Repolish"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "072612",
-        "prod": "Woolon",
-        "var": "Usera",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260415_191029_673046_jpeg-optimizer_sofa_exemplary_background_v3.jpeg",
-        "cat": "Sofas",
-        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nFrame: Sheesham (Peca)",
-        "sz": "Outer: W80\" x D29\" x H32\"\nSeat Height: 17.5\"",
-        "fld": "https://drive.google.com/drive/folders/1YMuIWTPY7024My2C2fEDLmYtMGYA0oe2",
-        "des": "Drashti Panchal",
-        "dl": "23-Aug-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Lounge Sofa",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "082519",
-        "prod": "Skerries",
-        "var": "Campbell",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20250822_144415_365541_WhatsApp_Image_2025-08-22_at_1_30_19_PM.jpeg",
-        "cat": "Awnings",
-        "mat": "Frame: Aluminium (Black Powder Coat)\nCanopy: Canvas Upholstery (Sauleda Azul Real 2235)",
-        "sz": "Outer: W78\" x D39\" x H39\"",
-        "fld": "https://drive.google.com/drive/folders/1LaI6USG02PpOVpB9fiCeuTkWM6482tFE",
-        "des": "Tanmay Shah",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Smruti Saraiya",
-        "cr": "This is a Sample Order for approval; Price Inlcudes Fitting and Delivery; Scaffolding in Client Scope",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Smruti is working with a new vendor"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "092522",
-        "prod": "Poseidon",
-        "var": "Lacie",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260418_154848_257246_pasted_image_1776507523069.png",
-        "cat": "Sofas",
-        "mat": "Frame: Burma Border Teak (Natural)\nBackrest: Ply & Foam Upholstery (Beyond Black SRN 134)\nBackrest: Ply & Foam Upholstery (Beyond Black SRN 130)\nSeat: Ply & Foam Upholstery (Beyond Black SRN 134)\nSeat: Ply & Foam Upholstery (Beyond Black SRN 130)",
-        "sz": "Outer: W50\" x D36\" x H33.5\"\nSeat Height: 17.5\"",
-        "fld": "https://drive.google.com/drive/folders/1h8WAJQhSg_Bza784s1CijNnkat30BmYz",
-        "des": "Readymade",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Smruti Saraiya",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "092522",
-        "prod": "Poseidon",
-        "var": "Malana",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260418_134943_893811_pasted_image_1776500379974.png",
-        "cat": "Accent Chairs",
-        "mat": "Frame: Burma Border Teak (Natural)\nBackrest: Ply & Foam Upholstery (Beyond Black SRN 134)\nBackrest: Ply & Foam Upholstery (Beyond Black SRN 130)\nSeat: Ply & Foam Upholstery (Beyond Black SRN 134)\nSeat: Ply & Foam Upholstery (Beyond Black SRN 130)",
-        "sz": "Outer: W30\" x D36\" x H33.5\"\nSeat Height: 17.5\"",
-        "fld": "https://drive.google.com/drive/folders/1J85SpZ5-OHV0K7UKcjTP2yuqq2RKLLO9",
-        "des": "Hetvi Shah",
-        "dl": "16-Aug-2025",
-        "q": 2,
-        "pm": "Smruti Saraiya",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "122519",
-        "prod": "Dorothy",
-        "var": "Ivy",
-        "url": "https://i.ibb.co/NxT1Bvh/Ivy-1.jpg",
-        "cat": "Accent Tables",
-        "mat": "Top: Sheesham (Jacobean)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W16\" x D16\" x H20\"",
-        "fld": "https://drive.google.com/drive/folders/1bfzM1oaC7cdqsi7nON7sVDXkpSTBKTGm",
-        "des": "Tarishi Rathore",
-        "dl": "28-Dec-2021",
-        "q": 3,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "3 tops and 1 frames ready, make one"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "122519",
-        "prod": "Erina",
-        "var": "Natsu",
-        "url": "https://i.ibb.co/VYWBTGQ/0002-10.jpg",
-        "cat": "Outdoor Sofas",
-        "mat": "Structure: Aluminium (Black Powder Coat)\nWeaving: Flat Rope 25mm (Cement Grey)\nSeat: Ply & Foam Upholstery (Fabric TBC)\n2 Medium Square Kidney Pillows: Recron Filling (Fabric TBC)",
-        "sz": "Outer: W76\" x D29\" x H32\"\nSeat Height: 16\"",
-        "fld": "https://drive.google.com/drive/folders/1zFUQbtsLa641wQL2Mdnijw16AgErU4B8",
-        "des": "Ramesh Panchal",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Black granite readymade"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "122519",
-        "prod": "Erina",
-        "var": "Rayis",
-        "url": "https://i.ibb.co/9ZVKSPc/0002.jpg",
-        "cat": "Outdoor Accent Tables",
-        "mat": "Top: 8mm Glass (Clear)\nStructure: Aluminium (Black Powder Coat)\nWeaving: Flat Rope 25mm (Cement Grey)",
-        "sz": "Outer: W20\" x D20\" x H18.5\"",
-        "fld": "https://drive.google.com/drive/folders/1dzdjDiKKrz_ib_PiQLrGW2d5ulSA514A",
-        "des": "Ramesh Panchal",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Black granite readymade"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "122519",
-        "prod": "Roux",
-        "var": "Hazel",
-        "url": "https://i.ibb.co/8Y6RtK3/0001.jpg",
-        "cat": "Coffee Tables",
-        "mat": "Top: Recycled Teak (Natural)\nFrame: Aluminium (Grey Powder Coat)\nWeaving: 8mm Rope (Finish TBC)",
-        "sz": "Outer: W32\" x D32\" x H17.5\"",
-        "fld": "https://drive.google.com/drive/folders/1lKvoz8X6s0XWEL3liK-GUDWtQqm3BLNX",
-        "des": "Ramesh Panchal",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Add Marble top Black Marquina from Warehouse"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "122602",
-        "prod": "Avocado",
-        "var": "Ardor",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260421_150426_769387_jpeg-optimizer_product_a_black_top_pedestal_table_rule_a_plain_background.jpeg",
-        "cat": "Accent Tables",
-        "mat": "Top: White Ash (Grey Distressed)\nMounting: Stainless Steel 304 Matt (Antique Brass)\nBase: Rajasthan Black (Mirror Buffing)",
-        "sz": "Outer: W11.5\" x D11.5\" x H23.5\"",
-        "fld": "https://drive.google.com/drive/folders/13UnNst31XpsjCb_R4rfHU0Sigi8-Vvut",
-        "des": "Lavanya Nagpal",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Milankumar Mahida",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Send  Godoen From Office (Aashutosh)\nDo apply polish on polish (Milan)"
-        },
-        "vendorDisplayName": "AWS"
-      },
-      {
-        "op": "122619",
-        "prod": "Amithi",
-        "var": "Lux",
-        "url": "https://i.ibb.co/QvVKqjJ/a0001IBB.jpg",
-        "cat": "Benches",
-        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: White Oak (Suncity)\nInternal Carcass: 12mm Plywood (Oak Laminate)",
-        "sz": "Outer: W66\" x D18\" x H18.2\"\nTrunk: W63.5\" x D18\" x H12\"\nSeat Height: 18.2\"",
-        "fld": "https://drive.google.com/drive/folders/1rvoPnJMacDtdid4nRisn8Q_9NAR-e6Pq",
-        "des": "Hetvi Shah",
-        "dl": "24-Feb-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Bench - Timeline 10 Days",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Bench Frame"
-        },
-        "vendorDisplayName": "AWS"
-      }
-    ],
     "vipra": [
       {
         "op": "022622",
@@ -1056,27 +401,6 @@
         "vendorDisplayName": "Vipra"
       },
       {
-        "op": "112609",
-        "prod": "Rowena",
-        "var": "Avore",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261111_114028_704062_pasted_image_1794377427619.png",
-        "cat": "Study Tables",
-        "mat": "Top: HDHMR (ICA S 4010-Y30R)\nLegs: Mango (ICA S 4010-Y30R)\nCap: Mild Steel (Brass Transparent Coat)\nDrawer Box: HDHMR (Finish TBC)\nDrawer Fascia: White Ash (White Wash)\nKnobs: Mild Steel (Brass Transparent Coat)",
-        "sz": "Outer: W48\" x D16\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1QdHKMU81FaQNkMD5o6RG0Zi03kwwq7cD",
-        "des": "",
-        "dl": "14-Nov-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "PU Colour Code from Client",
-        "v": {
-          "c": "25-Nov-2026",
-          "a": "",
-          "rm": "ICA S 4010-Y30R, drawer making, leg cap little groove work in 4 leg\n"
-        },
-        "vendorDisplayName": "Vipra"
-      },
-      {
         "op": "112625",
         "prod": "Hilton",
         "var": "Baltic",
@@ -1222,27 +546,6 @@
           "c": "12-Oct-2026",
           "a": "",
           "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "062603",
-        "prod": "Decker",
-        "var": "Yumyum",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183105_736165_Screenshot_2026-11-19_183018.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/12HHgXHbD4G91N_qxqc6dwwCkWeArwP9I",
-        "des": "Maulik Parmar",
-        "dl": "04-Dec-2022",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "2 frame need to make new"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -1564,27 +867,6 @@
         "vendorDisplayName": "Royal Powder Coat"
       },
       {
-        "op": "022622",
-        "prod": "Richy",
-        "var": "Venus",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260826_140549_541663_Screenshot_2026-08-26_140522.png",
-        "cat": "Benches",
-        "mat": "Seat: Ply & Foam Upholstery (Fabric TBC)\nLegs: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W60\" x D28\" x H25\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1p0xFmBYfk6wz3LxethhyhR4ARfXdiNtG",
-        "des": "Shrutika Joshi",
-        "dl": "15-Sept-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Son's Bedroom",
-        "v": {
-          "c": "16-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
         "op": "072612",
         "prod": "Relish",
         "var": "Ivy",
@@ -1598,27 +880,6 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Lounge Corner Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
-        "op": "092416",
-        "prod": "Decker",
-        "var": "Yoku",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260415_110155_077955_jpeg-optimizer_patterned_lounge_utility_2.jpeg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Pure Adali Pebble 110920)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W37\" x D33\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1XO79a2Yw8U1wkBXbxaFmhitE3cU0KESV",
-        "des": "Maulik Parmar",
-        "dl": "04-Dec-2022",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "NEEL’S BEDROOM\r",
         "v": {
           "c": "",
           "a": "",
@@ -2660,27 +1921,6 @@
         "vendorDisplayName": "Manish Marble (Jaipur)"
       },
       {
-        "op": "082412",
-        "prod": "Luxient",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20250926_152106_937472_pasted_image_1758880272170.png",
-        "cat": "Credenzas",
-        "mat": "Top: Sheesham (Jacobean)\nCarcass: Sheesham (Jacobean)\nShutter Frame: Sheesham (Jacobean)\nShutter Panel: Pre-woven Rattan (Clear)\nLegs: Sheesham (Jacobean)",
-        "sz": "Outer: W72\" x D16\" x H32\"",
-        "fld": "https://drive.google.com/drive/folders/1yTY9jC0wAPsiWaVeBTPpicc934lHzMqs",
-        "des": "Parthsarthi Suthar",
-        "dl": "04-Oct-2025",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Area",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Manish Marble (Jaipur)"
-      },
-      {
         "op": "092618",
         "prod": "Abaya",
         "var": "June",
@@ -2855,27 +2095,6 @@
         "vendorDisplayName": "Chhoturam"
       },
       {
-        "op": "062508",
-        "prod": "Ayana",
-        "var": "Faani",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260216_202051_691171_ayana_faani_nightstand_2048.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: Sheesham (Rich Tobacco)\nDrawer: Sheesham (Rich Tobacco)\nHandle: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W20\" x D16\" x H19\"",
-        "fld": "https://drive.google.com/drive/folders/1pfIc9MgpZ-ds-mjoS7LyshLMLemZ7EXJ",
-        "des": "Parthsarthi Suthar",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Smruti Saraiya",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Fitting of Knob and Buffer"
-        },
-        "vendorDisplayName": "Chhoturam"
-      },
-      {
         "op": "062509",
         "prod": "Leeson",
         "var": "Voila",
@@ -2893,69 +2112,6 @@
           "c": "",
           "a": "",
           "rm": "PU and Drawer ONLY"
-        },
-        "vendorDisplayName": "Chhoturam"
-      },
-      {
-        "op": "092522",
-        "prod": "Avocado",
-        "var": "Iris",
-        "url": "https://i.ibb.co/K0D2v0p/v13-square.jpg",
-        "cat": "Accent Tables",
-        "mat": "Top: Sheesham (Jacobean)\nMounting: Stainless Steel 304 Matt (Rose Gold PVD)\nBase: Sheesham (Black Matt)",
-        "sz": "Outer: W11.5\" x D11.5\" x H21.5\"",
-        "fld": "https://drive.google.com/drive/folders/1w5E6r52U90mL51i6RsKOmLJi1wF7ToSN",
-        "des": "Lavanya Nagpal",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Smruti Saraiya",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Avocado - Base, Rod and top assembly."
-        },
-        "vendorDisplayName": "Chhoturam"
-      },
-      {
-        "op": "102411",
-        "prod": "Drakonis",
-        "var": "Kiera",
-        "url": "https://i.ibb.co/xqrjtdjT/0001.jpg",
-        "cat": "Coffee Tables",
-        "mat": "Top: Lassa White (Mirror Buffing)\nBase: Recycled Teak (Natural)",
-        "sz": "Outer: W39\" x D39\" x H14\"",
-        "fld": "https://drive.google.com/drive/folders/1gQ6Smy4PCfiLcII07L6Et-eathRYhoiJ",
-        "des": "Hetvi Shah",
-        "dl": "14-Dec-2024",
-        "q": 1,
-        "pm": "Rohan Parmar",
-        "cr": "Living Room Coffee Table",
-        "v": {
-          "c": "05-Sept-2025",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Chhoturam"
-      },
-      {
-        "op": "102411",
-        "prod": "Ethereon",
-        "var": "Onism",
-        "url": "https://i.ibb.co/Kvs0f8k/0002.jpg",
-        "cat": "Dining Tables",
-        "mat": "Top: Recycled Teak (Natural)\nLegs: Recycled Teak (Natural)",
-        "sz": "Outer: W96\" x D42\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1bEnGZmxcmNoszhp4yEzRw5kcY8FNZmCi",
-        "des": "Hetvi Shah",
-        "dl": "18-Dec-2024",
-        "q": 1,
-        "pm": "Rohan Parmar",
-        "cr": "Dinning Room Dining Table; Eight-seater dining table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
         },
         "vendorDisplayName": "Chhoturam"
       }
@@ -3006,27 +2162,6 @@
         "vendorDisplayName": "Client/Fabric"
       },
       {
-        "op": "072515",
-        "prod": "Silvera",
-        "var": "Hue",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251216_144508_784240_pasted_image_1765876522777.png",
-        "cat": "Sofas",
-        "mat": "Structure: Sheesham (Black Matt)\nSeat: Ply & Foam Upholstery (Warwick Jefferson Coal)\nBackrest: Foam Upholstery (Warwick Jefferson Coal)\n5 Cushions: Recron Filling (Fabric TBC)",
-        "sz": "Outer: W96\" x D36\" x H31\"\nSeat Height: 16\"",
-        "fld": "https://drive.google.com/drive/folders/16rai4tbKEGhQCFOpUo6o_KLYeiY303yA",
-        "des": "Tanmay Shah",
-        "dl": "16-Dec-2025",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Client/Fabric"
-      },
-      {
         "op": "112623",
         "prod": "Asperula",
         "var": "Bliss",
@@ -3065,27 +2200,6 @@
           "c": "",
           "a": "",
           "rm": "30/11: Fabric received and given to Ramdevbhai"
-        },
-        "vendorDisplayName": "Client/Fabric"
-      },
-      {
-        "op": "122522",
-        "prod": "Umbrella",
-        "var": "Insignia",
-        "url": "https://i.ibb.co/J2rkrJh/Whats-App-Image-2024-12-28-at-7-13-47-PM-1.jpg",
-        "cat": "Sofas",
-        "mat": "Structure: Ply & Foam Upholstery (GM Kyoto 104)\nBackrest: Ply & Foam Upholstery (Artic Bliss 101)\nLegs: Sheesham (Finish TBC)",
-        "sz": "Outer: W60\" x D50\" x H36\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1IK7uixIRF_V1Uq-uPotVNraroW1-KYyn",
-        "des": "Parth Gada",
-        "dl": "07-Nov-2024",
-        "q": 6,
-        "pm": "Dilip Jangir",
-        "cr": "SF DISPLAY AREA (3); FF DISPLAY AREA (3)\nFabric 4m + 2m + 2m From Client Each Piece",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
         },
         "vendorDisplayName": "Client/Fabric"
       }
@@ -3407,48 +2521,6 @@
         "vendorDisplayName": "Aavaran"
       },
       {
-        "op": "072420",
-        "prod": "Lantana",
-        "var": "Purcell",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260414_193541_161822_WhatsApp_Image_2026-04-14_at_19_14_52__1_.jpeg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Indian Teak (Black Distressed/Charcoal)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nBackrest: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W25\" x D25\" x H34\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1FzV5Oj36eqb1k8aPliMy3Qrgi5LbD__y",
-        "des": "Readymade",
-        "dl": "01-Jan-2010",
-        "q": 2,
-        "pm": "Parth Gada",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "072420",
-        "prod": "Lumen",
-        "var": "Terrano",
-        "url": "https://i.ibb.co/x8pHPKF/0002.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Sheesham (Black Matt)\nSeat: Ply & Foam Upholstery (White By Azco)\nBackrest: Ply & Foam Upholstery (Customise Fabric A)\nMounting: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W30\" x D36\" x H34.5\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1hU_eQ4BRXZXjEpG7MSE11TIiB2_-8EWC",
-        "des": "Hetvi Shah",
-        "dl": "07-Nov-2024",
-        "q": 1,
-        "pm": "Parth Gada",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
         "op": "072612",
         "prod": "Levi",
         "var": "Fynn",
@@ -3462,90 +2534,6 @@
         "q": 2,
         "pm": "Maulik Parmar",
         "cr": "Living Room Sofa",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "072614",
-        "prod": "Hylos",
-        "var": "Oliver",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260919_142924_273196_dark_chair_pure_white_background_final.png",
-        "cat": "Dining Chairs",
-        "mat": "Structure: White Oak (Natural)\nSeat: Ply & Foam Upholstery (Choice of Fabric)\nBackrest: Ply & Foam Upholstery (Choice of Fabric)",
-        "sz": "Outer: W23\" x D23\" x H31.5\"\nSeat Height: 18.5\"",
-        "fld": "https://drive.google.com/drive/folders/1KYGoYanLQCjr57pFbPSyPovNQk6fFjPk",
-        "des": "Maulik Parmar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "082531",
-        "prod": "Zhask",
-        "var": "Sable",
-        "url": "https://i.ibb.co/BH9XTmVL/Screenshot-2025-04-03-130154.png",
-        "cat": "Accent Chairs",
-        "mat": "Frame: White Oak (Harvest)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W26.6\" x D24.2\" x H31.5\"",
-        "fld": "https://drive.google.com/drive/folders/1nZ2AT8nUd4WwN6X00fc8WxaUTIskh9jS",
-        "des": "Parthsarthi Suthar",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Rohan Parmar",
-        "cr": "Vandan Patelʼs Bedroom Accent Chair",
-        "v": {
-          "c": "",
-          "a": "28-May-2025",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "092519",
-        "prod": "Hylos",
-        "var": "Pique",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260728_134242_254038_pasted_image_1785226360454.png",
-        "cat": "Dining Chairs",
-        "mat": "Structure: White Oak (Black Matt)\nSeat: Ply & Foam Upholstery (Choice of Fabric)\nBackrest: Ply & Foam Upholstery (Choice of Fabric)",
-        "sz": "Outer: W23\" x D23\" x H31.5\"\nSeat Height: 18.5\"",
-        "fld": "https://drive.google.com/drive/folders/114aLTsAxpEZBya87Fu-pf7iOBeNewkUc",
-        "des": "Maulik Parmar",
-        "dl": "02-Jan-2010",
-        "q": 7,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "092520",
-        "prod": "Kaveri",
-        "var": "Numin",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20250922_181001_942270_pasted_image_1758544807421.png",
-        "cat": "Headboards",
-        "mat": "Panel: Teak Veneer (Natural)\nFrame: Burma Border Teak (Natural)\nSupport: Foam Upholstery (V&J Lashkara SRN 219)",
-        "sz": "Outer: W120\" x D1.5\" x H45\"",
-        "fld": "https://drive.google.com/drive/folders/1ruqHh3Y-6lt9Pz989LeP39K_1nHxmMD3",
-        "des": "Hetvi Shah",
-        "dl": "30-Sept-2025",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "Studio Room Panel",
         "v": {
           "c": "",
           "a": "",
@@ -4144,27 +3132,6 @@
         "vendorDisplayName": "Aidan Dudy"
       },
       {
-        "op": "092519",
-        "prod": "Hylos",
-        "var": "Pique",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260728_134242_254038_pasted_image_1785226360454.png",
-        "cat": "Dining Chairs",
-        "mat": "Structure: White Oak (Black Matt)\nSeat: Ply & Foam Upholstery (Choice of Fabric)\nBackrest: Ply & Foam Upholstery (Choice of Fabric)",
-        "sz": "Outer: W23\" x D23\" x H31.5\"\nSeat Height: 18.5\"",
-        "fld": "https://drive.google.com/drive/folders/114aLTsAxpEZBya87Fu-pf7iOBeNewkUc",
-        "des": "Maulik Parmar",
-        "dl": "02-Jan-2010",
-        "q": 7,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
         "op": "112604",
         "prod": "Silverleaf",
         "var": "Justo",
@@ -4198,27 +3165,6 @@
         "dl": "NA",
         "q": 2,
         "pm": "Maulik Parmar",
-        "cr": "Structure: Ply & Foam Upholstery (Diamond Collection Pistachio) - Same Fabric As Silverleaf",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
-        "op": "112605",
-        "prod": "Osaka",
-        "var": "Verdana",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261026_164649_550035_pasted_image_1793013407350.png",
-        "cat": "Accent Chairs",
-        "mat": "Frame: Recycled Teak (Black Matt)\nSeat: Ply & Foam Upholstery (Highland SRN BN 29)\nBackrest: Ply & Foam Upholstery (Highland SRN BN 80)",
-        "sz": "Outer: W32\" x D36\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/19Cmo5g5guDlToTxgQuzJDnUiy4TiCde0",
-        "des": "Parth Gada",
-        "dl": "10-Jan-2023",
-        "q": 1,
-        "pm": "Milankumar Mahida",
         "cr": "Structure: Ply & Foam Upholstery (Diamond Collection Pistachio) - Same Fabric As Silverleaf",
         "v": {
           "c": "",
@@ -4417,27 +3363,6 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Tunes Hardware"
-      },
-      {
-        "op": "112609",
-        "prod": "Rowena",
-        "var": "Avore",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261111_114028_704062_pasted_image_1794377427619.png",
-        "cat": "Study Tables",
-        "mat": "Top: HDHMR (ICA S 4010-Y30R)\nLegs: Mango (ICA S 4010-Y30R)\nCap: Mild Steel (Brass Transparent Coat)\nDrawer Box: HDHMR (Finish TBC)\nDrawer Fascia: White Ash (White Wash)\nKnobs: Mild Steel (Brass Transparent Coat)",
-        "sz": "Outer: W48\" x D16\" x H30\"",
-        "fld": "https://drive.google.com/drive/folders/1QdHKMU81FaQNkMD5o6RG0Zi03kwwq7cD",
-        "des": "",
-        "dl": "14-Nov-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "PU Colour Code from Client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "knobs gold"
-        },
-        "vendorDisplayName": "Tunes Hardware"
       }
     ],
     "shital_glass": [
@@ -4461,6 +3386,365 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Shital Glass"
+      }
+    ],
+    "aws": [
+      {
+        "op": "022622",
+        "prod": "Gideon",
+        "var": "Ivy",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260826_135250_270073_Screenshot_2026-08-26_124151.png",
+        "cat": "Console Tables",
+        "mat": "Mounting: Acrylic Solid Surface (Krayon A-104 Dark Grey)\nCarcass: 16mm Plywood (Tan-Fabric Laminate)\nTop: 8mm Glass (Finish TBC)",
+        "sz": "Outer: W65\" x D14.5\" x H26\"",
+        "fld": "https://drive.google.com/drive/folders/1skm1NCYogUGOImX74saDSQuVviQWSKHK",
+        "des": "Amish Parmar",
+        "dl": "26-Nov-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Son's Bedroom",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "022622",
+        "prod": "Kokopo",
+        "var": "Zucchini",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260901_124541_869610_pasted_image_1788246939407.png",
+        "cat": "Outdoor Coffee Tables",
+        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Aluminium (Munshell Grey (G321-HB) Powdercoat)\nWeaving: 4mm Rope (Cement Grey)\nHandle: Recycled Teak (Suncity)",
+        "sz": "Outer: W24\" x D30\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1QNHu8kHKZ54RqHbyHYgxnnTBQsbHq_kH",
+        "des": "Hetvi Shah",
+        "dl": "17-Aug-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "F.F. Master Bedroom Balcony",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Ajay"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "052306",
+        "prod": "Mexico",
+        "var": "Pendula",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260414_195632_334901_WhatsApp_Image_2026-04-14_at_19_55_46__1_.jpeg",
+        "cat": "Dining Chairs",
+        "mat": "Frame: Sheesham (Black Matt)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nAccessories: Brass (Mirror Buffing)",
+        "sz": "Outer: W21\" x D22\" x H33.5\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/u/1/folders/1xQxmx5FlbVMvuW6TLLvT4aD94Ed6U7d4",
+        "des": "Maulik Parmar",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Parth Gada",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "brass inlay"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "062603",
+        "prod": "Aynar",
+        "var": "Lux",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_181124_319889_Screenshot_2026-11-19_180920.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 16mm Plywood (21066 BR Black VNR Laminate)\nBase: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W18\" x D15\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/193D9yAzmeDFXZIt03rtF16JvH8LWCmkf",
+        "des": "Ravi Malladi",
+        "dl": "20-Feb-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "From Stock"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "062603",
+        "prod": "Keelson",
+        "var": "Adelia",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20251110_132158_332514_pasted_image_1762761127115.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: Walnut Veneer (Natural)\nFrame: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W40\" x D40\" x H16\"",
+        "fld": "https://drive.google.com/drive/u/0/folders/1GPoefVMuRI4Io5jCHRZNB9uPcsurAu4u",
+        "des": "Tanmay Shah",
+        "dl": "12-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Almond",
+        "var": "Ureta",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260418_135308_307823_pasted_image_1776500584197.png",
+        "cat": "Dining Chairs",
+        "mat": "Base: Sheesham (Finish TBC)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W21\" x D22.75\" x H38\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/14eOseSQAoufbDjZI1nrlQ6HXokNVt4nc",
+        "des": "Saniya Deshpande",
+        "dl": "11-May-2023",
+        "q": 6,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Dining Chair",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Aramayo",
+        "var": "Serin",
+        "url": "https://i.ibb.co/fvh89ZP/Whats-App-Image-2023-03-05-at-7-12-18-PM-1.jpg",
+        "cat": "Benches",
+        "mat": "Seat: Ply & Foam Upholstery (Bharat Furnishings CJ0167 SRN 556)\nBolster: Foam Upholstery (Bharat Furnishings CJ0167 SRN 556)\nBase: Sheesham (Black Matt)\nMounting: White Ash (Harvest)",
+        "sz": "Outer: W66\" x D21\" x H20\"\nSeat Height: 14.5\"",
+        "fld": "https://drive.google.com/drive/folders/1_y3xBv1L2hmwD0QZA4TBh6UEm3xDNP9l",
+        "des": "Hetvi Shah",
+        "dl": "12-Feb-2025",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom Bench",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Ayana",
+        "var": "Faani",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260216_202051_691171_ayana_faani_nightstand_2048.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: Sheesham (Rich Tobacco)\nDrawer: Sheesham (Rich Tobacco)\nHandle: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W20\" x D16\" x H19\"",
+        "fld": "https://drive.google.com/drive/folders/1pfIc9MgpZ-ds-mjoS7LyshLMLemZ7EXJ",
+        "des": "Parthsarthi Suthar",
+        "dl": "02-Jan-2010",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Kids Bedroom Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Gildora",
+        "var": "Ethel",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162759_230866_Screenshot_2026-08-24_161957.png",
+        "cat": "Beds",
+        "mat": "Headboard: Ply & Foam Upholstery (Fabric TBC)\nStructure: Indian Teak (Finish TBC)\nBed Slat Support: 12mm Plywood (Teak Laminate)\nPosters: Indian Teak (Finish TBC)\nCanopy: Indian Teak (Finish TBC)",
+        "sz": "Outer: W74\" x D80\" x H84\"\nMattress Size: W72\" x D78\" x H10\"\nSeat Height: 25\"",
+        "fld": "https://drive.google.com/drive/folders/1jGFrEtH9VM1rt2sPW_bYV3MUXJoppXFy",
+        "des": "Parthsarthi Suthar",
+        "dl": "01-Jan-2010",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom King Bed\n",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Jakarta",
+        "var": "Ewan",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260209_121455_263850_pasted_image_1770619523945.png",
+        "cat": "Dining Tables",
+        "mat": "Top: White Oak (Smoke Grey)\nLegs: White Oak (Grey Distressed)",
+        "sz": "Outer: W96\" x D42\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1Bs2Wu4kva_ROXiZUJVenKNL5-Pbcuv6Z",
+        "des": "Parth Gada",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Dining Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Jiamaya",
+        "var": "Puma",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_160503_721126_pasted_image_1787567702365.png",
+        "cat": "Media Consoles",
+        "mat": "Carcass: HDHMR (Black Matt PU)\nInternal Carcass: 16mm Plywood (Deluxe-02 Frosty White)\nDrawer Fascia: HDHMR (Black Matt PU)\nLegs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W63\" x D16\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/129ZmAxcHddAu5qhcRBaUtMSmPRCxghCk",
+        "des": "Usine Studio",
+        "dl": "27-Feb-2024",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Guest Bedroom Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Lantana",
+        "var": "Purcell",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260414_193541_161822_WhatsApp_Image_2026-04-14_at_19_14_52__1_.jpeg",
+        "cat": "Accent Chairs",
+        "mat": "Structure: Indian Teak (Black Distressed/Charcoal)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nBackrest: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W25\" x D25\" x H34\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1FzV5Oj36eqb1k8aPliMy3Qrgi5LbD__y",
+        "des": "Readymade",
+        "dl": "01-Jan-2010",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Accent Chair",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Magnith",
+        "var": "Rust",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260824_160142_997519_pasted_image_1787567501677.png",
+        "cat": "Credenzas",
+        "mat": "Structure: HDHMR (Black Matt PU)\nShutter: HDHMR (Black Matt PU)\nDrawer Fascia: HDHMR (Black Matt PU)\nPanel: 12mm Plywood (Finish TBC)\nTop: Banswada White (Mirror Buffing)",
+        "sz": "Outer: W66\" x D20\" x H36\"",
+        "fld": "https://drive.google.com/drive/folders/1ril8l2DM8GxWFrps6yp8XJU2ZwxjUtPk",
+        "des": "Parthsarthi Suthar",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Media Unit",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Rosenfeld",
+        "var": "Finch",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20250922_164654_572539_pasted_image_1758539819298.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: Burma Border Teak (Natural)\nLegs: Burma Border Teak (Natural)",
+        "sz": "Outer: W24\" x D16\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1grRYpp4hqpZ608VeXSQcn9lGQPHsz9yZ",
+        "des": "Hetvi Shah",
+        "dl": "30-Sept-2025",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": ""
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Sinonimos",
+        "var": "Indiana",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260210_115852_454073_pasted_image_1770704960830.png",
+        "cat": "Media Consoles",
+        "mat": "Structure: Burma Border Teak (Natural)\nHandle: Brass (Matt Buffing)\nDrawer Internal: 16mm Plywood (Merino Tahiti Teak 10803 SF)\nDrawer Fascia: Teak Veneer (Natural)",
+        "sz": "Outer: W60\" x D16\" x H32\"",
+        "fld": "https://drive.google.com/drive/folders/1-xWgp77NSsNVRdUcHdS2stdFclHZxuu2",
+        "des": "Ravi Malladi",
+        "dl": "04-Oct-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom Media Console",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Repolish"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "072612",
+        "prod": "Woolon",
+        "var": "Usera",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260415_191029_673046_jpeg-optimizer_sofa_exemplary_background_v3.jpeg",
+        "cat": "Sofas",
+        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nFrame: Sheesham (Peca)",
+        "sz": "Outer: W80\" x D29\" x H32\"\nSeat Height: 17.5\"",
+        "fld": "https://drive.google.com/drive/folders/1YMuIWTPY7024My2C2fEDLmYtMGYA0oe2",
+        "des": "Drashti Panchal",
+        "dl": "23-Aug-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Lounge Sofa",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "122619",
+        "prod": "Amithi",
+        "var": "Lux",
+        "url": "https://i.ibb.co/QvVKqjJ/a0001IBB.jpg",
+        "cat": "Benches",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: White Oak (Suncity)\nInternal Carcass: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W66\" x D18\" x H18.2\"\nTrunk: W63.5\" x D18\" x H12\"\nSeat Height: 18.2\"",
+        "fld": "https://drive.google.com/drive/folders/1rvoPnJMacDtdid4nRisn8Q_9NAR-e6Pq",
+        "des": "Hetvi Shah",
+        "dl": "24-Feb-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Bench - Timeline 10 Days",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Bench Frame"
+        },
+        "vendorDisplayName": "AWS"
       }
     ],
     "krishna_furnitech_polish": [
@@ -4528,48 +3812,6 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
       {
-        "op": "092618",
-        "prod": "Melton",
-        "var": "Lux",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261029_154240_744601_pasted_image_1793268754509.png",
-        "cat": "Sofas",
-        "mat": "Structure: Ply & Foam Upholstery (Finish TBC)\nBackrest: Ply & Foam Upholstery (Finish TBC)\nLegs: Sheesham (Black Matt)",
-        "sz": "Outer: W84\" x D36\" x H30\"\nSeat Height: 16\"",
-        "fld": "https://drive.google.com/drive/folders/1JoT7cqs0oE8ixKturVfu5o85bjycNNmi",
-        "des": "Hetvi Shah",
-        "dl": "06-Apr-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "black distresswd finish"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
-        "op": "092618",
-        "prod": "Yuri",
-        "var": "Elide",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261029_153204_039275_WhatsApp_Image_2026-10-29_at_3_30_36_PM.jpeg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Sheesham (Black Distressed/Charcoal)",
-        "sz": "Outer: W25.5\" x D32.75\" x H44.5\"\nSeat Height: 21\"",
-        "fld": "https://drive.google.com/drive/u/0/folders/1eYDSfc76gjSY462HsZlZKtAdCiq2936G",
-        "des": "Vikas Jangir",
-        "dl": "01-Jan-2010",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "black distresswd finish"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
         "op": "112615",
         "prod": "Silvana",
         "var": "Avatar",
@@ -4587,27 +3829,6 @@
           "c": "",
           "a": "",
           "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
-        "op": "112619",
-        "prod": "Sumruss",
-        "var": "Groot",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261124_145912_433341_bench_hero_01.png",
-        "cat": "Benches",
-        "mat": "Structure: Indian Teak (Suncity)",
-        "sz": "Outer: W48\" x D18\" x H28\"",
-        "fld": "https://drive.google.com/drive/folders/1TxF5URGMKgJt6mmEQAPDFycC8jgvXCE-",
-        "des": "Hetvi Shah",
-        "dl": "10-Oct-2026",
-        "q": 1,
-        "pm": "",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "suncity finish"
         },
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
@@ -4759,92 +3980,6 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       }
     ],
-    "kamlesh_jangid": [
-      {
-        "op": "032507",
-        "prod": "Cloudspire",
-        "var": "Finesse",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260106_163819_285223_pasted_image_1767697713128.png",
-        "cat": "Wardrobe Fillers",
-        "mat": "Core: HDHMR (RAL 1013 Oyster White)",
-        "sz": "Filler 1: W84.84\" x D2.52\" x H0.75\"\nFiller 2: W103.31\" x D2.56\" x H0.75\"\nFiller 3: W10.63\" x D2.56\" x H\"\nFiller 4: W25.59\" x D2.56\" x H\"\nFiller 5: W25.2\" x D2.56\" x H\"",
-        "fld": "https://drive.google.com/drive/folders/1jVCp1_sjjZqaItCzWiy9ZF3jDca-mWCs",
-        "des": "Dilip Jangir",
-        "dl": "01-Jan-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Kamlesh Jangid"
-      },
-      {
-        "op": "032507",
-        "prod": "Oare",
-        "var": "Lux",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260106_163819_285223_pasted_image_1767697713128.png",
-        "cat": "Wardrobe Fillers",
-        "mat": "Core: 16mm Plywood (RAL 9010 Pure White)",
-        "sz": "Filler 1: W106.6\" x D2.87\" x H0.75\"",
-        "fld": "https://drive.google.com/drive/folders/1ng_AE-qZDU5Rq20DA8K4i5QtG7ApixJd",
-        "des": "Dilip Jangir",
-        "dl": "01-Jan-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Kamlesh Jangid"
-      },
-      {
-        "op": "032507",
-        "prod": "Rosef",
-        "var": "Avore",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260106_163819_285223_pasted_image_1767697713128.png",
-        "cat": "Wardrobe Fillers",
-        "mat": "Core: 16mm Plywood (Pale Green RAL 6021)",
-        "sz": "Filler 1: W107.01\" x D3.54\" x H0.75\"",
-        "fld": "https://drive.google.com/drive/folders/10s2qZoEMfvQcHgMtTtvN8jedtvwR1NgV",
-        "des": "Dilip Jangir",
-        "dl": "01-Jan-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Kamlesh Jangid"
-      },
-      {
-        "op": "032507",
-        "prod": "Squid",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260106_163819_285223_pasted_image_1767697713128.png",
-        "cat": "Wardrobe Fillers",
-        "mat": "Core: Teak Veneer (Suncity)",
-        "sz": "Filler 1: W153.94\" x D6.69\" x H0.75\"\nFiller 2: W11.57\" x D38.58\" x H0.75\"\nFiller 3: W19.09\" x D11.02\" x H\"",
-        "fld": "https://drive.google.com/drive/folders/1We3O7Utmo79AWOqPLFbUyC08aml2O2-v",
-        "des": "Dilip Jangir",
-        "dl": "01-Jan-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Kamlesh Jangid"
-      }
-    ],
     "the_lighting_studio": [
       {
         "op": "032602",
@@ -4887,29 +4022,6 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "The Lighting Studio"
-      }
-    ],
-    "mandap": [
-      {
-        "op": "052603",
-        "prod": "Marifer",
-        "var": "Voorp",
-        "url": "https://i.ibb.co/nn9bg1V/Whats-App-Image-2021-08-23-at-11-48-09-AM.jpg",
-        "cat": "Dining Chairs",
-        "mat": "Seat: Foam Upholstery (Fabric TBC)\nBackrest: Ply & Foam Upholstery (Fabric TBC)\nArmrest: Foam Upholstery (Fabric TBC)\nFrame: Sheesham (Peca)",
-        "sz": "Outer: W24.5\" x D27\" x H39.5\"\nSeat Height: 18.5\"",
-        "fld": "https://drive.google.com/drive/folders/1qsUREhD2ssCW93aq7gOhqSerLUADAcOn",
-        "des": "Maan Singh Rathore",
-        "dl": "01-Jan-2010",
-        "q": 24,
-        "pm": "Dilip Jangir",
-        "cr": "1.25 m Each Chair Fabric, Exact Qty to be given after selection",
-        "v": {
-          "c": "04-Sept-2026",
-          "a": "",
-          "rm": "Please fastrack to send one chair for sample piece approval"
-        },
-        "vendorDisplayName": "Mandap"
       }
     ],
     "vishwakarma_glass": [
@@ -5191,27 +4303,6 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
-        "op": "112615",
-        "prod": "Ila",
-        "var": "Lux",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261121_141049_454535_pasted_image_1795250448960.png",
-        "cat": "Accessories",
-        "mat": "Structure: Banswada White (Mirror Buffing)\nAccessories: Indian Teak (Clear)",
-        "sz": "Outer: W8\" x D8\" x H7.25\"",
-        "fld": "https://drive.google.com/drive/folders/1McYep0kHhQ-CaFd-shwVReU9bWonH87v",
-        "des": "Fainy Thakor",
-        "dl": "21-Nov-2026",
-        "q": 1,
-        "pm": "Devansh Vora",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
         "op": "112623",
         "prod": "Asperula",
         "var": "Bliss",
@@ -5334,27 +4425,6 @@
         "cr": "",
         "v": {
           "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Surat PVD"
-      },
-      {
-        "op": "072610",
-        "prod": "Susan",
-        "var": "Redcedar",
-        "url": "https://i.ibb.co/YNt9474/0002.jpg",
-        "cat": "Dining Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W19.5\" x D23.5\" x H34\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1fAQMhVEyEm9FALTyX6bwBGbxhIBfiUA1",
-        "des": "Pradeep Kumar",
-        "dl": "13-Sept-2018",
-        "q": 16,
-        "pm": "Maulik Parmar",
-        "cr": "Fabric Required: 1.5 meters",
-        "v": {
-          "c": "11-Aug-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -5518,6 +4588,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-22T06:52:24.487Z"
+    "timestamp": "2026-12-22T07:07:24.264Z"
   }
 }
