@@ -215,7 +215,7 @@
         "op": "072611",
         "prod": "Orebro",
         "var": "Willis",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182344_613238_pasted_image_1796302423811.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261223_115427_315762_pasted_image_1798007064598.png",
         "cat": "Nightstands",
         "mat": "Carcass: Oak Veneer (Finish TBC)",
         "sz": "Outer: W28\" x D12\" x H13\"",
@@ -236,7 +236,7 @@
         "op": "072611",
         "prod": "Oxbow",
         "var": "Wilfred",
-        "url": "https://i.ibb.co/Qvj2Bjkm/storage-guest-room.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261223_105659_679903_pasted_image_1798003616835.png",
         "cat": "Storage Cabinets",
         "mat": "Carcass: Oak Veneer (Finish TBC)\nAccessories: White Oak (Finish TBC)",
         "sz": "Outer: W21\" x D18\" x H87\"",
@@ -310,7 +310,7 @@
         "pm": "Dilip Jangir",
         "cr": "Wardrobe Baa Bathroom",
         "v": {
-          "c": "",
+          "c": "15-Oct-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -756,6 +756,27 @@
           "c": "01-Jan-2027",
           "a": "",
           "rm": "25x12 ss metal pipe "
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072611",
+        "prod": "Tollefson",
+        "var": "Voorp",
+        "url": "https://i.ibb.co/93y8shHg/Whats-App-Image-2026-11-25-at-6-08-07-PM.jpg",
+        "cat": "Wardrobes",
+        "mat": "Carcass: 18 mm Plywood\nInternal Carcass: 18 mm plywood  [Laminate ORZ 139]\nDrawer Fascia : 18 mm HDHMR [PU RAL 1013]\nShutter: 18 mm HDHMR [PU RAL 1013, RAL 6021]",
+        "sz": "Outer: W113\" x D24\" x H87\"",
+        "fld": "https://drive.google.com/drive/folders/1MEy9p8UJLboVLNVz89KTr0d9C477Rm3H",
+        "des": "Shrutika Joshi",
+        "dl": "06-Oct-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Wardrobe Daughter Bedroom",
+        "v": {
+          "c": "15-Oct-2026",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -2349,27 +2370,6 @@
           "rm": "2 pc - 2m fabric for chairs cushion 14x14 inch\n1m cushion fabric additional"
         },
         "vendorDisplayName": "Client/Fabric"
-      },
-      {
-        "op": "112623",
-        "prod": "Gregory",
-        "var": "Fiesta",
-        "url": "https://i.ibb.co/rFZYcyk/c0002IBB.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Burma Border Teak (Natural)\nSeat: Foam Upholstery (ALURR 59 DISKIT)\n1 Centre Cushion: Recron Filling (ALURR 61 TREVI)",
-        "sz": "Outer: W28.5\" x D30.5\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1H1puCOPpPi17lsLenimJebGHJ-AmkQh0",
-        "des": "Vikas Jangir",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "3 mtr each Fabric COM from Client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "30/11: Fabric received and given to Ramdevbhai"
-        },
-        "vendorDisplayName": "Client/Fabric"
       }
     ],
     "aavaran": [
@@ -2832,27 +2832,6 @@
         "cr": "F.F. Guest Bedroom",
         "v": {
           "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
-        "op": "022622",
-        "prod": "Vitro",
-        "var": "Swoon",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260810_133253_396574_pasted_image_1786348971811.png",
-        "cat": "Ottomans",
-        "mat": "Seat: Ply & Foam Upholstery (Fabric TBC)\nFrame: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W19\" x D19\" x H17\"",
-        "fld": "https://drive.google.com/drive/folders/1yL6c5pDZzcs_FAC3047OKrtfUwCYRiis",
-        "des": "Shrutika Joshi",
-        "dl": "15-Sept-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "F.F. Guest Bedroom",
-        "v": {
-          "c": "12-Oct-2026",
           "a": "",
           "rm": "no special instructions"
         },
@@ -3359,27 +3338,6 @@
           "c": "",
           "a": "",
           "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aidan Dudy"
-      },
-      {
-        "op": "112623",
-        "prod": "Gregory",
-        "var": "Fiesta",
-        "url": "https://i.ibb.co/rFZYcyk/c0002IBB.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Burma Border Teak (Natural)\nSeat: Foam Upholstery (ALURR 59 DISKIT)\n1 Centre Cushion: Recron Filling (ALURR 61 TREVI)",
-        "sz": "Outer: W28.5\" x D30.5\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1H1puCOPpPi17lsLenimJebGHJ-AmkQh0",
-        "des": "Vikas Jangir",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "3 mtr each Fabric COM from Client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": ""
         },
         "vendorDisplayName": "Aidan Dudy"
       },
@@ -4022,27 +3980,6 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
       {
-        "op": "112623",
-        "prod": "Gregory",
-        "var": "Fiesta",
-        "url": "https://i.ibb.co/rFZYcyk/c0002IBB.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Burma Border Teak (Natural)\nSeat: Foam Upholstery (ALURR 59 DISKIT)\n1 Centre Cushion: Recron Filling (ALURR 61 TREVI)",
-        "sz": "Outer: W28.5\" x D30.5\" x H31\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1H1puCOPpPi17lsLenimJebGHJ-AmkQh0",
-        "des": "Vikas Jangir",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "3 mtr each Fabric COM from Client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": ""
-        },
-        "vendorDisplayName": "Krishna Furnitech - Polish"
-      },
-      {
         "op": "122611",
         "prod": "Malmo",
         "var": "Deepa",
@@ -4473,6 +4410,27 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
+        "op": "072611",
+        "prod": "Kitchner",
+        "var": "Yancey",
+        "url": "https://i.ibb.co/Wpjt9TwM/1.png",
+        "cat": "Nightstands",
+        "mat": "Structure: White Oak (RAL/NCS Matt Polyurethane (PU))",
+        "sz": "Outer: W18\" x D18\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1tToJLOqhO71ZfalnGaW3YU3PrWAg3XkM",
+        "des": "Dilip Jangir",
+        "dl": "23-Dec-2026",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "Nightstand Daughter Bedroom",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
         "op": "072612",
         "prod": "Armin",
         "var": "Willis",
@@ -4821,6 +4779,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-23T05:23:45.536Z"
+    "timestamp": "2026-12-23T11:47:52.949Z"
   }
 }
