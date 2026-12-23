@@ -692,7 +692,7 @@
         "v": {
           "c": "05-Dec-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "2 metal frame"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -4447,7 +4447,7 @@
         "v": {
           "c": "05-Dec-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "1 deliver to vadodara , 1 pending"
         },
         "vendorDisplayName": "Vittal Wood-tech"
       },
@@ -4800,6 +4800,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-23T04:52:27.200Z"
+    "timestamp": "2026-12-23T05:09:14.769Z"
   }
 }
