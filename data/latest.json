@@ -318,6 +318,27 @@
       },
       {
         "op": "072611",
+        "prod": "Semler",
+        "var": "Wadell",
+        "url": "https://i.ibb.co/84NCGYvq/Baa-Bedroom-Wardrobe-1-jpg.jpg",
+        "cat": "Wardrobes",
+        "mat": "Carcass: 18mm Plywood\nShutter: NCS S 3005 Y20 R & Decorative laminate\nDrawer : 18 mm Plywood \nDrawer Fascia : 18 mm HDHMR PU NCS S 3005 Y20 R",
+        "sz": "Outer: W90\" x D24\" x H87\"",
+        "fld": "https://drive.google.com/drive/folders/170P5PI6tpWzWYRMVa-YWh7HszrTbBfgY",
+        "des": "Shrutika Joshi",
+        "dl": "06-Oct-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Wardrobe Baa Bedroom",
+        "v": {
+          "c": "15-Oct-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
         "prod": "Tatiana",
         "var": "Vor",
         "url": "https://i.ibb.co/gZcwysKD/Daughter-s-Bathroom-Wardrobe-1-jpg.jpg",
@@ -4800,6 +4821,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-23T05:09:14.769Z"
+    "timestamp": "2026-12-23T05:23:45.536Z"
   }
 }
