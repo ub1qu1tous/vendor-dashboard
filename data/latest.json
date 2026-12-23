@@ -213,6 +213,27 @@
       },
       {
         "op": "072611",
+        "prod": "Junie",
+        "var": "Yasmin",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_181919_976829_pasted_image_1796302159130.png",
+        "cat": "Headboards",
+        "mat": "Headboard: HDHMR (RAL 1013 Oyster White)\nAccessories: White Oak (Finish TBC)",
+        "sz": "Outer: W136\" x D\" x H41\"",
+        "fld": "https://drive.google.com/drive/folders/1DHwsKB6yFdSz4HgVAXuPpgwt37HzlF_e",
+        "des": "Dilip Jangir",
+        "dl": "23-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Headboard Daughter Bedroom",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Bed back pannel wall fitting on site with PU finish, Round circles are round half cut balls matching finish with study chair, pannel colour RAL 1013"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
         "prod": "Moynahan",
         "var": "Woodstock",
         "url": "https://i.ibb.co/n5cFpnV/Accessories-only.png",
@@ -4466,9 +4487,9 @@
         "pm": "Dilip Jangir",
         "cr": "Nightstand Daughter Bedroom",
         "v": {
-          "c": "",
+          "c": "31-Dec-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "Hdhmr"
         },
         "vendorDisplayName": "Vittal Wood-tech"
       },
@@ -4821,6 +4842,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-23T13:52:52.335Z"
+    "timestamp": "2026-12-23T14:22:54.207Z"
   }
 }
