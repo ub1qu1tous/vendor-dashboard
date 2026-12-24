@@ -234,22 +234,43 @@
       },
       {
         "op": "072611",
-        "prod": "Junie",
-        "var": "Yasmin",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_181919_976829_pasted_image_1796302159130.png",
-        "cat": "Headboards",
-        "mat": "Headboard: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W136\" x D\" x H41\"",
-        "fld": "https://drive.google.com/drive/folders/1DHwsKB6yFdSz4HgVAXuPpgwt37HzlF_e",
+        "prod": "Kitchner",
+        "var": "Yancey",
+        "url": "https://i.ibb.co/Wpjt9TwM/1.png",
+        "cat": "Nightstands",
+        "mat": "Structure: White Oak (RAL/NCS Matt Polyurethane (PU))",
+        "sz": "Outer: W18\" x D18\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1tToJLOqhO71ZfalnGaW3YU3PrWAg3XkM",
         "des": "Dilip Jangir",
         "dl": "23-Dec-2026",
+        "q": 2,
+        "pm": "Dilip Jangir",
+        "cr": "Nightstand Daughter Bedroom",
+        "v": {
+          "c": "31-Dec-2026",
+          "a": "",
+          "rm": "PU work"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
+        "prod": "Kormakur",
+        "var": "Xerri",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182107_473711_pasted_image_1796302266298.png",
+        "cat": "Study Tables",
+        "mat": "Top: White Oak (RAL/NCS Matt Polyurethane (PU))\nLegs: White Oak (RAL/NCS Matt Polyurethane (PU))",
+        "sz": "Outer: W85\" x D21\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1TuEOKrC526wnmWYKQLfleK-5ALwAQm_d",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
         "q": 1,
         "pm": "Dilip Jangir",
-        "cr": "Headboard Daughter Bedroom",
+        "cr": "Study Table Daughter Bedroom",
         "v": {
-          "c": "",
+          "c": "31-Dec-2026",
           "a": "",
-          "rm": "Bed back pannel wall fitting on site with PU finish, Round circles are round half cut balls matching finish with study chair, pannel colour RAL 1013"
+          "rm": "making top, and storage unit, pag board, pag board back side 4inch shutter storage, PU work, leg provided by aws"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -803,6 +824,27 @@
       },
       {
         "op": "072611",
+        "prod": "Jiarui",
+        "var": "Yoku",
+        "url": "https://i.ibb.co/20N2mJtF/Screenshot-2026-12-24-162801.png",
+        "cat": "Mirrors",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nFrame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
+        "sz": "Outer: W24/9\" x D\" x H32/12\"",
+        "fld": "https://drive.google.com/drive/folders/1H9aZxSBKHYxVSGjKhCOXAx12T0-46NiP",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 4,
+        "pm": "Dilip Jangir",
+        "cr": "Mirror Baa Bathroom",
+        "v": {
+          "c": "31-Dec-2026",
+          "a": "",
+          "rm": "32x6 ms flat bar , hdhmr k bahar ptti ghuma k bnana hai bina hdhmr k mt bnana"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072611",
         "prod": "Morahan",
         "var": "Wren",
         "url": "https://i.ibb.co/JR6Kkmpd/Mirror-closeup.png",
@@ -1136,6 +1178,27 @@
           "c": "17-Oct-2026",
           "a": "",
           "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Royal Powder Coat"
+      },
+      {
+        "op": "072611",
+        "prod": "Jiarui",
+        "var": "Yoku",
+        "url": "https://i.ibb.co/20N2mJtF/Screenshot-2026-12-24-162801.png",
+        "cat": "Mirrors",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nFrame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
+        "sz": "Outer: W24/9\" x D\" x H32/12\"",
+        "fld": "https://drive.google.com/drive/folders/1H9aZxSBKHYxVSGjKhCOXAx12T0-46NiP",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 4,
+        "pm": "Dilip Jangir",
+        "cr": "Mirror Baa Bathroom",
+        "v": {
+          "c": "31-Dec-2026",
+          "a": "",
+          "rm": "black matt "
         },
         "vendorDisplayName": "Royal Powder Coat"
       },
@@ -1662,7 +1725,7 @@
         "v": {
           "c": "",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "Legs only"
         },
         "vendorDisplayName": "Krishna Furnitech"
       },
@@ -4489,7 +4552,28 @@
         "v": {
           "c": "31-Dec-2026",
           "a": "",
-          "rm": "Hdhmr"
+          "rm": "Hdhmr tables"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
+        "op": "072611",
+        "prod": "Kormakur",
+        "var": "Xerri",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182107_473711_pasted_image_1796302266298.png",
+        "cat": "Study Tables",
+        "mat": "Top: White Oak (RAL/NCS Matt Polyurethane (PU))\nLegs: White Oak (RAL/NCS Matt Polyurethane (PU))",
+        "sz": "Outer: W85\" x D21\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1TuEOKrC526wnmWYKQLfleK-5ALwAQm_d",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Study Table Daughter Bedroom",
+        "v": {
+          "c": "31-Dec-2026",
+          "a": "",
+          "rm": "Hdhmr table legs "
         },
         "vendorDisplayName": "Vittal Wood-tech"
       },
@@ -4772,6 +4856,27 @@
     "nishant_cnc": [
       {
         "op": "072611",
+        "prod": "Jiarui",
+        "var": "Yoku",
+        "url": "https://i.ibb.co/20N2mJtF/Screenshot-2026-12-24-162801.png",
+        "cat": "Mirrors",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nFrame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
+        "sz": "Outer: W24/9\" x D\" x H32/12\"",
+        "fld": "https://drive.google.com/drive/folders/1H9aZxSBKHYxVSGjKhCOXAx12T0-46NiP",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 4,
+        "pm": "Dilip Jangir",
+        "cr": "Mirror Baa Bathroom",
+        "v": {
+          "c": "31-Dec-2026",
+          "a": "",
+          "rm": "12mm hdhmr 4 pcs, 3 small 1 big"
+        },
+        "vendorDisplayName": "Nishant CNC"
+      },
+      {
+        "op": "072611",
         "prod": "Morahan",
         "var": "Wren",
         "url": "https://i.ibb.co/JR6Kkmpd/Mirror-closeup.png",
@@ -4989,6 +5094,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-24T11:53:08.761Z"
+    "timestamp": "2026-12-24T12:42:54.951Z"
   }
 }
