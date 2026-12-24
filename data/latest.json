@@ -4811,6 +4811,111 @@
           "rm": "18mm cnc cutting"
         },
         "vendorDisplayName": "Nishant CNC"
+      },
+      {
+        "op": "112624",
+        "prod": "Bower",
+        "var": "Avatar",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261204_170917_132399_pasted_image_1796384350926.jpeg",
+        "cat": "Accent Tables",
+        "mat": "Top: White Oak (Harvest)\nBase: White Oak (Harvest)",
+        "sz": "Outer: W24\" x D24\" x H16\"",
+        "fld": "https://drive.google.com/drive/folders/1zbillOpAWmccjV85eTFcG00PVZxqhaNR",
+        "des": "Parthsarthi Suthar",
+        "dl": "19-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Nishant CNC"
+      },
+      {
+        "op": "112624",
+        "prod": "Bower",
+        "var": "Nycia",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261204_170917_130738_pasted_image_1796384350925.jpeg",
+        "cat": "Accent Tables",
+        "mat": "Top: White Oak (Harvest)\nBase: White Oak (Harvest)",
+        "sz": "Outer: W32\" x D26\" x H16\"",
+        "fld": "https://drive.google.com/drive/folders/1SZw1FnbO8DKW4VIlqJhDIGOs9L89JzqB",
+        "des": "Parthsarthi Suthar",
+        "dl": "19-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Nishant CNC"
+      },
+      {
+        "op": "112624",
+        "prod": "Nyxara",
+        "var": "Francis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261204_170917_131716_pasted_image_1796384350926.jpeg",
+        "cat": "Accessories",
+        "mat": "Swivel Tray: White Oak (Harvest)\nMechanism: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W27\" x D27\" x H1.5\"",
+        "fld": "https://drive.google.com/drive/folders/14iR00JHGvORnwv1Hh_-I_gN6B5QVUWRt",
+        "des": "Parthsarthi Suthar",
+        "dl": "19-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Nishant CNC"
+      },
+      {
+        "op": "112624",
+        "prod": "Zarutska",
+        "var": "Quanta",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261207_120730_434051_Screenshot_2026-12-07_120539.png",
+        "cat": "Coffee Table Tops",
+        "mat": "Top: White Oak (Suncity)",
+        "sz": "Outer: W27.8\" x D47.3\" x H2\"",
+        "fld": "https://drive.google.com/drive/folders/1n4jvWLTrAq7P9DJiAMDQVAd7qgjImEA_",
+        "des": "Parthsarthi Suthar",
+        "dl": "19-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Nishant CNC"
+      },
+      {
+        "op": "112624",
+        "prod": "Zarutska",
+        "var": "Quizzy",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261207_120730_432482_Screenshot_2026-12-07_120651.png",
+        "cat": "Coffee Table Tops",
+        "mat": "Top: White Oak (Suncity)",
+        "sz": "Outer: W33\" x D66\" x H2\"",
+        "fld": "https://drive.google.com/drive/folders/1ZoLtYf2qigFy5tNIbl7KtgDDYiiP3nvc",
+        "des": "Parthsarthi Suthar",
+        "dl": "19-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Nishant CNC"
       }
     ],
     "fs_sofa_legs": [
@@ -4884,6 +4989,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-24T09:24:01.921Z"
+    "timestamp": "2026-12-24T09:52:58.196Z"
   }
 }
