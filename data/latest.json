@@ -1751,27 +1751,6 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
-        "op": "112609",
-        "prod": "Winkit",
-        "var": "Humus",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261216_185007_092926_Screenshot_2026-12-16_184933.png",
-        "cat": "Handles",
-        "mat": "Structure: Recycled Teak (Natural)",
-        "sz": "Outer: W8.25\" x D18\" x H5\"",
-        "fld": "https://drive.google.com/drive/folders/14KgDKzczZ_RqxDobaBfcTqsy65FTXFJT",
-        "des": "",
-        "dl": "16-Dec-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
         "op": "112624",
         "prod": "Bower",
         "var": "Avatar",
@@ -4905,6 +4884,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-24T08:52:58.548Z"
+    "timestamp": "2026-12-24T09:24:01.921Z"
   }
 }
