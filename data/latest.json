@@ -823,27 +823,6 @@
         "vendorDisplayName": "Arbuda Metal"
       },
       {
-        "op": "062603",
-        "prod": "Rosemare",
-        "var": "Otra",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103852_958343_Screenshot_2026-11-20_103808.png",
-        "cat": "Nightstands",
-        "mat": "Structure: Recycled Teak (Suncity)\nDrawer Fascia: 12mm Plywood (Choice of Fabric)",
-        "sz": "Outer: W24\" x D18.5\" x H20\"",
-        "fld": "https://drive.google.com/drive/folders/1cV4zwBVOOENlS9IPc4rXZDtGKZdhwTIl",
-        "des": "Dilip Jangir",
-        "dl": "27-Nov-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom",
-        "v": {
-          "c": "05-Dec-2026",
-          "a": "",
-          "rm": "2 metal frame"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
         "op": "072611",
         "prod": "Jiarui",
         "var": "Yoku",
@@ -966,27 +945,6 @@
           "c": "10-Dec-2026",
           "a": "",
           "rm": "metal frame in 20x20 ms square pipe"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072612",
-        "prod": "Ubuntu",
-        "var": "Erken",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260422_172400_282532_pasted_image_1776858838604.png",
-        "cat": "Accent Tables",
-        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 18mm MDF (Black Matt Duco)",
-        "sz": "Outer: W21\" x D21\" x H21\"",
-        "fld": "https://drive.google.com/drive/folders/1deD9XnJD5WbFcjC79c51DENWQpUD50Pq",
-        "des": "Akarsha Jha",
-        "dl": "09-May-2023",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Side Table",
-        "v": {
-          "c": "26-Dec-2026",
-          "a": "",
-          "rm": "metal base"
         },
         "vendorDisplayName": "Arbuda Metal"
       },
@@ -1203,6 +1161,27 @@
         "vendorDisplayName": "Royal Powder Coat"
       },
       {
+        "op": "062603",
+        "prod": "Rosemare",
+        "var": "Otra",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103852_958343_Screenshot_2026-11-20_103808.png",
+        "cat": "Nightstands",
+        "mat": "Structure: Recycled Teak (Suncity)\nDrawer Fascia: 12mm Plywood (Choice of Fabric)",
+        "sz": "Outer: W24\" x D18.5\" x H20\"",
+        "fld": "https://drive.google.com/drive/folders/1cV4zwBVOOENlS9IPc4rXZDtGKZdhwTIl",
+        "des": "Dilip Jangir",
+        "dl": "27-Nov-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "balck powdercoat"
+        },
+        "vendorDisplayName": "Royal Powder Coat"
+      },
+      {
         "op": "072611",
         "prod": "Jiarui",
         "var": "Yoku",
@@ -1241,6 +1220,27 @@
           "c": "",
           "a": "",
           "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Royal Powder Coat"
+      },
+      {
+        "op": "072612",
+        "prod": "Ubuntu",
+        "var": "Erken",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260422_172400_282532_pasted_image_1776858838604.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Black Marquina (Mirror Buffing)\nBase: Mild Steel (Black Powder Coat)\nSupport: 18mm MDF (Black Matt Duco)",
+        "sz": "Outer: W21\" x D21\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/1deD9XnJD5WbFcjC79c51DENWQpUD50Pq",
+        "des": "Akarsha Jha",
+        "dl": "09-May-2023",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room Side Table",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "black powdercoat"
         },
         "vendorDisplayName": "Royal Powder Coat"
       },
@@ -2400,6 +2400,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Kid's Room",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Ashok Polish"
+      },
+      {
+        "op": "062603",
+        "prod": "Rosemare",
+        "var": "Latten",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_104314_352621_Screenshot_2026-11-20_104244.png",
+        "cat": "Media Consoles",
+        "mat": "Structure: Recycled Teak (Suncity)\nDrawer Fascia: 12mm Plywood (Choice of Fabric)\nShutter: 12mm Plywood (Choice of Fabric)",
+        "sz": "Outer: W64.5\" x D16\" x H33\"",
+        "fld": "https://drive.google.com/drive/folders/17uNAYRoRo_YT8te3oUeeBowS9YpgIN4I",
+        "des": "Dilip Jangir",
+        "dl": "27-Nov-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom",
         "v": {
           "c": "",
           "a": "",
@@ -4517,27 +4538,6 @@
       {
         "op": "062603",
         "prod": "Rosemare",
-        "var": "Latten",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_104314_352621_Screenshot_2026-11-20_104244.png",
-        "cat": "Media Consoles",
-        "mat": "Structure: Recycled Teak (Suncity)\nDrawer Fascia: 12mm Plywood (Choice of Fabric)\nShutter: 12mm Plywood (Choice of Fabric)",
-        "sz": "Outer: W64.5\" x D16\" x H33\"",
-        "fld": "https://drive.google.com/drive/folders/17uNAYRoRo_YT8te3oUeeBowS9YpgIN4I",
-        "des": "Dilip Jangir",
-        "dl": "27-Nov-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom",
-        "v": {
-          "c": "05-Dec-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
-        "op": "062603",
-        "prod": "Rosemare",
         "var": "Otra",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103852_958343_Screenshot_2026-11-20_103808.png",
         "cat": "Nightstands",
@@ -4637,90 +4637,6 @@
           "c": "15-Dec-2026",
           "a": "",
           "rm": "2 pc"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
-        "op": "072612",
-        "prod": "Shinjen",
-        "var": "Cyril",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260817_174037_331590_pasted_image_1786968636095.png",
-        "cat": "Accent Tables",
-        "mat": "Structure: Sheesham (Harvest)",
-        "sz": "Outer: W24\" x D24\" x H24\"",
-        "fld": "https://drive.google.com/drive/folders/1fvH9daaR3c9ynK2Sif8rbfb0p0JMrGMi",
-        "des": "Tanmay Shah",
-        "dl": "07-Oct-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Living Room Accent Table",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
-        "op": "112623",
-        "prod": "Asperula",
-        "var": "Bliss",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260709_111257_617743_Screenshot_2026-07-09_111133.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Recycled Teak (Suncity)\nSeat: Ply & Foam Upholstery (Odeon Collection 704)\nWeaving: Pre-woven Rattan (Clear Lacquered)\nCap: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W29.3\" x D29\" x H34\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1GXQRZ1W_jIpagOcLcz0ZJ1YklEZTVoF0",
-        "des": "Akarsha Jha",
-        "dl": "17-Jun-2023",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "Need cushions 14x14 inch\nFabric will provided by client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
-        "op": "122611",
-        "prod": "Malmo",
-        "var": "Deepa",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260228_134903_432250_Screenshot_2026-02-27_150653.png",
-        "cat": "Coffee Tables",
-        "mat": "Top: White Oak (Black Distressed/Charcoal)\nBase: Stainless Steel 304 Matt (Matt Buffing)",
-        "sz": "Outer: W48\" x D24\" x H14\"",
-        "fld": "https://drive.google.com/drive/folders/1Ju9WzPXpXzdVca7Rzsg9iaBDuov6dMIp",
-        "des": "Dilip Jangir",
-        "dl": "24-Feb-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "17-Dec-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
-        "op": "122611",
-        "prod": "Tauris",
-        "var": "Cormac",
-        "url": "https://i.ibb.co/GW4vSyV/0002.jpg",
-        "cat": "Coffee Tables",
-        "mat": "Top: White Oak (Natural)\nBase: Sheesham (Black Matt)",
-        "sz": "Outer: W48\" x D30\" x H15\"",
-        "fld": "https://drive.google.com/drive/folders/1Xu6bkydbez0AOtgiPlweJ2vnuManhSZ5",
-        "des": "Vikas Jangir",
-        "dl": "06-Oct-2024",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "17-Dec-2026",
-          "a": "",
-          "rm": "no special instructions"
         },
         "vendorDisplayName": "Vittal Wood-tech"
       },
@@ -5115,6 +5031,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-25T07:53:04.619Z"
+    "timestamp": "2026-12-25T08:23:06.734Z"
   }
 }
