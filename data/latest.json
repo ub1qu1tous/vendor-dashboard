@@ -247,9 +247,9 @@
         "pm": "Dilip Jangir",
         "cr": "Nightstand Baa Bedroom",
         "v": {
-          "c": "",
+          "c": "02-Jan-2027",
           "a": "",
-          "rm": "ncs s 3005 y20 R PU on carcass and drawer, top in vma 3010"
+          "rm": "ncs s 3005 y20 R PU on carcass and drawer, top in vma 3010, PUSH TO OPEN CHANNEL"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -268,9 +268,9 @@
         "pm": "Dilip Jangir",
         "cr": "Media Console Baa Bedroom",
         "v": {
-          "c": "",
+          "c": "02-Jan-2027",
           "a": "",
-          "rm": "ncs s 3005 y20 R PU on carcass and drawer, top in vma 3010"
+          "rm": "ncs s 3005 y20 R PU on carcass and drawer, top in vma 3010, PUSH TO OPEN CHANNEL"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -4947,6 +4947,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-26T05:28:33.891Z"
+    "timestamp": "2026-12-26T05:52:54.764Z"
   }
 }
