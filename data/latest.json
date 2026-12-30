@@ -154,8 +154,8 @@
         "var": "Komorebi",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261119_175742_690732_Screenshot_2026-11-19_175546.png",
         "cat": "Nightstands",
-        "mat": "Carcass: 16mm Plywood (Teak Laminate)\nDrawer Internal: 16mm Plywood (Teak Laminate)",
-        "sz": "Outer: W12\" x D30\" x H9\"",
+        "mat": "Carcass: 16mm Plywood (SCS T-51237)\nDrawer Internal: 16mm Plywood (Tan-Fabric Laminate)",
+        "sz": "Outer: W26\" x D14\" x H9\"",
         "fld": "https://drive.google.com/drive/folders/1auS2scBEfHzHZoIhEu3SuD7Z41AcOkWb",
         "des": "Tanmay Shah",
         "dl": "06-Dec-2026",
@@ -164,6 +164,27 @@
         "cr": "Parent's Bedroom",
         "v": {
           "c": "23-Dec-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "062603",
+        "prod": "Nainital",
+        "var": "Tyler",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155019_475455_Screenshot_2026-12-30_153119.png",
+        "cat": "Shelvings",
+        "mat": "Shelf: 16mm Plywood (21066 BR Black VNR Laminate)\nBack Panel: 16mm Plywood (21066 BR Black VNR Laminate)",
+        "sz": "Outer: W108.7\" x D8.26\" x H104.5\"",
+        "fld": "https://drive.google.com/drive/folders/1VV0wWvBv3_6pe4hA8Khu8kXtWWOMT210",
+        "des": "Tanmay Shah",
+        "dl": "30-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Living Room",
+        "v": {
+          "c": "",
           "a": "",
           "rm": "no special instructions"
         },
@@ -446,7 +467,7 @@
         "op": "072611",
         "prod": "Redhart",
         "var": "Warren",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261203_182724_526796_pasted_image_1796302642823.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155437_475636_pasted_image_1798626274408.png",
         "cat": "Shelvings",
         "mat": "Shelf: White Oak (Finish TBC)\nSupport: White Oak (Finish TBC)",
         "sz": "Outer: W29.88\" x D18\" x H7.5\"",
@@ -714,6 +735,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "122636",
+        "prod": "Whitbee",
+        "var": "Gul",
+        "url": "",
+        "cat": "Dressers",
+        "mat": "Top: Banswada White (Mirror Buffing)\nCarcass: 16mm Plywood (Teak Laminate)\nMirror: 5mm Glass (Extra Clear)\nLight: Aluminium Profile (Natural Day Light (NDL))",
+        "sz": "Outer: W48.7\" x D17.4\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1eLT5WDcF-nKpzvkHQYp-mLVCTJwBgpVT",
+        "des": "Tanmay Shah",
+        "dl": "30-Dec-2026",
+        "q": 1,
+        "pm": "Devansh Vora",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": ""
+        },
+        "vendorDisplayName": "Vipra"
       }
     ],
     "krishna_furnitech": [
@@ -929,27 +971,6 @@
       },
       {
         "op": "062603",
-        "prod": "Cray",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_092512_967716_Screenshot_2026-11-20_092410.png",
-        "cat": "Dining Tables",
-        "mat": "Top: Banswada White (Mirror Buffing)\nBase: Indian Teak (Suncity)\nFixture: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W66\" x D39\" x H31\"",
-        "fld": "https://drive.google.com/drive/folders/1FkCF0_uh3j9fKmIbGhH3mqTv8pJrEz_D",
-        "des": "Tanmay Shah",
-        "dl": "12-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Room",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "1. Base \"Recycle teak Suncity\" ki jagah \"Sheesham Suncity\" bhi chalega\n2. Flutting nahi krni hai, plain rahega"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "062603",
         "prod": "Jamuna",
         "var": "Otra",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261119_183436_986797_Screenshot_2026-11-19_183346.png",
@@ -966,27 +987,6 @@
           "c": "",
           "a": "",
           "rm": "legs"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "062603",
-        "prod": "Milano",
-        "var": "Klingon",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
-        "cat": "Dining Chairs",
-        "mat": "Frame: Indian Teak (Suncity)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 18.5\"",
-        "fld": "https://drive.google.com/drive/u/1/folders/1oZKdOks7q8ija_J7QuND-Dyl1rPYlgDS",
-        "des": "Saniya Deshpande",
-        "dl": "22-Mar-2023",
-        "q": 6,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Room",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
         },
         "vendorDisplayName": "Krishna Furnitech"
       },
@@ -1991,27 +1991,6 @@
       },
       {
         "op": "062603",
-        "prod": "Ammersee",
-        "var": "Zuri",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_164040_484280_Screenshot_2026-11-19_163945.png",
-        "cat": "Storage Beds",
-        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)\nLegs: Sheesham (Black Matt)\nBed Slat Support: 12mm Plywood (Oak Laminate)",
-        "sz": "Outer: W81\" x D85\" x H43\"\nMattress: W72\" x D78\" x H8\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1Ppc0yqCOenYyXwI4aBTKOZRSwh38zCWz",
-        "des": "Tanmay Shah",
-        "dl": "06-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Parent's Bedroom",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Aavaran"
-      },
-      {
-        "op": "062603",
         "prod": "Brolin",
         "var": "Groot",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261119_180109_902678_Screenshot_2026-11-19_175941.png",
@@ -2041,7 +2020,7 @@
         "sz": "Outer: W40\" x D38\" x H28\"\nSeat Height: 15\"",
         "fld": "https://drive.google.com/drive/folders/1rkvGxO5JyZ4gHm0BdofnnTDTIiWx29GF",
         "des": "Readymade",
-        "dl": "",
+        "dl": "NA",
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Parent's Bedroom",
@@ -2087,6 +2066,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Jahanvi's Room",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aavaran"
+      },
+      {
+        "op": "062603",
+        "prod": "Milano",
+        "var": "Klingon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
+        "cat": "Dining Chairs",
+        "mat": "Frame: Indian Teak (Suncity)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 18.5\"",
+        "fld": "https://drive.google.com/drive/u/1/folders/1oZKdOks7q8ija_J7QuND-Dyl1rPYlgDS",
+        "des": "Saniya Deshpande",
+        "dl": "22-Mar-2023",
+        "q": 6,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room",
         "v": {
           "c": "",
           "a": "",
@@ -2526,7 +2526,7 @@
         "sz": "Outer: W40\" x D38\" x H28\"\nSeat Height: 15\"",
         "fld": "https://drive.google.com/drive/folders/1rkvGxO5JyZ4gHm0BdofnnTDTIiWx29GF",
         "des": "Readymade",
-        "dl": "",
+        "dl": "NA",
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Parent's Bedroom",
@@ -2572,6 +2572,27 @@
         "q": 1,
         "pm": "Maulik Parmar",
         "cr": "Jahanvi's Room",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Aidan Dudy"
+      },
+      {
+        "op": "062603",
+        "prod": "Milano",
+        "var": "Klingon",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_094145_628469_Screenshot_2026-11-20_094052.png",
+        "cat": "Dining Chairs",
+        "mat": "Frame: Indian Teak (Suncity)\nMounting: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W18.5\" x D23\" x H33.5\"\nSeat Height: 18.5\"",
+        "fld": "https://drive.google.com/drive/u/1/folders/1oZKdOks7q8ija_J7QuND-Dyl1rPYlgDS",
+        "des": "Saniya Deshpande",
+        "dl": "22-Mar-2023",
+        "q": 6,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Room",
         "v": {
           "c": "",
           "a": "",
@@ -2981,6 +3002,27 @@
           "c": "",
           "a": "",
           "rm": "brass inlay"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "052621",
+        "prod": "Canopy",
+        "var": "Lumia",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260604_200845_710913_PHOTO-2026-06-02-14-57-32.jpg",
+        "cat": "Console Tables",
+        "mat": "Top: Mild Steel (Weathered)\nLegs: Stainless Steel 304 Matt (Gold PVD)\nMounting: Recycled Teak (Natural)\nBase: Afghan Green Onyx (Matt Buffing)",
+        "sz": "Outer: W72\" x D21\" x H36\"",
+        "fld": "https://drive.google.com/drive/folders/1NdzL1mXWuVKntk_P3esWAoVF2T08Uvq6",
+        "des": "Dilip Jangir",
+        "dl": "10-Nov-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Manish Maheshwari  -  Rust Finish Coating For Metal Sheet"
         },
         "vendorDisplayName": "AWS"
       },
@@ -3514,367 +3556,6 @@
         "vendorDisplayName": "The Lighting Studio"
       }
     ],
-    "aarti_steel": [
-      {
-        "op": "052621",
-        "prod": "Canopy",
-        "var": "Lumia",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260604_200845_710913_PHOTO-2026-06-02-14-57-32.jpg",
-        "cat": "Console Tables",
-        "mat": "Top: Mild Steel (Weathered)\nLegs: Stainless Steel 304 Matt (Gold PVD)\nMounting: Recycled Teak (Natural)\nBase: Afghan Green Onyx (Matt Buffing)",
-        "sz": "Outer: W72\" x D21\" x H36\"",
-        "fld": "https://drive.google.com/drive/folders/1NdzL1mXWuVKntk_P3esWAoVF2T08Uvq6",
-        "des": "Dilip Jangir",
-        "dl": "10-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Corten steel laser-cut top and fixing plate"
-        },
-        "vendorDisplayName": "Aarti Steel"
-      }
-    ],
-    "arbuda_metal": [
-      {
-        "op": "052621",
-        "prod": "Canopy",
-        "var": "Lumia",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260604_200845_710913_PHOTO-2026-06-02-14-57-32.jpg",
-        "cat": "Console Tables",
-        "mat": "Top: Mild Steel (Weathered)\nLegs: Stainless Steel 304 Matt (Gold PVD)\nMounting: Recycled Teak (Natural)\nBase: Afghan Green Onyx (Matt Buffing)",
-        "sz": "Outer: W72\" x D21\" x H36\"",
-        "fld": "https://drive.google.com/drive/folders/1NdzL1mXWuVKntk_P3esWAoVF2T08Uvq6",
-        "des": "Dilip Jangir",
-        "dl": "10-Nov-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "plate laser-cut and plate"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "062509",
-        "prod": "Youhall",
-        "var": "Helix",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260819_122633_211163_pasted_image_1787122590759.png",
-        "cat": "Dining Chairs",
-        "mat": "Frame: Recycled Teak (Suncity)\nFixture: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W20\" x D23\" x H32\"\nSeat Height: 18\"",
-        "fld": "https://drive.google.com/drive/folders/1HW_6t93BszI9JVLY6F4ZoaWA3XMx95mp",
-        "des": "Maulik Parmar",
-        "dl": "22-Sept-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "12-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "062603",
-        "prod": "Dorjee",
-        "var": "Ewan",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261119_174505_095293_Screenshot_2026-11-19_174437.png",
-        "cat": "Accent Chairs",
-        "mat": "Structure: Ply & Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W40\" x D38\" x H28\"\nSeat Height: 15\"",
-        "fld": "https://drive.google.com/drive/folders/1rkvGxO5JyZ4gHm0BdofnnTDTIiWx29GF",
-        "des": "Readymade",
-        "dl": "",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Parent's Bedroom",
-        "v": {
-          "c": "23-Dec-2026",
-          "a": "",
-          "rm": "metal support pipe"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072611",
-        "prod": "Jiarui",
-        "var": "Yoku",
-        "url": "https://i.ibb.co/20N2mJtF/Screenshot-2026-12-24-162801.png",
-        "cat": "Mirrors",
-        "mat": "Frame: Mild Steel (Black Powder Coat)\nFrame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
-        "sz": "Outer: W24/9\" x D\" x H32/12\"",
-        "fld": "https://drive.google.com/drive/folders/1H9aZxSBKHYxVSGjKhCOXAx12T0-46NiP",
-        "des": "Dilip Jangir",
-        "dl": "24-Dec-2026",
-        "q": 4,
-        "pm": "Dilip Jangir",
-        "cr": "Mirror Baa Bathroom",
-        "v": {
-          "c": "31-Dec-2026",
-          "a": "",
-          "rm": "32x6 ms flat bar , hdhmr k bahar ptti ghuma k bnana hai bina hdhmr k mt bnana"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072611",
-        "prod": "Morahan",
-        "var": "Wren",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261229_104746_992985_pasted_image_1798521463842.png",
-        "cat": "Mirrors",
-        "mat": "Frame: Stainless Steel 304 Matt (Gold PVD)\nMirror: 5mm Glass (Clear)",
-        "sz": "Outer: W24\" x D\" x H40\"",
-        "fld": "https://drive.google.com/drive/folders/1KxTqFtnxt4Dlb_1wwZhZ6zwBswhDrL21",
-        "des": "Dilip Jangir",
-        "dl": "20-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "Mirror Daughter Bathroom",
-        "v": {
-          "c": "01-Jan-2027",
-          "a": "",
-          "rm": "25x 5 Metal frame ss matt gold pvd "
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072611",
-        "prod": "Peyton",
-        "var": "Whitley",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261229_112337_660725_pasted_image_1798523614328.png",
-        "cat": "Sculptures",
-        "mat": "Frame: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W66\" x D1\" x H12.48\"",
-        "fld": "https://drive.google.com/drive/folders/1w0dTAfhDsoTf2E3DCN9qs28sjsawJF4V",
-        "des": "Dilip Jangir",
-        "dl": "20-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "Sculpture Guest Bedroom",
-        "v": {
-          "c": "01-Jan-2027",
-          "a": "",
-          "rm": "25x12 ss metal pipe "
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072611",
-        "prod": "Tollefson",
-        "var": "Voorp",
-        "url": "https://i.ibb.co/93y8shHg/Whats-App-Image-2026-11-25-at-6-08-07-PM.jpg",
-        "cat": "Wardrobes",
-        "mat": "Carcass: 18 mm Plywood\nInternal Carcass: 18 mm plywood  [Laminate ORZ 139]\nDrawer Fascia : 18 mm HDHMR [PU RAL 1013]\nShutter: 18 mm HDHMR [PU RAL 1013, RAL 6021]",
-        "sz": "Outer: W113\" x D24\" x H87\"",
-        "fld": "https://drive.google.com/drive/folders/1MEy9p8UJLboVLNVz89KTr0d9C477Rm3H",
-        "des": "Shrutika Joshi",
-        "dl": "06-Oct-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "Wardrobe Daughter Bedroom",
-        "v": {
-          "c": "15-Oct-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "072612",
-        "prod": "Khonoma",
-        "var": "Quizzy",
-        "url": "https://i.ibb.co/Jn7BNY3/a0006.jpg",
-        "cat": "Storage Cabinets",
-        "mat": "Structure: 16mm Plywood (Finish TBC)\nShutter Frame: Aluminium (Black Powder Coat)\nShutter Panel: 4mm Glass (Clear)\nLegs: Mild Steel (Black Powder Coat)\nKnobs: Mild Steel (Black Powder Coat)\nShelf: 16mm Plywood (Tan-Fabric Laminate)\nNiche: 16mm Plywood (Lami Deluxe-161 Only Oak)",
-        "sz": "Outer: W29\" x D25\" x H84\"",
-        "fld": "https://drive.google.com/drive/folders/1b_zmaAoD_PMrqF6oRVzFsDhEbnIPFEtv",
-        "des": "Ravi Malladi",
-        "dl": "01-Nov-2022",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Dining Crockery Cabinet",
-        "v": {
-          "c": "10-Dec-2026",
-          "a": "",
-          "rm": "metal frame in 20x20 ms square pipe"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "102607",
-        "prod": "Perla",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261024_172120_190692_pasted_image_1792842678641.png",
-        "cat": "Doors",
-        "mat": "Frame: Recycled Teak (Suncity)\nPanel: Teak Veneer (Suncity)\nHandle: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W72\" x D12\" x H91\"\nDoor Panel: W48\" x D2\" x H88.5\"",
-        "fld": "https://drive.google.com/drive/folders/1bQwDV842tLW_mI3dT6itGQSNoy-e3fcS",
-        "des": "IK Architects",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "",
-        "cr": "",
-        "v": {
-          "c": "12-Oct-2026",
-          "a": "",
-          "rm": "1 pc handle making  ss matt gold pvd, handle drawing in the 2D folder"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "112604",
-        "prod": "Silverleaf",
-        "var": "Justo",
-        "url": "https://i.ibb.co/BcGJPdx/Screenshot-2024-09-13-153946.png",
-        "cat": "Sofas",
-        "mat": "Structure: Ply & Foam Upholstery (Diamond Collection Pistachio)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W84\" x D35\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1R8cgEcukVhORMx5YJCBywcI9bhQtRjx2",
-        "des": "Maulik Parmar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "25-Nov-2026",
-          "a": "",
-          "rm": "need to make 8 legs ms"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "112625",
-        "prod": "Hilton",
-        "var": "Baltic",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261221_182503_445420_Screenshot_2026-12-21_182410.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: White Ash (Smoke Grey)\nDrawer Box: White Ash (Smoke Grey)\nFrame: Mild Steel (Black Powder Coat)\nCap: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
-        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"\nSeat Height: Carcase\"",
-        "fld": "https://drive.google.com/drive/folders/1QSUfRuUJaoSpO-E-PrIbibeQSOPTbTMX",
-        "des": "Parth Gada",
-        "dl": "22-May-2022",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "122524",
-        "prod": "Bartlett",
-        "var": "Fynn",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261209_145611_309154_pasted_image_1796808370190.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: HDHMR (Black Matt)\nBase: Stainless Steel 304 Matt (Black PVD)\nDrawer: 16mm Plywood (Tan-Fabric Laminate)\nDrawer Fascia: HDHMR (Black Matt)",
-        "sz": "Outer: W22\" x D18\" x H21\"",
-        "fld": "https://drive.google.com/drive/folders/11h2wCpkETC_M2exa5aWs6m7wih1tqJzQ",
-        "des": "Parth Gada",
-        "dl": "26-Feb-2023",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "25-Nov-2026",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "122524",
-        "prod": "Zweil",
-        "var": "Willis",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
-        "cat": "Nightstands",
-        "mat": "Carcass: 12mm MDF (Finish TBC)\nShelf: 12mm MDF (Finish TBC)\nFrame: Stainless Steel 304 Matt (Rose Gold PVD)\nInternal Carcass: 12mm MDF (Tan-Fabric Laminate)\nDrawer Fascia: 12mm MDF (Finish TBC)",
-        "sz": "Outer: W18\" x D13\" x H16\"",
-        "fld": "https://drive.google.com/drive/folders/1ocDJFdAqjmaNgoGSe5GLHTY5fCBEed2Y",
-        "des": "Parth Gada",
-        "dl": "02-Jan-2010",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "122601",
-        "prod": "Sloane",
-        "var": "Justo",
-        "url": "https://i.ibb.co/m87xBvs/0002.jpg",
-        "cat": "Beds",
-        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nHeadboard: Ply & Foam Upholstery (Choice of Fabric)\n2 Cushions: Foam Upholstery (Choice of Fabric)\nLegs: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W110.25\" x D88.6\" x H36.8\"\nMattress: W71\" x D79\" x H7\"\nHeadboard: W74.5\" x D3\" x H\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1uJA2oCxcSnelm1K-h6hvjsTMbaXKV7yr",
-        "des": "Hetvi Shah",
-        "dl": "08-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Fabric will provided by client",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "122604",
-        "prod": "Jawhead",
-        "var": "Erik",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20251114_104922_500255_pasted_image_1763097571624.jpeg",
-        "cat": "Benches",
-        "mat": "Structure: Sheesham (Finish TBC)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nFixture: Stainless Steel 304 Matt (Finish TBC)\nBolster: Foam Upholstery (Fabric TBC)",
-        "sz": "Outer: W72\" x D18\" x H18\"",
-        "fld": "https://drive.google.com/drive/folders/1Tsb6qvsOmdB3dAItegF4EjzlvQV-c3Lj",
-        "des": "Tanmay Shah",
-        "dl": "14-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "metal piece for fitting ss"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "122611",
-        "prod": "Malmo",
-        "var": "Deepa",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260228_134903_432250_Screenshot_2026-02-27_150653.png",
-        "cat": "Coffee Tables",
-        "mat": "Top: White Oak (Black Distressed/Charcoal)\nBase: Stainless Steel 304 Matt (Matt Buffing)",
-        "sz": "Outer: W48\" x D24\" x H14\"",
-        "fld": "https://drive.google.com/drive/folders/1Ju9WzPXpXzdVca7Rzsg9iaBDuov6dMIp",
-        "des": "Dilip Jangir",
-        "dl": "24-Feb-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "17-Dec-2026",
-          "a": "",
-          "rm": "matt finish and buffer work"
-        },
-        "vendorDisplayName": "Arbuda Metal"
-      }
-    ],
     "nishant_cnc": [
       {
         "op": "062509",
@@ -4171,6 +3852,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Vishwakarma Glass"
+      },
+      {
+        "op": "122636",
+        "prod": "Whitbee",
+        "var": "Gul",
+        "url": "",
+        "cat": "Dressers",
+        "mat": "Top: Banswada White (Mirror Buffing)\nCarcass: 16mm Plywood (Teak Laminate)\nMirror: 5mm Glass (Extra Clear)\nLight: Aluminium Profile (Natural Day Light (NDL))",
+        "sz": "Outer: W48.7\" x D17.4\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1eLT5WDcF-nKpzvkHQYp-mLVCTJwBgpVT",
+        "des": "Tanmay Shah",
+        "dl": "30-Dec-2026",
+        "q": 1,
+        "pm": "Devansh Vora",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vishwakarma Glass"
       }
     ],
     "srk_readymade_legs": [
@@ -4194,6 +3896,260 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "SRK Readymade Legs"
+      }
+    ],
+    "arbuda_metal": [
+      {
+        "op": "062509",
+        "prod": "Youhall",
+        "var": "Helix",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260819_122633_211163_pasted_image_1787122590759.png",
+        "cat": "Dining Chairs",
+        "mat": "Frame: Recycled Teak (Suncity)\nFixture: Stainless Steel 304 Matt (Gold PVD)\nSeat: Ply & Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W20\" x D23\" x H32\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/1HW_6t93BszI9JVLY6F4ZoaWA3XMx95mp",
+        "des": "Maulik Parmar",
+        "dl": "22-Sept-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "12-Oct-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072611",
+        "prod": "Jiarui",
+        "var": "Yoku",
+        "url": "https://i.ibb.co/20N2mJtF/Screenshot-2026-12-24-162801.png",
+        "cat": "Mirrors",
+        "mat": "Frame: Mild Steel (Black Powder Coat)\nFrame: Mild Steel (Black Powder Coat)\nMirror: 5mm Glass (Extra Clear)",
+        "sz": "Outer: W24/9\" x D\" x H32/12\"",
+        "fld": "https://drive.google.com/drive/folders/1H9aZxSBKHYxVSGjKhCOXAx12T0-46NiP",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 4,
+        "pm": "Dilip Jangir",
+        "cr": "Mirror Baa Bathroom",
+        "v": {
+          "c": "31-Dec-2026",
+          "a": "",
+          "rm": "32x6 ms flat bar , hdhmr k bahar ptti ghuma k bnana hai bina hdhmr k mt bnana"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072611",
+        "prod": "Morahan",
+        "var": "Wren",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261229_104746_992985_pasted_image_1798521463842.png",
+        "cat": "Mirrors",
+        "mat": "Frame: Stainless Steel 304 Matt (Gold PVD)\nMirror: 5mm Glass (Clear)",
+        "sz": "Outer: W24\" x D\" x H40\"",
+        "fld": "https://drive.google.com/drive/folders/1KxTqFtnxt4Dlb_1wwZhZ6zwBswhDrL21",
+        "des": "Dilip Jangir",
+        "dl": "20-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Mirror Daughter Bathroom",
+        "v": {
+          "c": "01-Jan-2027",
+          "a": "",
+          "rm": "25x 5 Metal frame ss matt gold pvd "
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072611",
+        "prod": "Peyton",
+        "var": "Whitley",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261229_112337_660725_pasted_image_1798523614328.png",
+        "cat": "Sculptures",
+        "mat": "Frame: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W66\" x D1\" x H12.48\"",
+        "fld": "https://drive.google.com/drive/folders/1w0dTAfhDsoTf2E3DCN9qs28sjsawJF4V",
+        "des": "Dilip Jangir",
+        "dl": "20-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Sculpture Guest Bedroom",
+        "v": {
+          "c": "01-Jan-2027",
+          "a": "",
+          "rm": "25x12 ss metal pipe "
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072611",
+        "prod": "Tollefson",
+        "var": "Voorp",
+        "url": "https://i.ibb.co/93y8shHg/Whats-App-Image-2026-11-25-at-6-08-07-PM.jpg",
+        "cat": "Wardrobes",
+        "mat": "Carcass: 18 mm Plywood\nInternal Carcass: 18 mm plywood  [Laminate ORZ 139]\nDrawer Fascia : 18 mm HDHMR [PU RAL 1013]\nShutter: 18 mm HDHMR [PU RAL 1013, RAL 6021]",
+        "sz": "Outer: W113\" x D24\" x H87\"",
+        "fld": "https://drive.google.com/drive/folders/1MEy9p8UJLboVLNVz89KTr0d9C477Rm3H",
+        "des": "Shrutika Joshi",
+        "dl": "06-Oct-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Wardrobe Daughter Bedroom",
+        "v": {
+          "c": "15-Oct-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "072612",
+        "prod": "Khonoma",
+        "var": "Quizzy",
+        "url": "https://i.ibb.co/Jn7BNY3/a0006.jpg",
+        "cat": "Storage Cabinets",
+        "mat": "Structure: 16mm Plywood (Finish TBC)\nShutter Frame: Aluminium (Black Powder Coat)\nShutter Panel: 4mm Glass (Clear)\nLegs: Mild Steel (Black Powder Coat)\nKnobs: Mild Steel (Black Powder Coat)\nShelf: 16mm Plywood (Tan-Fabric Laminate)\nNiche: 16mm Plywood (Lami Deluxe-161 Only Oak)",
+        "sz": "Outer: W29\" x D25\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1b_zmaAoD_PMrqF6oRVzFsDhEbnIPFEtv",
+        "des": "Ravi Malladi",
+        "dl": "01-Nov-2022",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Crockery Cabinet",
+        "v": {
+          "c": "10-Dec-2026",
+          "a": "",
+          "rm": "metal frame in 20x20 ms square pipe"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "112625",
+        "prod": "Hilton",
+        "var": "Baltic",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261221_182503_445420_Screenshot_2026-12-21_182410.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: White Ash (Smoke Grey)\nDrawer Box: White Ash (Smoke Grey)\nFrame: Mild Steel (Black Powder Coat)\nCap: Stainless Steel 304 Matt (Gold PVD)\nKnobs: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W24\" x D18\" x H21\"\n22.5: W18\" x D18\" x H\"\nSeat Height: Carcase\"",
+        "fld": "https://drive.google.com/drive/folders/1QSUfRuUJaoSpO-E-PrIbibeQSOPTbTMX",
+        "des": "Parth Gada",
+        "dl": "22-May-2022",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122524",
+        "prod": "Bartlett",
+        "var": "Fynn",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261209_145611_309154_pasted_image_1796808370190.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: HDHMR (Black Matt)\nBase: Stainless Steel 304 Matt (Black PVD)\nDrawer: 16mm Plywood (Tan-Fabric Laminate)\nDrawer Fascia: HDHMR (Black Matt)",
+        "sz": "Outer: W22\" x D18\" x H21\"",
+        "fld": "https://drive.google.com/drive/folders/11h2wCpkETC_M2exa5aWs6m7wih1tqJzQ",
+        "des": "Parth Gada",
+        "dl": "26-Feb-2023",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "25-Nov-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122524",
+        "prod": "Zweil",
+        "var": "Willis",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261219_153013_615493_Zweil_Willis__1_.png",
+        "cat": "Nightstands",
+        "mat": "Carcass: 12mm MDF (Finish TBC)\nShelf: 12mm MDF (Finish TBC)\nFrame: Stainless Steel 304 Matt (Rose Gold PVD)\nInternal Carcass: 12mm MDF (Tan-Fabric Laminate)\nDrawer Fascia: 12mm MDF (Finish TBC)",
+        "sz": "Outer: W18\" x D13\" x H16\"",
+        "fld": "https://drive.google.com/drive/folders/1ocDJFdAqjmaNgoGSe5GLHTY5fCBEed2Y",
+        "des": "Parth Gada",
+        "dl": "02-Jan-2010",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122601",
+        "prod": "Sloane",
+        "var": "Justo",
+        "url": "https://i.ibb.co/m87xBvs/0002.jpg",
+        "cat": "Beds",
+        "mat": "Structure: Ply & Foam Upholstery (Choice of Fabric)\nHeadboard: Ply & Foam Upholstery (Choice of Fabric)\n2 Cushions: Foam Upholstery (Choice of Fabric)\nLegs: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W110.25\" x D88.6\" x H36.8\"\nMattress: W71\" x D79\" x H7\"\nHeadboard: W74.5\" x D3\" x H\"\nSeat Height: 17\"",
+        "fld": "https://drive.google.com/drive/folders/1uJA2oCxcSnelm1K-h6hvjsTMbaXKV7yr",
+        "des": "Hetvi Shah",
+        "dl": "08-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Fabric will provided by client",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122604",
+        "prod": "Jawhead",
+        "var": "Erik",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20251114_104922_500255_pasted_image_1763097571624.jpeg",
+        "cat": "Benches",
+        "mat": "Structure: Sheesham (Finish TBC)\nSeat: Ply & Foam Upholstery (Fabric TBC)\nFixture: Stainless Steel 304 Matt (Finish TBC)\nBolster: Foam Upholstery (Fabric TBC)",
+        "sz": "Outer: W72\" x D18\" x H18\"",
+        "fld": "https://drive.google.com/drive/folders/1Tsb6qvsOmdB3dAItegF4EjzlvQV-c3Lj",
+        "des": "Tanmay Shah",
+        "dl": "14-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "metal piece for fitting ss"
+        },
+        "vendorDisplayName": "Arbuda Metal"
+      },
+      {
+        "op": "122611",
+        "prod": "Malmo",
+        "var": "Deepa",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260228_134903_432250_Screenshot_2026-02-27_150653.png",
+        "cat": "Coffee Tables",
+        "mat": "Top: White Oak (Black Distressed/Charcoal)\nBase: Stainless Steel 304 Matt (Matt Buffing)",
+        "sz": "Outer: W48\" x D24\" x H14\"",
+        "fld": "https://drive.google.com/drive/folders/1Ju9WzPXpXzdVca7Rzsg9iaBDuov6dMIp",
+        "des": "Dilip Jangir",
+        "dl": "24-Feb-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "17-Dec-2026",
+          "a": "",
+          "rm": "matt finish and buffer work"
+        },
+        "vendorDisplayName": "Arbuda Metal"
       }
     ],
     "vittal_wood_tech": [
@@ -4475,27 +4431,6 @@
         "vendorDisplayName": "Royal Powder Coat"
       },
       {
-        "op": "112604",
-        "prod": "Silverleaf",
-        "var": "Justo",
-        "url": "https://i.ibb.co/BcGJPdx/Screenshot-2024-09-13-153946.png",
-        "cat": "Sofas",
-        "mat": "Structure: Ply & Foam Upholstery (Diamond Collection Pistachio)\nBase: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W84\" x D35\" x H30\"\nSeat Height: 17\"",
-        "fld": "https://drive.google.com/drive/folders/1R8cgEcukVhORMx5YJCBywcI9bhQtRjx2",
-        "des": "Maulik Parmar",
-        "dl": "02-Jan-2010",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
         "op": "112625",
         "prod": "Hilton",
         "var": "Baltic",
@@ -4692,9 +4627,55 @@
         },
         "vendorDisplayName": "V9 Home Decor"
       }
+    ],
+    "mandap": [
+      {
+        "op": "122606",
+        "prod": "Werner",
+        "var": "Rusts",
+        "url": "",
+        "cat": "Dining Chairs",
+        "mat": "Structure: Indian Teak (Suncity)\nSeat: Ply & Foam Upholstery (Choice of Fabric)\nBackrest: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W22\" x D22\" x H31\"\nSeat Height: 16\"",
+        "fld": "https://drive.google.com/drive/folders/1PPio8uHflwfUGVoChPWjINn2ycd84Fca",
+        "des": "Designers",
+        "dl": "01-Jan-2010",
+        "q": 1,
+        "pm": "",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": ""
+        },
+        "vendorDisplayName": "Mandap"
+      }
+    ],
+    "kamlesh_jangid": [
+      {
+        "op": "122636",
+        "prod": "Whitbee",
+        "var": "Gul",
+        "url": "",
+        "cat": "Dressers",
+        "mat": "Top: Banswada White (Mirror Buffing)\nCarcass: 16mm Plywood (Teak Laminate)\nMirror: 5mm Glass (Extra Clear)\nLight: Aluminium Profile (Natural Day Light (NDL))",
+        "sz": "Outer: W48.7\" x D17.4\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1eLT5WDcF-nKpzvkHQYp-mLVCTJwBgpVT",
+        "des": "Tanmay Shah",
+        "dl": "30-Dec-2026",
+        "q": 1,
+        "pm": "Devansh Vora",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Procurement of light, facilitating electrical socket with a SB as required by Ayushi and installing the unit"
+        },
+        "vendorDisplayName": "Kamlesh Jangid"
+      }
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-30T04:09:54.129Z"
+    "timestamp": "2026-12-30T10:39:07.357Z"
   }
 }
