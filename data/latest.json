@@ -1233,7 +1233,7 @@
         "des": "IK Architects",
         "dl": "02-Jan-2010",
         "q": 1,
-        "pm": "",
+        "pm": "Maulik Parmar",
         "cr": "",
         "v": {
           "c": "11-Jan-2027",
@@ -3781,7 +3781,7 @@
         "des": "IK Architects",
         "dl": "02-Jan-2010",
         "q": 1,
-        "pm": "",
+        "pm": "Maulik Parmar",
         "cr": "",
         "v": {
           "c": "",
@@ -4622,7 +4622,7 @@
         "des": "Designers",
         "dl": "01-Jan-2010",
         "q": 1,
-        "pm": "",
+        "pm": "Milankumar Mahida",
         "cr": "",
         "v": {
           "c": "",
@@ -4634,6 +4634,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-30T14:23:00.888Z"
+    "timestamp": "2026-12-30T14:52:57.956Z"
   }
 }
