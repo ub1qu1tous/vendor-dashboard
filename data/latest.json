@@ -233,27 +233,6 @@
         "vendorDisplayName": "Vipra"
       },
       {
-        "op": "062603",
-        "prod": "Saskia",
-        "var": "Harper",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_140922_582743_Screenshot_2026-11-20_140102.png",
-        "cat": "Headboards",
-        "mat": "Back Panel: 12mm Plywood (Oak Laminate)",
-        "sz": "Outer: W152\" x D5\" x H51.5\"",
-        "fld": "https://drive.google.com/drive/folders/1oBu1Nfd70ZVweEERso338rxmYfvIsK9R",
-        "des": "Maulik Parmar",
-        "dl": "24-Dec-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Vipra"
-      },
-      {
         "op": "072611",
         "prod": "Artemis",
         "var": "Zuri",
@@ -4387,6 +4366,50 @@
         "vendorDisplayName": "Ashok Polish"
       }
     ],
+    "kamlesh_jangid": [
+      {
+        "op": "062603",
+        "prod": "Saskia",
+        "var": "Harper",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_140922_582743_Screenshot_2026-11-20_140102.png",
+        "cat": "Headboards",
+        "mat": "Back Panel: 12mm Plywood (Oak Laminate)",
+        "sz": "Outer: W152\" x D5\" x H51.5\"",
+        "fld": "https://drive.google.com/drive/folders/1oBu1Nfd70ZVweEERso338rxmYfvIsK9R",
+        "des": "Maulik Parmar",
+        "dl": "24-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "Master Bedroom",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "got done with other carpenter"
+        },
+        "vendorDisplayName": "Kamlesh Jangid"
+      },
+      {
+        "op": "122636",
+        "prod": "Whitbee",
+        "var": "Gul",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155559_876379_pasted_image_1798626359546.png",
+        "cat": "Dressers",
+        "mat": "Top: Banswada White (Mirror Buffing)\nCarcass: 16mm Plywood (Teak Laminate)\nMirror: 5mm Glass (Extra Clear)\nLight: Aluminium Profile (Natural Day Light (NDL))",
+        "sz": "Outer: W48.7\" x D17.4\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1eLT5WDcF-nKpzvkHQYp-mLVCTJwBgpVT",
+        "des": "Tanmay Shah",
+        "dl": "30-Dec-2026",
+        "q": 1,
+        "pm": "Devansh Vora",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Procurement of light, facilitating electrical socket with a SB as required by Ayushi and installing the unit"
+        },
+        "vendorDisplayName": "Kamlesh Jangid"
+      }
+    ],
     "royal_powder_coat": [
       {
         "op": "072611",
@@ -4671,32 +4694,9 @@
         },
         "vendorDisplayName": "Mandap"
       }
-    ],
-    "kamlesh_jangid": [
-      {
-        "op": "122636",
-        "prod": "Whitbee",
-        "var": "Gul",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155559_876379_pasted_image_1798626359546.png",
-        "cat": "Dressers",
-        "mat": "Top: Banswada White (Mirror Buffing)\nCarcass: 16mm Plywood (Teak Laminate)\nMirror: 5mm Glass (Extra Clear)\nLight: Aluminium Profile (Natural Day Light (NDL))",
-        "sz": "Outer: W48.7\" x D17.4\" x H84\"",
-        "fld": "https://drive.google.com/drive/folders/1eLT5WDcF-nKpzvkHQYp-mLVCTJwBgpVT",
-        "des": "Tanmay Shah",
-        "dl": "30-Dec-2026",
-        "q": 1,
-        "pm": "Devansh Vora",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Procurement of light, facilitating electrical socket with a SB as required by Ayushi and installing the unit"
-        },
-        "vendorDisplayName": "Kamlesh Jangid"
-      }
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-30T12:52:53.044Z"
+    "timestamp": "2026-12-30T13:22:52.009Z"
   }
 }
