@@ -753,7 +753,7 @@
         "pm": "Maulik Parmar",
         "cr": "G.F. Family Sitting",
         "v": {
-          "c": "15-Oct-2026",
+          "c": "10-Jan-2027",
           "a": "",
           "rm": "no special instructions"
         },
@@ -774,7 +774,7 @@
         "pm": "Maulik Parmar",
         "cr": "F.F. Living Room",
         "v": {
-          "c": "15-Oct-2026",
+          "c": "10-Jan-2027",
           "a": "",
           "rm": "no special instructions"
         },
@@ -816,7 +816,7 @@
         "pm": "Maulik Parmar",
         "cr": "Daughter's Bedroom",
         "v": {
-          "c": "",
+          "c": "01-Jan-2027",
           "a": "",
           "rm": "no special instructions"
         },
@@ -858,7 +858,7 @@
         "pm": "Maulik Parmar",
         "cr": "Daughter's Bedroom",
         "v": {
-          "c": "",
+          "c": "01-Jan-2027",
           "a": "",
           "rm": "no special instructions"
         },
@@ -1390,27 +1390,6 @@
         "vendorDisplayName": "Krishna Furnitech"
       },
       {
-        "op": "122620",
-        "prod": "Sinyoret",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261218_172828_349446_Sinyoret_Kos_Studio_Square.jpg",
-        "cat": "Accessories",
-        "mat": "Backrest: Recycled Teak (Natural)",
-        "sz": "Outer: W38\" x D1.25\" x H2\"",
-        "fld": "https://drive.google.com/drive/folders/1xlUhOOa30XrGZXzq50XF9xei-cATBEvE",
-        "des": "Hetvi Shah",
-        "dl": "06-Mar-2026",
-        "q": 7,
-        "pm": "Dilip Jangir",
-        "cr": "Sinyoret Sofa Back supports",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Back supports"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
         "op": "122633",
         "prod": "Novia",
         "var": "Fedora",
@@ -1815,7 +1794,7 @@
         "pm": "Maulik Parmar",
         "cr": "F.F. Master Bedroom",
         "v": {
-          "c": "",
+          "c": "01-Jan-2027",
           "a": "",
           "rm": "no special instructions"
         },
@@ -4697,6 +4676,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-30T13:22:52.009Z"
+    "timestamp": "2026-12-30T13:52:54.826Z"
   }
 }
