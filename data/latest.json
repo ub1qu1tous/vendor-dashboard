@@ -3020,7 +3020,7 @@
         "pm": "Dilip Jangir",
         "cr": "",
         "v": {
-          "c": "",
+          "c": "04-Jan-2027",
           "a": "",
           "rm": "Manish Maheshwari  -  Rust Finish Coating For Metal Sheet"
         },
@@ -3317,6 +3317,27 @@
           "c": "",
           "a": "",
           "rm": "Bench Frame"
+        },
+        "vendorDisplayName": "AWS"
+      },
+      {
+        "op": "122636",
+        "prod": "Whitbee",
+        "var": "Gul",
+        "url": "",
+        "cat": "Dressers",
+        "mat": "Top: Banswada White (Mirror Buffing)\nCarcass: 16mm Plywood (Teak Laminate)\nMirror: 5mm Glass (Extra Clear)\nLight: Aluminium Profile (Natural Day Light (NDL))",
+        "sz": "Outer: W48.7\" x D17.4\" x H84\"",
+        "fld": "https://drive.google.com/drive/folders/1eLT5WDcF-nKpzvkHQYp-mLVCTJwBgpVT",
+        "des": "Tanmay Shah",
+        "dl": "30-Dec-2026",
+        "q": 1,
+        "pm": "Devansh Vora",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Marble From Stock"
         },
         "vendorDisplayName": "AWS"
       }
@@ -4676,6 +4697,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-30T10:39:07.357Z"
+    "timestamp": "2026-12-30T10:54:20.317Z"
   }
 }
