@@ -522,7 +522,7 @@
         "v": {
           "c": "15-Oct-2026",
           "a": "",
-          "rm": "RAL 1013 shutters, NCS 3005Y2oR Drawers, Drawer lock not required, Internal Laminate same as baa bedroom wardrobe"
+          "rm": "RAL 1013 shutters,  Drawers, Drawer lock not required, Internal Laminate same as baa bedroom wardrobe"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -3364,15 +3364,15 @@
       },
       {
         "op": "122630",
-        "prod": "Montblum",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_112529_571923_pasted_image_1798696526043.png",
-        "cat": "Doors",
-        "mat": "Panel: 35mm Block Board (Teak Laminate)\nPanel: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
-        "fld": "https://drive.google.com/drive/folders/1fTg4GgMsU6SA9c3mT32VJnFqt3iKbmOM",
+        "prod": "Bridgeton",
+        "var": "Lawna",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261228_172124_555820_pasted_image_1798458681636.png",
+        "cat": "Art Plates",
+        "mat": "Structure: Mild Steel (White Powder Coat)\nMounting: Mild Steel (White Powder Coat)",
+        "sz": "Outer: W33.93\" x D33.93\" x H0.78\"",
+        "fld": "https://drive.google.com/drive/folders/1pkoG5Mf02BGYjHqSPzyyvvCGLJyifwIu",
         "des": "Dilip Jangir",
-        "dl": "01-Jan-2010",
+        "dl": "29-Dec-2026",
         "q": 1,
         "pm": "Dilip Jangir",
         "cr": "",
@@ -3895,6 +3895,27 @@
     "the_lighting_studio": [
       {
         "op": "032602",
+        "prod": "Trout",
+        "var": "Ivy",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260303_160705_420077_pasted_image_1772534235000.jpeg",
+        "cat": "Lamps",
+        "mat": ":  ()",
+        "sz": "Outer: W7\" x D7\" x H24\"",
+        "fld": "https://drive.google.com/drive/folders/15YsISZgg8inMXc2eIrXsozzicJv5n2xd",
+        "des": "Tanmay Shah",
+        "dl": "10-Dec-2026",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "The Lighting Studio"
+      },
+      {
+        "op": "032602",
         "prod": "Vasilis",
         "var": "Kos",
         "url": "https://rtolighting.com/cdn/shop/files/RTO_090525_TULIP_CHANDELIER_48_IN_BRICK_SUEDE_209_FINAL_Credit_Jason_Varney_640x_crop_center.jpg?v=1759261139",
@@ -3926,6 +3947,27 @@
         "des": "Maulik Parmar",
         "dl": "04-Dec-2026",
         "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "The Lighting Studio"
+      },
+      {
+        "op": "032602",
+        "prod": "Wally",
+        "var": "Fusion",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261127_144809_234836_Alabaster_Sconce_1x1.png",
+        "cat": "Lamps",
+        "mat": ":  ()",
+        "sz": "Outer: W4.5\" x D5.75\" x H22.75\"",
+        "fld": "https://drive.google.com/drive/folders/1D-qUC6qZ7QemPG1rYAxU54zYsDJQm_Jd",
+        "des": "Tanmay Shah",
+        "dl": "06-Dec-2026",
+        "q": 2,
         "pm": "Maulik Parmar",
         "cr": "",
         "v": {
@@ -4620,6 +4662,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "Royal Powder Coat"
+      },
+      {
+        "op": "122630",
+        "prod": "Montblum",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_112529_571923_pasted_image_1798696526043.png",
+        "cat": "Doors",
+        "mat": "Panel: 35mm Block Board (Teak Laminate)\nPanel: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
+        "fld": "https://drive.google.com/drive/folders/1fTg4GgMsU6SA9c3mT32VJnFqt3iKbmOM",
+        "des": "Dilip Jangir",
+        "dl": "29-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "black powdercoat"
+        },
+        "vendorDisplayName": "Royal Powder Coat"
       }
     ],
     "surat_pvd": [
@@ -4798,6 +4861,29 @@
         "vendorDisplayName": "V9 Home Decor"
       }
     ],
+    "aarti_steel": [
+      {
+        "op": "122630",
+        "prod": "Montblum",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_112529_571923_pasted_image_1798696526043.png",
+        "cat": "Doors",
+        "mat": "Panel: 35mm Block Board (Teak Laminate)\nPanel: Mild Steel (Black Powder Coat)",
+        "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
+        "fld": "https://drive.google.com/drive/folders/1fTg4GgMsU6SA9c3mT32VJnFqt3iKbmOM",
+        "des": "Dilip Jangir",
+        "dl": "29-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "laser-cut 4mm jaali"
+        },
+        "vendorDisplayName": "Aarti Steel"
+      }
+    ],
     "mandap": [
       {
         "op": "122606",
@@ -4823,6 +4909,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-31T06:30:27.422Z"
+    "timestamp": "2026-12-31T06:55:03.036Z"
   }
 }
