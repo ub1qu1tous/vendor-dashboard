@@ -322,7 +322,7 @@
         "var": "Xerri",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261229_110210_095453_pasted_image_1798522326961.png",
         "cat": "Study Tables",
-        "mat": "Top: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (RAL/NCS Matt Polyurethane (PU))",
+        "mat": "Top: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (NCS S 3060 R)",
         "sz": "Outer: W85\" x D21\" x H30\"",
         "fld": "https://drive.google.com/drive/folders/1TuEOKrC526wnmWYKQLfleK-5ALwAQm_d",
         "des": "Dilip Jangir",
@@ -3450,6 +3450,27 @@
       },
       {
         "op": "072612",
+        "prod": "Almond",
+        "var": "Ureta",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20260418_135308_307823_pasted_image_1776500584197.png",
+        "cat": "Dining Chairs",
+        "mat": "Base: Sheesham (Finish TBC)\nStructure: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W21\" x D22.75\" x H38\"\nSeat Height: 18\"",
+        "fld": "https://drive.google.com/drive/folders/14eOseSQAoufbDjZI1nrlQ6HXokNVt4nc",
+        "des": "Saniya Deshpande",
+        "dl": "11-May-2023",
+        "q": 6,
+        "pm": "Maulik Parmar",
+        "cr": "Dining Dining Chair",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "4 chair humare yaha hai, repolish krni hai. Baki ki 2 aapke vaha se chahiye"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
+        "op": "072612",
         "prod": "Armin",
         "var": "Willis",
         "url": "https://galleryplus.sulfur.one/media/public_images/20260824_162737_907372_Screenshot_2026-08-24_162654.png",
@@ -3976,6 +3997,27 @@
           "rm": "no special instructions"
         },
         "vendorDisplayName": "The Lighting Studio"
+      },
+      {
+        "op": "032602",
+        "prod": "Xenopolis",
+        "var": "Avore",
+        "url": "https://www.lighthouseco.ca/cdn/shop/files/H1043101-AGB_TRB-003_720x.jpg?v=1746130485",
+        "cat": "Lamps",
+        "mat": ":  ()",
+        "sz": "Outer: W9.5\" x D7\" x H17.25\"",
+        "fld": "https://drive.google.com/drive/folders/1NvG6D7Iad4mrt2yyVxBp5Jym5fV1P62d",
+        "des": "Tanmay Shah",
+        "dl": "06-Dec-2026",
+        "q": 2,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "The Lighting Studio"
       }
     ],
     "nishant_cnc": [
@@ -4390,7 +4432,7 @@
         "var": "Xerri",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261229_110210_095453_pasted_image_1798522326961.png",
         "cat": "Study Tables",
-        "mat": "Top: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (RAL/NCS Matt Polyurethane (PU))",
+        "mat": "Top: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (NCS S 3060 R)",
         "sz": "Outer: W85\" x D21\" x H30\"",
         "fld": "https://drive.google.com/drive/folders/1TuEOKrC526wnmWYKQLfleK-5ALwAQm_d",
         "des": "Dilip Jangir",
@@ -4909,6 +4951,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-31T07:22:53.332Z"
+    "timestamp": "2026-12-31T07:52:52.730Z"
   }
 }
