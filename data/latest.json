@@ -574,7 +574,7 @@
         "var": "Zaira",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261230_201554_578825_WhatsApp_Image_2026-12-29_at_3_32_56_PM.jpeg",
         "cat": "Wardrobes",
-        "mat": "Carcass: 18mm Plywood (Fabric TBC)\nShutter: 18mm Plywood (Finish TBC)\nDrawer Internal:  ()",
+        "mat": "Carcass: 18mm Plywood (Fabric TBC)\nShutter: Aluminium Profile (Finish TBC)\nDrawer Internal:  ()",
         "sz": "Outer: W93\" x D24\" x H87\"",
         "fld": "https://drive.google.com/drive/folders/1UnzvyNgqNbkTDpIzeEA4rWNU3X5_JMFs",
         "des": "Dilip Jangir",
@@ -1134,27 +1134,6 @@
           "c": "",
           "a": "",
           "rm": "Door and Frame set as per schedule"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "062612",
-        "prod": "Highrose",
-        "var": "Rusts",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261006_101917_340578_Highrose_Rusts.jpg",
-        "cat": "Accent Chairs",
-        "mat": "Structure: White Oak (Black)\nSeat: Ply & Foam Upholstery (Choice of Fabric)\nHandle: Ply & Foam Upholstery (Choice of Fabric)\nHandle: Leatherette (Tan Faux Leather)\nBase: Stainless Steel 304 Matt (Antique Brass)",
-        "sz": "Outer: W34\" x D35\" x H29\"",
-        "fld": "https://drive.google.com/drive/folders/18XzowNy1yFmcNQpHswvmm2ZgugGFSJCU",
-        "des": "Tanmay Shah",
-        "dl": "04-Oct-2026",
-        "q": 2,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "03-Oct-2026",
-          "a": "",
-          "rm": "wooden frame qty= 2"
         },
         "vendorDisplayName": "Krishna Furnitech"
       },
@@ -3750,7 +3729,7 @@
         "var": "Zaira",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261230_201554_578825_WhatsApp_Image_2026-12-29_at_3_32_56_PM.jpeg",
         "cat": "Wardrobes",
-        "mat": "Carcass: 18mm Plywood (Fabric TBC)\nShutter: 18mm Plywood (Finish TBC)\nDrawer Internal:  ()",
+        "mat": "Carcass: 18mm Plywood (Fabric TBC)\nShutter: Aluminium Profile (Finish TBC)\nDrawer Internal:  ()",
         "sz": "Outer: W93\" x D24\" x H87\"",
         "fld": "https://drive.google.com/drive/folders/1UnzvyNgqNbkTDpIzeEA4rWNU3X5_JMFs",
         "des": "Dilip Jangir",
@@ -4951,6 +4930,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-31T09:22:49.784Z"
+    "timestamp": "2026-12-31T09:52:52.797Z"
   }
 }
