@@ -299,7 +299,7 @@
         "op": "072611",
         "prod": "Kellman",
         "var": "Yaris",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_154259_937693_pasted_image_1798711976344.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_171746_300350_pasted_image_1798717663148.png",
         "cat": "Beds",
         "mat": "Headboard: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Ply & Foam Upholstery (Choice of Fabric)",
         "sz": "Outer: W\" x D\" x H\"",
@@ -312,7 +312,7 @@
         "v": {
           "c": "14-Jan-2027",
           "a": "",
-          "rm": "PU FINISH BED STRUCTURE WITHOUT STORAGE, LEGS FROM AWS THEN FITTING AND PU WORK AS PER DRAWING"
+          "rm": "bed as per mattress size 6' x 6'6\",  PU FINISH BED STRUCTURE WITHOUT STORAGE, LEGS FROM AWS THEN FITTING AND PU WORK AS PER DRAWING"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -763,7 +763,7 @@
         "var": "Lux",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261229_160829_870481_pasted_image_1798540707497.png",
         "cat": "Doors",
-        "mat": "Panel: Oak Veneer (Natural)\nPanel: 10mm Glass (Clear)",
+        "mat": "Panel: Oak Veneer (Natural)\nPanel: 10mm Glass (Brown Tinted)",
         "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
         "fld": "https://drive.google.com/drive/folders/1Vw3cbDReS3Cp-JUOMdybDIM74L8WZWvr",
         "des": "Dilip Jangir",
@@ -4430,7 +4430,7 @@
         "op": "072611",
         "prod": "Kellman",
         "var": "Yaris",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_154259_937693_pasted_image_1798711976344.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_171746_300350_pasted_image_1798717663148.png",
         "cat": "Beds",
         "mat": "Headboard: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Ply & Foam Upholstery (Choice of Fabric)",
         "sz": "Outer: W\" x D\" x H\"",
@@ -4993,6 +4993,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-31T11:22:52.212Z"
+    "timestamp": "2026-12-31T11:54:19.803Z"
   }
 }
