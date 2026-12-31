@@ -297,6 +297,27 @@
       },
       {
         "op": "072611",
+        "prod": "Kellman",
+        "var": "Yaris",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_154259_937693_pasted_image_1798711976344.png",
+        "cat": "Beds",
+        "mat": "Headboard: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W\" x D\" x H\"",
+        "fld": "https://drive.google.com/drive/folders/1w4539nv_u54fTj6ymKz-790RnQpUMIjD",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Bed Daughter Bedroom",
+        "v": {
+          "c": "14-Jan-2027",
+          "a": "",
+          "rm": "PU FINISH BED STRUCTURE WITHOUT STORAGE, LEGS FROM AWS THEN FITTING AND PU WORK AS PER DRAWING"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
         "prod": "Kitchner",
         "var": "Yancey",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261231_124310_547446_pasted_image_1798701187047.png",
@@ -334,6 +355,27 @@
           "c": "31-Dec-2026",
           "a": "",
           "rm": "making top, and storage unit, pag board, pag board back side 4inch shutter storage, PU work, leg provided by aws"
+        },
+        "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
+        "prod": "Latinen",
+        "var": "Xavier",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155840_662934_pasted_image_1798626517614.png",
+        "cat": "Wall Panels",
+        "mat": "Panel: Fluted HDHMR (RAL 1013 Oyster White)\nAccessories: White Oak (Finish TBC)",
+        "sz": "Outer: W39\" x D\" x H87\"",
+        "fld": "https://drive.google.com/drive/folders/1QiivYehAXrjhqhfuyRufQ-vo1V2wAY1j",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Wall Panel Daughter Bedroom",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "no special instructions"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -4386,6 +4428,27 @@
       },
       {
         "op": "072611",
+        "prod": "Kellman",
+        "var": "Yaris",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_154259_937693_pasted_image_1798711976344.png",
+        "cat": "Beds",
+        "mat": "Headboard: Ply & Foam Upholstery (Choice of Fabric)\nPlatform: Ply & Foam Upholstery (Choice of Fabric)",
+        "sz": "Outer: W\" x D\" x H\"",
+        "fld": "https://drive.google.com/drive/folders/1w4539nv_u54fTj6ymKz-790RnQpUMIjD",
+        "des": "Dilip Jangir",
+        "dl": "24-Dec-2026",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "Bed Daughter Bedroom",
+        "v": {
+          "c": "07-Jan-2027",
+          "a": "",
+          "rm": "LEGS HDHMR "
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
+        "op": "072611",
         "prod": "Kitchner",
         "var": "Yancey",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261231_124310_547446_pasted_image_1798701187047.png",
@@ -4930,6 +4993,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-31T09:52:52.797Z"
+    "timestamp": "2026-12-31T10:22:50.693Z"
   }
 }
