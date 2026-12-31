@@ -299,9 +299,9 @@
         "op": "072611",
         "prod": "Kitchner",
         "var": "Yancey",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_100105_265986_pasted_image_1798691462126.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_124310_547446_pasted_image_1798701187047.png",
         "cat": "Nightstands",
-        "mat": "Top: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (Finish TBC)",
+        "mat": "Top: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (NCS S 3060 R)",
         "sz": "Outer: W18\" x D18\" x H18\"",
         "fld": "https://drive.google.com/drive/folders/1tToJLOqhO71ZfalnGaW3YU3PrWAg3XkM",
         "des": "Dilip Jangir",
@@ -322,7 +322,7 @@
         "var": "Xerri",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261229_110210_095453_pasted_image_1798522326961.png",
         "cat": "Study Tables",
-        "mat": "Top: HDHMR (RAL/NCS Matt Polyurethane (PU))\nLegs: White Oak (RAL/NCS Matt Polyurethane (PU))",
+        "mat": "Top: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (RAL/NCS Matt Polyurethane (PU))",
         "sz": "Outer: W85\" x D21\" x H30\"",
         "fld": "https://drive.google.com/drive/folders/1TuEOKrC526wnmWYKQLfleK-5ALwAQm_d",
         "des": "Dilip Jangir",
@@ -501,7 +501,7 @@
         "v": {
           "c": "15-Oct-2026",
           "a": "",
-          "rm": "no special instructions"
+          "rm": "NCS S 3005 Y20 R PU "
         },
         "vendorDisplayName": "Vipra"
       },
@@ -3366,7 +3366,7 @@
         "op": "122630",
         "prod": "Bridgeton",
         "var": "Lawna",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261228_172124_555820_pasted_image_1798458681636.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_123211_250916_pasted_image_1798700527877.png",
         "cat": "Art Plates",
         "mat": "Structure: Mild Steel (White Powder Coat)\nMounting: Mild Steel (White Powder Coat)",
         "sz": "Outer: W33.93\" x D33.93\" x H0.78\"",
@@ -4367,9 +4367,9 @@
         "op": "072611",
         "prod": "Kitchner",
         "var": "Yancey",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_100105_265986_pasted_image_1798691462126.png",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_124310_547446_pasted_image_1798701187047.png",
         "cat": "Nightstands",
-        "mat": "Top: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (Finish TBC)",
+        "mat": "Top: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (Pale Green RAL 6021)\nBase: HDHMR (NCS S 3060 R)",
         "sz": "Outer: W18\" x D18\" x H18\"",
         "fld": "https://drive.google.com/drive/folders/1tToJLOqhO71ZfalnGaW3YU3PrWAg3XkM",
         "des": "Dilip Jangir",
@@ -4390,7 +4390,7 @@
         "var": "Xerri",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261229_110210_095453_pasted_image_1798522326961.png",
         "cat": "Study Tables",
-        "mat": "Top: HDHMR (RAL/NCS Matt Polyurethane (PU))\nLegs: White Oak (RAL/NCS Matt Polyurethane (PU))",
+        "mat": "Top: HDHMR (Pale Green RAL 6021)\nLegs: HDHMR (RAL/NCS Matt Polyurethane (PU))",
         "sz": "Outer: W85\" x D21\" x H30\"",
         "fld": "https://drive.google.com/drive/folders/1TuEOKrC526wnmWYKQLfleK-5ALwAQm_d",
         "des": "Dilip Jangir",
@@ -4909,6 +4909,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2026-12-31T06:55:03.036Z"
+    "timestamp": "2026-12-31T07:22:53.332Z"
   }
 }
