@@ -4121,27 +4121,6 @@
           "rm": "matt finish and buffer work"
         },
         "vendorDisplayName": "Arbuda Metal"
-      },
-      {
-        "op": "122630",
-        "prod": "Bridgeton",
-        "var": "Lawna",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_123211_250916_pasted_image_1798700527877.png",
-        "cat": "Art Plates",
-        "mat": "Structure: Mild Steel (White Powder Coat)\nMounting: Mild Steel (White Powder Coat)",
-        "sz": "Outer: W33.93\" x D33.93\" x H0.78\"",
-        "fld": "https://drive.google.com/drive/folders/1pkoG5Mf02BGYjHqSPzyyvvCGLJyifwIu",
-        "des": "Dilip Jangir",
-        "dl": "29-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Dec-2026",
-          "a": "",
-          "rm": "fitting"
-        },
-        "vendorDisplayName": "Arbuda Metal"
       }
     ],
     "the_lighting_studio": [
@@ -4872,27 +4851,6 @@
         "vendorDisplayName": "Kamlesh Jangid"
       },
       {
-        "op": "122630",
-        "prod": "Montblum",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_112529_571923_pasted_image_1798696526043.png",
-        "cat": "Doors",
-        "mat": "Panel: 35mm Block Board (Teak Laminate)\nPanel: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
-        "fld": "https://drive.google.com/drive/folders/1fTg4GgMsU6SA9c3mT32VJnFqt3iKbmOM",
-        "des": "Dilip Jangir",
-        "dl": "29-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Dec-2026",
-          "a": "",
-          "rm": "on site making"
-        },
-        "vendorDisplayName": "Kamlesh Jangid"
-      },
-      {
         "op": "122636",
         "prod": "Whitbee",
         "var": "Gul",
@@ -4996,48 +4954,6 @@
           "c": "",
           "a": "",
           "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
-        "op": "122630",
-        "prod": "Bridgeton",
-        "var": "Lawna",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_123211_250916_pasted_image_1798700527877.png",
-        "cat": "Art Plates",
-        "mat": "Structure: Mild Steel (White Powder Coat)\nMounting: Mild Steel (White Powder Coat)",
-        "sz": "Outer: W33.93\" x D33.93\" x H0.78\"",
-        "fld": "https://drive.google.com/drive/folders/1pkoG5Mf02BGYjHqSPzyyvvCGLJyifwIu",
-        "des": "Dilip Jangir",
-        "dl": "29-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Dec-2026",
-          "a": "",
-          "rm": ""
-        },
-        "vendorDisplayName": "Royal Powder Coat"
-      },
-      {
-        "op": "122630",
-        "prod": "Montblum",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_112529_571923_pasted_image_1798696526043.png",
-        "cat": "Doors",
-        "mat": "Panel: 35mm Block Board (Teak Laminate)\nPanel: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
-        "fld": "https://drive.google.com/drive/folders/1fTg4GgMsU6SA9c3mT32VJnFqt3iKbmOM",
-        "des": "Dilip Jangir",
-        "dl": "29-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Dec-2026",
-          "a": "",
-          "rm": "black powdercoat"
         },
         "vendorDisplayName": "Royal Powder Coat"
       }
@@ -5218,29 +5134,6 @@
         "vendorDisplayName": "V9 Home Decor"
       }
     ],
-    "aarti_steel": [
-      {
-        "op": "122630",
-        "prod": "Montblum",
-        "var": "Kos",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261231_112529_571923_pasted_image_1798696526043.png",
-        "cat": "Doors",
-        "mat": "Panel: 35mm Block Board (Teak Laminate)\nPanel: Mild Steel (Black Powder Coat)",
-        "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
-        "fld": "https://drive.google.com/drive/folders/1fTg4GgMsU6SA9c3mT32VJnFqt3iKbmOM",
-        "des": "Dilip Jangir",
-        "dl": "29-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "23-Dec-2026",
-          "a": "",
-          "rm": "laser-cut 4mm jaali"
-        },
-        "vendorDisplayName": "Aarti Steel"
-      }
-    ],
     "smit_enterprise": [
       {
         "op": "122630",
@@ -5289,6 +5182,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-01T06:22:50.128Z"
+    "timestamp": "2027-01-01T06:54:19.672Z"
   }
 }
