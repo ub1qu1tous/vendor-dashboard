@@ -1551,7 +1551,7 @@
         "pm": "Dilip Jangir",
         "cr": "072611 Ashay Shah Daughter Room Bathroom Door",
         "v": {
-          "c": "11-Jan-2027",
+          "c": "",
           "a": "",
           "rm": "hdhmr door"
         },
@@ -3680,6 +3680,27 @@
         "vendorDisplayName": "Krishna Furnitech - Polish"
       },
       {
+        "op": "072605",
+        "prod": "Colbert",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20270101_132244_995161_pasted_image_1798789960973.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Sheesham (Peca)",
+        "sz": "Outer: W18\" x D12\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1J47cmoMgjUvLOpD2ztiSZBeVUvVOa_-H",
+        "des": "Dilip Jangir",
+        "dl": "01-Jan-2027",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "peca"
+        },
+        "vendorDisplayName": "Krishna Furnitech - Polish"
+      },
+      {
         "op": "072612",
         "prod": "Almond",
         "var": "Ureta",
@@ -4637,6 +4658,27 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
+        "op": "072605",
+        "prod": "Colbert",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20270101_132244_995161_pasted_image_1798789960973.png",
+        "cat": "Accent Tables",
+        "mat": "Top: Banswada White (Mirror Buffing)\nFrame: Sheesham (Peca)",
+        "sz": "Outer: W18\" x D12\" x H30\"",
+        "fld": "https://drive.google.com/drive/folders/1J47cmoMgjUvLOpD2ztiSZBeVUvVOa_-H",
+        "des": "Dilip Jangir",
+        "dl": "01-Jan-2027",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "banswada marble top and wood"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
         "op": "072611",
         "prod": "Kellman",
         "var": "Yaris",
@@ -5224,6 +5266,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-01T07:52:50.970Z"
+    "timestamp": "2027-01-01T08:22:56.594Z"
   }
 }
