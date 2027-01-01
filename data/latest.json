@@ -835,9 +835,9 @@
         "pm": "Dilip Jangir",
         "cr": "Guestroom 072611",
         "v": {
-          "c": "",
+          "c": "11-Jan-2027",
           "a": "",
-          "rm": "sliding folding door, measurement from site need to take, 2025mm x 160mm(wall Depth) x 2230mm"
+          "rm": "Brown tinted glass , sliding folding door, measurement from site need to take, 2025mm x 160mm(wall Depth) x 2230mm"
         },
         "vendorDisplayName": "Vipra"
       },
@@ -1454,6 +1454,27 @@
       },
       {
         "op": "102620",
+        "prod": "Manya",
+        "var": "Hyde",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261229_181539_527123_door.jpg",
+        "cat": "Doors",
+        "mat": "Panel: Oak Veneer (Finish TBC)\nInlay: Brass (Brass Transparent Coat)",
+        "sz": "Outer: W32.76\" x D1.97\" x H87.91\"",
+        "fld": "https://drive.google.com/drive/folders/1xfB4Ec6l6DwfnAyBTIFdTyvwZ9BGCGsK",
+        "des": "Dilip Jangir",
+        "dl": "15-Dec-2027",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "072611 Ashay Shah Kitchen Utility Door",
+        "v": {
+          "c": "11-Jan-2027",
+          "a": "",
+          "rm": ""
+        },
+        "vendorDisplayName": "Krishna Furnitech"
+      },
+      {
+        "op": "102620",
         "prod": "Sonechka",
         "var": "Avelli",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261229_181539_527123_door.jpg",
@@ -1467,7 +1488,7 @@
         "pm": "Dilip Jangir",
         "cr": "072611 Ashay Shah Master Room Dressing - Main Door",
         "v": {
-          "c": "14-Jan-2027",
+          "c": "11-Jan-2027",
           "a": "",
           "rm": "Door in veneer, brass inlay, conceled door closer,door thickness 50mm, brass hinges , lock body with cylinder antique finish"
         },
@@ -1488,7 +1509,7 @@
         "pm": "Dilip Jangir",
         "cr": "072611 Ashay Shah Master Room Main Door",
         "v": {
-          "c": "14-Jan-2027",
+          "c": "11-Jan-2027",
           "a": "",
           "rm": "Door in veneer, brass inlay, conceled door closer,door thickness 50mm, brass hinges , lock body with cylinder antique finish"
         },
@@ -1509,7 +1530,7 @@
         "pm": "Dilip Jangir",
         "cr": "072611 Ashay Shah Pooja Room Door",
         "v": {
-          "c": "14-Jan-2027",
+          "c": "11-Jan-2027",
           "a": "",
           "rm": "Door in veneer, brass inlay, conceled door closer,door thickness 50mm, brass hinges , lock body with cylinder antique finish"
         },
@@ -1530,7 +1551,7 @@
         "pm": "Dilip Jangir",
         "cr": "072611 Ashay Shah Daughter Room Bathroom Door",
         "v": {
-          "c": "14-Jan-2027",
+          "c": "11-Jan-2027",
           "a": "",
           "rm": "hdhmr door"
         },
@@ -4981,6 +5002,27 @@
         "vendorDisplayName": "Surat PVD"
       },
       {
+        "op": "102607",
+        "prod": "Perla",
+        "var": "Kos",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20261024_172120_190692_pasted_image_1792842678641.png",
+        "cat": "Doors",
+        "mat": "Frame: Recycled Teak (Suncity)\nPanel: Teak Veneer (Suncity)\nHandle: Stainless Steel 304 Matt (Gold PVD)",
+        "sz": "Outer: W72\" x D12\" x H91\"\nDoor Panel: W48\" x D2\" x H88.5\"",
+        "fld": "https://drive.google.com/drive/folders/1bQwDV842tLW_mI3dT6itGQSNoy-e3fcS",
+        "des": "IK Architects",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Maulik Parmar",
+        "cr": "",
+        "v": {
+          "c": "02-Jan-2027",
+          "a": "",
+          "rm": "gold pvd"
+        },
+        "vendorDisplayName": "Surat PVD"
+      },
+      {
         "op": "112625",
         "prod": "Hilton",
         "var": "Baltic",
@@ -5182,6 +5224,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-01T07:22:54.487Z"
+    "timestamp": "2027-01-01T07:52:50.970Z"
   }
 }
