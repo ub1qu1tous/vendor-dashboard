@@ -406,7 +406,7 @@
         "var": "Xavier",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155840_662934_pasted_image_1798626517614.png",
         "cat": "Wall Panels",
-        "mat": "Panel: Fluted HDHMR (RAL 1013 Oyster White)\nAccessories: White Oak (Finish TBC)",
+        "mat": "Panel: Fluted HDHMR (RAL 1013 Oyster White)\nAccessories: White Oak (Dirty Olive)",
         "sz": "Outer: W139.96\" x D3\" x H37.99\"",
         "fld": "https://drive.google.com/drive/folders/1QiivYehAXrjhqhfuyRufQ-vo1V2wAY1j",
         "des": "Dilip Jangir",
@@ -824,7 +824,7 @@
         "op": "102620",
         "prod": "Kira",
         "var": "Lux",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261229_160829_870481_pasted_image_1798540707497.png",
+        "url": "",
         "cat": "Doors",
         "mat": "Panel: Oak Veneer (Natural)\nPanel: 10mm Glass (Brown Tinted)",
         "sz": "Outer: W79.72\" x D1.9\" x H87.79\"",
@@ -2900,7 +2900,7 @@
         "var": "Xavier",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261230_155840_662934_pasted_image_1798626517614.png",
         "cat": "Wall Panels",
-        "mat": "Panel: Fluted HDHMR (RAL 1013 Oyster White)\nAccessories: White Oak (Finish TBC)",
+        "mat": "Panel: Fluted HDHMR (RAL 1013 Oyster White)\nAccessories: White Oak (Dirty Olive)",
         "sz": "Outer: W139.96\" x D3\" x H37.99\"",
         "fld": "https://drive.google.com/drive/folders/1QiivYehAXrjhqhfuyRufQ-vo1V2wAY1j",
         "des": "Dilip Jangir",
@@ -5266,6 +5266,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-01T10:52:55.049Z"
+    "timestamp": "2027-01-01T11:22:51.298Z"
   }
 }
