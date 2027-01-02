@@ -1055,27 +1055,6 @@
       },
       {
         "op": "022622",
-        "prod": "Marwa",
-        "var": "Zamora",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20260826_135041_136862_Screenshot_2026-08-26_130831.png",
-        "cat": "Console Tables",
-        "mat": "Carcass: Recycled Teak (Suncity)\nShutter: Recycled Teak (Suncity)\nShutter Panel: Pre-woven Rattan (Natural)",
-        "sz": "Outer: W60\" x D18\" x H36\"",
-        "fld": "https://drive.google.com/drive/folders/1PQWXqfeNA4zsYrwPOlNEY3M1ZyT7eCvo",
-        "des": "Parthsarthi Suthar",
-        "dl": "08-Jul-2026",
-        "q": 1,
-        "pm": "Maulik Parmar",
-        "cr": "Daughter's Bedroom",
-        "v": {
-          "c": "01-Jan-2027",
-          "a": "",
-          "rm": "no special instructions"
-        },
-        "vendorDisplayName": "Krishna Furnitech"
-      },
-      {
-        "op": "022622",
         "prod": "Urbe",
         "var": "Zuri",
         "url": "https://galleryplus.sulfur.one/media/public_images/20261209_181253_104844_20261209_131827_395555_Urbe_Zuri.jpg",
@@ -5247,6 +5226,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-02T10:52:51.863Z"
+    "timestamp": "2027-01-02T11:22:54.487Z"
   }
 }
