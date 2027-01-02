@@ -924,6 +924,27 @@
           "rm": ""
         },
         "vendorDisplayName": "Vipra"
+      },
+      {
+        "op": "072611",
+        "prod": "Valentia",
+        "var": "Java",
+        "url": "",
+        "cat": "Dressers",
+        "mat": "Carcass: Oak Veneer (Natural)\nDrawer Fascia: Oak Veneer (Natural)\nDrawer Internal: 18mm Plywood (ORZ-105)\nMirror: 5mm Glass (Extra Clear)",
+        "sz": "Outer: W48.03\" x D17.72\" x H7.09\"",
+        "fld": "https://drive.google.com/drive/folders/1OK860rSoHiZTUYmUhQSYb2IdjUM6j0q-",
+        "des": "Dilip Jangir",
+        "dl": "01-Jan-2027",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": "Oak veneer drawer"
+        },
+        "vendorDisplayName": "Vipra"
       }
     ],
     "krishna_furnitech": [
@@ -1551,9 +1572,9 @@
         "pm": "Dilip Jangir",
         "cr": "072611 Ashay Shah Daughter Room Bathroom Door",
         "v": {
-          "c": "",
+          "c": "11-Jan-2027",
           "a": "",
-          "rm": "hdhmr door"
+          "rm": "hdhmr door 50mm thick"
         },
         "vendorDisplayName": "Krishna Furnitech"
       },
@@ -3862,7 +3883,7 @@
         "pm": "Dilip Jangir",
         "cr": "",
         "v": {
-          "c": "",
+          "c": "05-Jan-2027",
           "a": "",
           "rm": "no special instructions"
         },
@@ -4805,6 +4826,27 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
+        "op": "082622",
+        "prod": "Carnival",
+        "var": "Justo",
+        "url": "https://i.ibb.co/LPCMDjy/v09.jpg",
+        "cat": "Credenzas",
+        "mat": "Top: 10mm Glass (Black Matt)\nShutter Internal: Sheesham (Harvest)\nShutter Panel: 18mm MDF (Black Matt)\nDrawer Fascia: HDHMR (Black Matt)\nInternal Carcass: 16mm Plywood (Tan-Fabric Laminate)\nCarcass: HDHMR (Black Matt)\nBase: Sheesham (Harvest)",
+        "sz": "Outer: W78\" x D14.5\" x H30.25\"",
+        "fld": "https://drive.google.com/drive/folders/1kE2tVSooNNGa-Gm89hn3z8hUdr7zLzn4",
+        "des": "Atharva Kelkar",
+        "dl": "02-Jan-2010",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "30-Dec-2026",
+          "a": "",
+          "rm": "no special instructions"
+        },
+        "vendorDisplayName": "Vittal Wood-tech"
+      },
+      {
         "op": "122622",
         "prod": "Hazleton",
         "var": "Wren",
@@ -4813,27 +4855,6 @@
         "mat": "Structure: Recycled Teak (Natural)\nSeat: Pre-woven Rattan (Natural)\nBackrest: Pre-woven Rattan (Natural)\nSeat: Foam Upholstery (Choice of Fabric)\n1 Centre Cushion: Foam Upholstery (Choice of Fabric)\nBolster: Foam Upholstery (Choice of Fabric)",
         "sz": "Outer: W48\" x D24\" x H84\"",
         "fld": "https://drive.google.com/drive/folders/1LtYUYbGePCUGyXv-Y232GOiXEm7lBZ9x",
-        "des": "Tanmay Shah",
-        "dl": "22-Dec-2026",
-        "q": 1,
-        "pm": "Dilip Jangir",
-        "cr": "",
-        "v": {
-          "c": "",
-          "a": "",
-          "rm": "Back supports"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
-        "op": "122622",
-        "prod": "Pontiac",
-        "var": "Latten",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261222_104538_665364_pasted_image_1797916539236.png",
-        "cat": "Accessories",
-        "mat": "Structure: Recycled Teak (Natural)",
-        "sz": "Outer: W13.7\" x D13.7\" x H19.7\"",
-        "fld": "https://drive.google.com/drive/folders/1xcPEIrsdAV9yUVGTySCsKfmM8AW9KFqo",
         "des": "Tanmay Shah",
         "dl": "22-Dec-2026",
         "q": 1,
@@ -5263,9 +5284,32 @@
         },
         "vendorDisplayName": "Mandap"
       }
+    ],
+    "umang_glass_elements": [
+      {
+        "op": "072611",
+        "prod": "Valentia",
+        "var": "Kylar",
+        "url": "https://galleryplus.sulfur.one/media/public_images/20270102_111736_019642_pasted_image_1798868852892.png",
+        "cat": "Mirrors",
+        "mat": "Mirror: 5mm Glass (Extra Clear)\nFrame: 5mm Glass (Mica Finish)",
+        "sz": "Outer: W29.53\" x D1.57\" x H49.21\"",
+        "fld": "https://drive.google.com/drive/folders/1eveDi_BprKOuzbUxH13a5bpn4LAeJsoQ",
+        "des": "Dilip Jangir",
+        "dl": "01-Jan-2027",
+        "q": 1,
+        "pm": "Dilip Jangir",
+        "cr": "",
+        "v": {
+          "c": "",
+          "a": "",
+          "rm": ""
+        },
+        "vendorDisplayName": "Umang Glass Elements"
+      }
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-02T05:26:46.074Z"
+    "timestamp": "2027-01-02T05:54:33.249Z"
   }
 }
