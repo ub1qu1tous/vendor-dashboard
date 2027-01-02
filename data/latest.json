@@ -4658,27 +4658,6 @@
         "vendorDisplayName": "Vittal Wood-tech"
       },
       {
-        "op": "062603",
-        "prod": "Rosemare",
-        "var": "Otra",
-        "url": "https://galleryplus.sulfur.one/media/public_images/20261120_103852_958343_Screenshot_2026-11-20_103808.png",
-        "cat": "Nightstands",
-        "mat": "Structure: Recycled Teak (Suncity)\nDrawer Fascia: 12mm Plywood (Choice of Fabric)",
-        "sz": "Outer: W24\" x D18.5\" x H20\"",
-        "fld": "https://drive.google.com/drive/folders/1cV4zwBVOOENlS9IPc4rXZDtGKZdhwTIl",
-        "des": "Dilip Jangir",
-        "dl": "27-Nov-2026",
-        "q": 2,
-        "pm": "Maulik Parmar",
-        "cr": "Master Bedroom",
-        "v": {
-          "c": "05-Dec-2026",
-          "a": "",
-          "rm": "1 deliver to vadodara , 1 pending"
-        },
-        "vendorDisplayName": "Vittal Wood-tech"
-      },
-      {
         "op": "072605",
         "prod": "Colbert",
         "var": "Kos",
@@ -5310,6 +5289,6 @@
     ]
   },
   "lastUpdated": {
-    "timestamp": "2027-01-02T06:52:52.651Z"
+    "timestamp": "2027-01-02T07:22:58.832Z"
   }
 }
